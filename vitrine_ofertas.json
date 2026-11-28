@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1343318906/47060418366",
+    "titulo": "Controle PS5 Dualsense Midnight Black - Sem Fio",
+    "preco_atual": 270.0,
+    "preco_original": 676.27,
+    "desconto": 60,
+    "link_afiliado": "https://s.shopee.com.br/9KjyJYRPAj?lp=aff",
+    "link_imagem": "https://i.promobit.com.br/500/157133570017958299855927743726.jpg",
+    "cupom": "C4RR1NH070",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1795867889.001187
+  },
+  {
     "id": "MAGALU_FG9G29D196",
     "titulo": "Tênis Asics Patriot 14 Masculino",
     "preco_atual": 199.99,
@@ -1025,18 +1038,5 @@
     "vendas": 3436,
     "loja": "Shopee",
     "timestamp": 1795284505.2504086
-  },
-  {
-    "id": "SHOPEE_22798340971",
-    "titulo": "Geladeira Multidoor 4 Portas HQ 426 L Frost Free Inverter Classe A HQ-426MDFF",
-    "preco_atual": 3651.09,
-    "preco_original": 5449.388059701493,
-    "desconto": 33,
-    "link_afiliado": "https://s.shopee.com.br/9fMdoNtjXv",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratu-maslvg11iag339",
-    "cupom": "",
-    "vendas": 651,
-    "loja": "Shopee",
-    "timestamp": 1795277460.927857
   }
 ]
