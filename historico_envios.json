@@ -58730,5 +58730,61 @@
         "vendas": 0,
         "timestamp": 1795874889.1049664,
         "expirado": false
+    },
+    {
+        "id": "https://shopee.com.br/opaanlp/300375300/52852826989",
+        "link_bruto": "https://shopee.com.br/opaanlp/300375300/52852826989?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAyyKkLr3LgecytzXjdT6PPHkQa6MZSGI09rWa2bxncVtLf-GAsj8nlrww8vHFWFQrvRvrMUB-v2nR2n963TdMz-jgofU5-5KRnxy3OFH7Ej0ySljuT8irQyNICjKdG83RygiQNdtQKZoB8KYYFwri2yla2pUMWNco5szciOjLHh7rr5F4XKsXaigduh98kAHhyZZMw&mmp_pid=an_18140170000&uls_trackid=5785avua00c4&utm_campaign=id_3c5c7aeda12f8bc0&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fx4gquyj8thu",
+        "link_afiliado": "https://s.shopee.com.br/7fbkjHONIU?lp=aff",
+        "link_imagem": "https://i.promobit.com.br/500/385116892017958342258734096813.jpg",
+        "titulo": "Kit 03 a 10 Toalha de Louça Pano de Prato Branco Xadrez Grande 100% Algodão Alta Absorção Laune Haus",
+        "preco": 13.0,
+        "preco_original": 60.42,
+        "desconto": 78.5,
+        "cupom": "50% VIP",
+        "vendas": 0,
+        "timestamp": 1795889545.4044971,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_DH9J2650G6",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-nagoya-8-masculino/p/dh9j2650g6/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-nagoya-8-masculino/p/dh9j2650g6/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-gel-nagoya-8-masculino/netshoes/sg4-0260-220-44/3967da0baa12222185c974580caa8415.jpeg",
+        "titulo": "Tênis Asics Gel-Nagoya 8 Masculino",
+        "preco": 227.99,
+        "preco_original": 549.99,
+        "desconto": 58,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1795889564.4134758,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_KG6DEBB8F3",
+        "link_bruto": "https://www.magazineluiza.com.br/detergente-ype-clear-5l/divulgador/oferta/kg6debb8f3/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/detergente-ype-clear-5l/p/kg6debb8f3/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/244724501717958672369417524314.png",
+        "titulo": "Detergente Ypê Clear 5l",
+        "preco": 14.25,
+        "preco_original": 32.9,
+        "desconto": 56.7,
+        "cupom": "MEBLACK15OFF",
+        "vendas": 0,
+        "timestamp": 1795889583.8343108,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0GKPXSZR6",
+        "link_bruto": "https://www.amazon.com.br/Smartphone-Motorola-Moto-G17-4G/dp/B0GKPXSZR6?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0GKPXSZR6?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/858264474217958655428736545690.jpg",
+        "titulo": "Smartphone Motorola Moto G17 4g - 256gb 4gb Ram + 8gb Ram Boost Camera 50mp Sony Lytia 600, Tela Fhd+ 60hz, Bateria 5200 Mah - Azul Claro",
+        "preco": 789.35,
+        "preco_original": 1499.0,
+        "desconto": 47.3,
+        "cupom": "25IMPERDIVEL",
+        "vendas": 0,
+        "timestamp": 1795889599.0148027,
+        "expirado": false
     }
 ]
