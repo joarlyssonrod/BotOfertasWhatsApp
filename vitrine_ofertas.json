@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_EC94F84F2A",
+    "titulo": "Notebook Lenovo IdeaPad Slim 3 A5AMN8 AMD Ryzen 5 7320U 8GB 512GB Linux - 83V8S00300",
+    "preco_atual": 2537.14,
+    "preco_original": 3299.0,
+    "desconto": 23,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-lenovo-ideapad-slim-3-a5amn8-amd-ryzen-5-7320u-8gb-512gb-linux-83v8s00300/p/ec94f84f2a/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/231344421817958736344253517614.png",
+    "cupom": "LENOVO300",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795874889.7641592
+  },
+  {
+    "id": "AMAZON_B0H4HP8NZ4",
+    "titulo": "Smart TV LG NANO UHD AI 4K NU850 43 polegadas 2026",
+    "preco_atual": 1766.9,
+    "preco_original": 1961.2590000000002,
+    "desconto": 10,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0H4HP8NZ4?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/736849095717958734512887084386.jpg",
+    "cupom": "25IMPERDIVEL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1795874889.7641482
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1343318906/47060418366",
     "titulo": "Controle PS5 Dualsense Midnight Black - Sem Fio",
     "preco_atual": 270.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795291834.4656346
-  },
-  {
-    "id": "SHOPEE_23193689334",
-    "titulo": "Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv400",
-    "preco_atual": 64.99,
-    "preco_original": 151.1395348837209,
-    "desconto": 57,
-    "link_afiliado": "https://s.shopee.com.br/5q9vNNnYeG",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
-    "cupom": "",
-    "vendas": 136,
-    "loja": "Shopee",
-    "timestamp": 1795284505.250417
-  },
-  {
-    "id": "SHOPEE_23995046606",
-    "titulo": "Chinelo Slide Nuvem Unissex Leve Macio Confortável Casual",
-    "preco_atual": 28.98,
-    "preco_original": 49.9655172413793,
-    "desconto": 42,
-    "link_afiliado": "https://s.shopee.com.br/906x9CbVDh",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mqc017gre5u44d",
-    "cupom": "",
-    "vendas": 3436,
-    "loja": "Shopee",
-    "timestamp": 1795284505.2504086
   }
 ]

@@ -58702,5 +58702,33 @@
         "vendas": 0,
         "timestamp": 1795867888.425827,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_EC94F84F2A",
+        "link_bruto": "https://www.magazineluiza.com.br/notebook-lenovo-ideapad-slim-3-a5amn8-amd-ryzen-5-7320u-8gb-512gb-linux-83v8s00300/divulgador/oferta/ec94f84f2a/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-lenovo-ideapad-slim-3-a5amn8-amd-ryzen-5-7320u-8gb-512gb-linux-83v8s00300/p/ec94f84f2a/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/231344421817958736344253517614.png",
+        "titulo": "Notebook Lenovo IdeaPad Slim 3 A5AMN8 AMD Ryzen 5 7320U 8GB 512GB Linux - 83V8S00300",
+        "preco": 2537.14,
+        "preco_original": 3299.0,
+        "desconto": 23.1,
+        "cupom": "LENOVO300",
+        "vendas": 0,
+        "timestamp": 1795874865.614996,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0H4HP8NZ4",
+        "link_bruto": "https://www.amazon.com.br/dp/B0H4HP8NZ4?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0H4HP8NZ4?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/736849095717958734512887084386.jpg",
+        "titulo": "Smart TV LG NANO UHD AI 4K NU850 43 polegadas 2026",
+        "preco": 1766.9,
+        "preco_original": 1961.2590000000002,
+        "desconto": 10.0,
+        "cupom": "25IMPERDIVEL",
+        "vendas": 0,
+        "timestamp": 1795874889.1049664,
+        "expirado": false
     }
 ]
