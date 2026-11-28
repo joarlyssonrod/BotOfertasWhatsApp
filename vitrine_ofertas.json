@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0HKPVFVGQ",
+    "titulo": "Tenis Olympikus Treino Masculino",
+    "preco_atual": 218.89,
+    "preco_original": 399.99,
+    "desconto": 45,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HKPVFVGQ?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/377486144417958666684798703684.jpg",
+    "cupom": "MODANABLACK",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1795896691.2311423
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/300375300/52852826989",
     "titulo": "Kit 03 a 10 Toalha de Louça Pano de Prato Branco Xadrez Grande 100% Algodão Alta Absorção Laune Haus",
     "preco_atual": 13.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795298994.7629218
-  },
-  {
-    "id": "MAGALU_242609100",
-    "titulo": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
-    "preco_atual": 639.0,
-    "preco_original": 999.0,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/monitor-gamer-tcl-24g54-24-full-hd-branco-bivolt/p/242609100/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/426939080317952134752084194720.png",
-    "cupom": "INFLUNOAPP",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795298994.762914
   }
 ]

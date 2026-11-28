@@ -58786,5 +58786,19 @@
         "vendas": 0,
         "timestamp": 1795889599.0148027,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0HKPVFVGQ",
+        "link_bruto": "https://www.amazon.com.br/Olympikus-2026-Tenis-Treino-Masculino/dp/B0HKPVFVGQ?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0HKPVFVGQ?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/377486144417958666684798703684.jpg",
+        "titulo": "Tenis Olympikus Treino Masculino",
+        "preco": 218.89,
+        "preco_original": 399.99,
+        "desconto": 45.3,
+        "cupom": "MODANABLACK",
+        "vendas": 0,
+        "timestamp": 1795896690.6215715,
+        "expirado": false
     }
 ]
