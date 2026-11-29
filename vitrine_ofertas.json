@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_HG126224H9",
+    "titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
+    "preco_atual": 222.0,
+    "preco_original": 281.18,
+    "desconto": 21,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/p/hg126224h9/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/continentalcenter/301360340151000191/6488306487c24526864b998909ba808b.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795961670.1733453
+  },
+  {
     "id": "AMAZON_B0FPYZD4Y5",
     "titulo": "Samsung Galaxy A17 4G",
     "preco_atual": 699.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795356750.6428268
-  },
-  {
-    "id": "SHOPEE_22094226693",
-    "titulo": "Kit Funcional 1 Escada Agilidade 10 Cones 10 Pratos 1 Corda",
-    "preco_atual": 58.0,
-    "preco_original": 98.3050847457627,
-    "desconto": 41,
-    "link_afiliado": "https://s.shopee.com.br/7VIAYtHGHq",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqdqlo4illvl83",
-    "cupom": "",
-    "vendas": 389,
-    "loja": "Shopee",
-    "timestamp": 1795349560.9693048
   }
 ]
