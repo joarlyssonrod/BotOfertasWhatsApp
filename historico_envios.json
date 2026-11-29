@@ -58856,5 +58856,19 @@
         "vendas": 0,
         "timestamp": 1795961669.6986778,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_CAA452B16G",
+        "link_bruto": "https://www.magazineluiza.com.br/produto/divulgador/oferta/caa452b16g/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/produto/p/caa452b16g/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/431221431217959118714216626432.png",
+        "titulo": "Geladeira Frost Free Duplex 399 Litros Consul com Freezer Embaixo - CRE45MB",
+        "preco": 2526.27,
+        "preco_original": 4748.0,
+        "desconto": 46.8,
+        "cupom": "300BFELETRO",
+        "vendas": 0,
+        "timestamp": 1795968599.3979359,
+        "expirado": false
     }
 ]

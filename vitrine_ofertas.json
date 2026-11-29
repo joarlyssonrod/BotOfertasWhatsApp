@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_CAA452B16G",
+    "titulo": "Geladeira Frost Free Duplex 399 Litros Consul com Freezer Embaixo - CRE45MB",
+    "preco_atual": 2526.27,
+    "preco_original": 4748.0,
+    "desconto": 46,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/produto/p/caa452b16g/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/431221431217959118714216626432.png",
+    "cupom": "300BFELETRO",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795968599.8112996
+  },
+  {
     "id": "MAGALU_HG126224H9",
     "titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
     "preco_atual": 222.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795356750.6428375
-  },
-  {
-    "id": "AMAZON_B0H26YF3GB",
-    "titulo": "PCYES Monitor Gamer Quartzo Q27C 27\" Curvo FHD VA 100Hz 5MS HDMIVGA Freesync White Ghost PMGQ27C100WG",
-    "preco_atual": 801.8,
-    "preco_original": 889.998,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0H26YF3GB?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/742313077617953554102898024214.jpg",
-    "cupom": "TELAS15",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795356750.6428268
   }
 ]
