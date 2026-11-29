@@ -58870,5 +58870,19 @@
         "vendas": 0,
         "timestamp": 1795968599.3979359,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_242852600",
+        "link_bruto": "https://www.magazineluiza.com.br/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-512gb-ssd-16gb-ram-156-full-hd-165hz-ips-nvidia-rtx-4050-6gb-windows-11-anv15-52-51e4-preto/divulgador/oferta/242852600/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-512gb-ssd-16gb-ram-156-full-hd-165hz-ips-nvidia-rtx-4050-6gb-windows-11-anv15-52-51e4-preto/p/242852600/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/181949164017959599148926767076.png",
+        "titulo": "Notebook Acer Nitro V15 i5-13420H 16GB SSD 512GB Geforce RTX 4050 Tela 15,6\" FHD W11 - ANV15-52-51E4",
+        "preco": 5459.0,
+        "preco_original": 6900.0,
+        "desconto": 20.9,
+        "cupom": "TECH300",
+        "vendas": 0,
+        "timestamp": 1795983079.929702,
+        "expirado": false
     }
 ]

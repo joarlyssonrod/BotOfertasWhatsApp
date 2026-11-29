@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_242852600",
+    "titulo": "Notebook Acer Nitro V15 i5-13420H 16GB SSD 512GB Geforce RTX 4050 Tela 15,6\" FHD W11 - ANV15-52-51E4",
+    "preco_atual": 5459.0,
+    "preco_original": 6900.0,
+    "desconto": 20,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-512gb-ssd-16gb-ram-156-full-hd-165hz-ips-nvidia-rtx-4050-6gb-windows-11-anv15-52-51e4-preto/p/242852600/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/181949164017959599148926767076.png",
+    "cupom": "TECH300",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795983080.50109
+  },
+  {
     "id": "MAGALU_CAA452B16G",
     "titulo": "Geladeira Frost Free Duplex 399 Litros Consul com Freezer Embaixo - CRE45MB",
     "preco_atual": 2526.27,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795356750.6428442
-  },
-  {
-    "id": "AMAZON_B09BJVZVTB",
-    "titulo": "Monitor Gamer BenQ MOBIUZ EX2710S com 27\" Painel IPS 165Hz FreeSync Premium HDRi Color Vibrance Black eQualizer Li",
-    "preco_atual": 1598.99,
-    "preco_original": 1774.8789000000002,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/dp/B09BJVZVTB?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/580215195817953552362919976175.jpg",
-    "cupom": "TELAS15",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795356750.6428375
   }
 ]
