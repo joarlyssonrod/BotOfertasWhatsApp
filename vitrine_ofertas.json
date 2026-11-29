@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0DXN1BRXP",
+    "titulo": "TP-Link Deco X10 (3 un.) Roteador Mesh Wi-Fi 6 AX1500 Dual Band Cobertura de até 520 m",
+    "preco_atual": 509.0,
+    "preco_original": 799.0,
+    "desconto": 36,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0DXN1BRXP?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/159063123917959017931251576598.jpg",
+    "cupom": "25IMPERDIVEL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1795990412.4014127
+  },
+  {
     "id": "MAGALU_242852600",
     "titulo": "Notebook Acer Nitro V15 i5-13420H 16GB SSD 512GB Geforce RTX 4050 Tela 15,6\" FHD W11 - ANV15-52-51E4",
     "preco_atual": 5459.0,
@@ -1025,18 +1038,5 @@
     "vendas": 12,
     "loja": "Shopee",
     "timestamp": 1795356750.6428506
-  },
-  {
-    "id": "AMAZON_B0CWVSHBQP",
-    "titulo": "PCYES Monitor Gamer Curvo Z-max Z20 31,5\" Full HD 240Hz 1MS 2HDMI DP Freesync- PMGC320FD240C",
-    "preco_atual": 1493.56,
-    "preco_original": 1657.8516000000002,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0CWVSHBQP?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/121592732317953552932115288338.jpg",
-    "cupom": "TELAS15",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795356750.6428442
   }
 ]

@@ -58884,5 +58884,19 @@
         "vendas": 0,
         "timestamp": 1795983079.929702,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0DXN1BRXP",
+        "link_bruto": "https://www.amazon.com.br/dp/B0DXN1BRXP?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0DXN1BRXP?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/159063123917959017931251576598.jpg",
+        "titulo": "TP-Link Deco X10 (3 un.) Roteador Mesh Wi-Fi 6 AX1500 Dual Band Cobertura de até 520 m",
+        "preco": 509.0,
+        "preco_original": 799.0,
+        "desconto": 36.3,
+        "cupom": "25IMPERDIVEL",
+        "vendas": 0,
+        "timestamp": 1795990411.8261745,
+        "expirado": false
     }
 ]
