@@ -58814,5 +58814,33 @@
         "vendas": 0,
         "timestamp": 1795911111.9173226,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FPYZD4Y5",
+        "link_bruto": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/645149074017959509714099900817.jpg",
+        "titulo": "Samsung Galaxy A17 4G",
+        "preco": 699.0,
+        "preco_original": 1599.0,
+        "desconto": 56.3,
+        "cupom": "15IMPERDIVEL",
+        "vendas": 0,
+        "timestamp": 1795954476.8281898,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_021756700",
+        "link_bruto": "https://www.magazineluiza.com.br/liquidificador-mondial-turbo-power-l-99-fb-preto-com-filtro-3-velocidades-550w/divulgador/oferta/021756700/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/liquidificador-mondial-turbo-power-l-99-fb-preto-com-filtro-3-velocidades-550w/p/021756700/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/959110412117959050366934719266.png",
+        "titulo": "Liquidificador Mondial Turbo Power L-99-FB - 3 Velocidades 550W",
+        "preco": 49.99,
+        "preco_original": 99.99,
+        "desconto": 50.0,
+        "cupom": "CUPOMBLACKLU30",
+        "vendas": 0,
+        "timestamp": 1795954505.52495,
+        "expirado": false
     }
 ]

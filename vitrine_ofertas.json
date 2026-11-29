@@ -1,5 +1,31 @@
 [
   {
+    "id": "AMAZON_B0FPYZD4Y5",
+    "titulo": "Samsung Galaxy A17 4G",
+    "preco_atual": 699.0,
+    "preco_original": 1599.0,
+    "desconto": 56,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/645149074017959509714099900817.jpg",
+    "cupom": "15IMPERDIVEL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1795954505.9504807
+  },
+  {
+    "id": "MAGALU_021756700",
+    "titulo": "Liquidificador Mondial Turbo Power L-99-FB - 3 Velocidades 550W",
+    "preco_atual": 49.99,
+    "preco_original": 99.99,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/liquidificador-mondial-turbo-power-l-99-fb-preto-com-filtro-3-velocidades-550w/p/021756700/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/959110412117959050366934719266.png",
+    "cupom": "CUPOMBLACKLU30",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795954505.9504707
+  },
+  {
     "id": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K",
     "titulo": "Celular Samsung Galaxy A17 5g Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 Preto",
     "preco_atual": 682.0,
@@ -1012,31 +1038,5 @@
     "vendas": 389,
     "loja": "Shopee",
     "timestamp": 1795349560.9693048
-  },
-  {
-    "id": "MAGALU_KB28186GE6",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 399.99,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/kb28186ge6/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-41/068d0db9bf0a94b967e157418ed9abb9.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795349560.9692998
-  },
-  {
-    "id": "SHOPEE_20199206047",
-    "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-    "preco_atual": 199.0,
-    "preco_original": 248.75,
-    "desconto": 20,
-    "link_afiliado": "https://s.shopee.com.br/7pv0xVFzbs",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-    "cupom": "",
-    "vendas": 3325,
-    "loja": "Shopee",
-    "timestamp": 1795349560.9692855
   }
 ]
