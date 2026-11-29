@@ -58800,5 +58800,19 @@
         "vendas": 0,
         "timestamp": 1795896690.6215715,
         "expirado": false
+    },
+    {
+        "id": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K",
+        "link_bruto": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/702098571017958702253906032471.jpg",
+        "titulo": "Celular Samsung Galaxy A17 5g Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 Preto",
+        "preco": 682.0,
+        "preco_original": 757.0200000000001,
+        "desconto": 10.0,
+        "cupom": "OFERTAPARAVC",
+        "vendas": 0,
+        "timestamp": 1795911111.9173226,
+        "expirado": false
     }
 ]
