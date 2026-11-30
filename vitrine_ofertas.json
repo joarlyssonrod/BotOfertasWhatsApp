@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_DF5J14204B",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 229.99,
+    "preco_original": 399.99,
+    "desconto": 42,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/df5j14204b/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-112-42/5e839a86433a0a1bbb1aa29cb7ccd64a.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796055236.9919908
+  },
+  {
     "id": "AMAZON_B0HJB9STFM",
     "titulo": "Apple AirPods 5 com Caixa de Carregamento Wireless",
     "preco_atual": 974.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795435954.6966534
-  },
-  {
-    "id": "MAGALU_DE91HH9BBF",
-    "titulo": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros Preto",
-    "preco_atual": 151.91,
-    "preco_original": 199.0,
-    "desconto": 23,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-fmaxx-smart-fry-35-litros-preto/p/de91hh9bbf/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-fmaxx-smart-fry-35-litros-preto/eletrosid/fmxv40/ae4200cad349092bbdcc8fa0472fbaa1.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795435954.6966424
   }
 ]
