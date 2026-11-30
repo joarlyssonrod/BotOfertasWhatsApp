@@ -58940,5 +58940,47 @@
         "vendas": 0,
         "timestamp": 1795997518.1167872,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0HJB9STFM",
+        "link_bruto": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/623215599817960391094496951038.jpg",
+        "titulo": "Apple AirPods 5 com Caixa de Carregamento Wireless",
+        "preco": 974.0,
+        "preco_original": 1499.0,
+        "desconto": 35.0,
+        "cupom": "15IMPERDIVEL",
+        "vendas": 0,
+        "timestamp": 1796047995.9101849,
+        "expirado": false
+    },
+    {
+        "id": "https://www.amazon.com.br/clp/B0FHWYPYF4",
+        "link_bruto": "https://www.amazon.com.br/clp/B0FHWYPYF4?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_VDJTNCPS4E6W51DMSEJR&channelId=704&tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/clp/B0FHWYPYF4?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/929923742017960459531772458036.jpg",
+        "titulo": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+        "preco": 107.91,
+        "preco_original": 149.9,
+        "desconto": 28.0,
+        "cupom": "Ativar 10% Off",
+        "vendas": 0,
+        "timestamp": 1796048015.0945575,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_241681500",
+        "link_bruto": "https://www.magazineluiza.com.br/freezer-vertical-electrolux-249l-1-porta-inverter-efficient-fei27t/divulgador/oferta/241681500/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/freezer-vertical-electrolux-249l-1-porta-inverter-efficient-fei27t/p/241681500/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/682056376617960355308706089694.png",
+        "titulo": "Freezer Vertical Electrolux 249L 1 Porta Inverter Efficient FEI27T",
+        "preco": 2449.0,
+        "preco_original": 2943.33,
+        "desconto": 16.8,
+        "cupom": "WMM200",
+        "vendas": 0,
+        "timestamp": 1796048039.1213315,
+        "expirado": false
     }
 ]

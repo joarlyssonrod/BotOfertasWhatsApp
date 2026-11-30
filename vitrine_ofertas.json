@@ -1,5 +1,44 @@
 [
   {
+    "id": "AMAZON_B0HJB9STFM",
+    "titulo": "Apple AirPods 5 com Caixa de Carregamento Wireless",
+    "preco_atual": 974.0,
+    "preco_original": 1499.0,
+    "desconto": 35,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/623215599817960391094496951038.jpg",
+    "cupom": "15IMPERDIVEL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796048039.533942
+  },
+  {
+    "id": "https://www.amazon.com.br/clp/B0FHWYPYF4",
+    "titulo": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+    "preco_atual": 107.91,
+    "preco_original": 149.9,
+    "desconto": 28,
+    "link_afiliado": "https://www.amazon.com.br/clp/B0FHWYPYF4?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/929923742017960459531772458036.jpg",
+    "cupom": "Ativar 10% Off",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796048039.5339355
+  },
+  {
+    "id": "MAGALU_241681500",
+    "titulo": "Freezer Vertical Electrolux 249L 1 Porta Inverter Efficient FEI27T",
+    "preco_atual": 2449.0,
+    "preco_original": 2943.33,
+    "desconto": 16,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/freezer-vertical-electrolux-249l-1-porta-inverter-efficient-fei27t/p/241681500/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/682056376617960355308706089694.png",
+    "cupom": "WMM200",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796048039.5339262
+  },
+  {
     "id": "MAGALU_241689000",
     "titulo": "Smart TV 65\" TCL 4K UHD SQD-Mini LED 65C7L Google TV 2026",
     "preco_atual": 6014.05,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795435954.6966424
-  },
-  {
-    "id": "MAGALU_JCK706CC99",
-    "titulo": "Water Cooler Husky Freezy, Iluminação ARGB, 240mm, AMD e Intel, Preto",
-    "preco_atual": 99.0,
-    "preco_original": 288.88,
-    "desconto": 65,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/water-cooler-husky-freezy-iluminacao-argb-240mm-amd-e-intel-preto-hwt200pt/p/jck706cc99/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/173567604317953837504497067921.png",
-    "cupom": "CUPOMBLACK99",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795385581.354364
-  },
-  {
-    "id": "MAGALU_241087700",
-    "titulo": "Controle PS5 e para PC sem Fio DualSense Sony Azul Claro",
-    "preco_atual": 257.1,
-    "preco_original": 499.0,
-    "desconto": 48,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/botdoafiliado/p/241087700/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/777987953017953838142624253842.png",
-    "cupom": "CUPOMBLACK99",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795385581.3543513
-  },
-  {
-    "id": "MAGALU_FF9B58C381",
-    "titulo": "Tênis Olympikus Corre Trilha 3",
-    "preco_atual": 339.49,
-    "preco_original": 376.8339,
-    "desconto": 10,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-corre-trilha-3/p/ff9b58c381/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/746200504717953637729513352648.png",
-    "cupom": "CUPOMLU",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795378261.4692569
   }
 ]
