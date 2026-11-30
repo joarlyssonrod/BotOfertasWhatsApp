@@ -58996,5 +58996,47 @@
         "vendas": 0,
         "timestamp": 1796055236.396548,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_54068692663",
+        "link_bruto": "https://s.shopee.com.br/9zzixpchAO",
+        "link_afiliado": "https://s.shopee.com.br/9zzixpchAO",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtskvpmgesjnde",
+        "titulo": "Cadeira De Escritório Presidente Ergonômica Thronus Marqs Home NR17 Couro Sintético...",
+        "preco": 499.9,
+        "preco_original": 1041.4583333333333,
+        "desconto": 52,
+        "cupom": null,
+        "vendas": 156,
+        "timestamp": 1796076745.7116137,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58223311516",
+        "link_bruto": "https://shopee.com.br/Jogo-Grand-Theft-Auto-VI-%28GTA-6%29-PS5-Code-in-Box-Pr%C3%A9-venda-i.1929663743.58223311516?extraParams=%7B%22display_model_id%22%3A179733434664%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTExgAAAAwtpj3Jscc61HqD4vAuNp7mt-U7RJiZj-LY3dvUdpMBxl29Op7i1QIw_sB3sneE8XHM-tI3oqk-2KiYPW1RsPJ2NIojYQI48m1VBd2kwnmRaH9mvdomPK1UeRkgQDHScSX2Q1xRrRvlub1c-ZUT-p9oT-vTiyQNIFfjh4-y8Eq5EIK0gh4_plrpqTxri8PtV-S0I-YZSA70cLZPQdUj3Vf2Ar9kqRZkKpO6EeRpFEk1KtFxSja2dihmAy-wF7LjGGGBtw&image_ids=br-11134207-820ly-mvnots6bk0sgb0&mmp_pid=an_18140170000&uls_trackid=578n5pu700e4&utm_campaign=id_b316088f9d9e97ce&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fxhe2faj9af2",
+        "link_afiliado": "https://s.shopee.com.br/7VINzEqc0C",
+        "link_imagem": "https://i.promobit.com.br/500/628067675117960754681690826042.jpg",
+        "titulo": "Jogo Grand Theft Auto VI (GTA 6) PS5 - Code in Box Pré-venda",
+        "preco": 374.27,
+        "preco_original": 415.4397,
+        "desconto": 10.0,
+        "cupom": "RESGATE NA ABA CUPONS SHOPEE",
+        "vendas": 0,
+        "timestamp": 1796076773.9078152,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58269931079",
+        "link_bruto": "https://shopee.com.br/Antena-de-Internet-Via-Sat%C3%A9lite-Starlink-Mini-i.1929663743.58269931079?extraParams=%7B%22display_model_id%22%3A209195437230%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEuQAAAAwrYKmewn-KShH5P9XVoOPgfRMZxtXQiEbQyONS3U3A8eyWBqUqgUQlvErKFtWgT3a02zX6ym_thF39K6odnRbRFXBKMaYKzKcEJHP-T2vZTF_g9bVw6bGEiQjDEO4f8a_dVoHAIdaD1cMQ3UQd8twQ6BVz9H4QdcW9bSsnGOwPYuBDqzI0qPLT7FsHAqIZ9YQrWNfoaiLNiyvNv2wA26f_yhkIkD06KX5zcDt8Wao1_SelE0ZH&image_ids=sg-11134201-825ae-mts1i5bqxgjr79&mmp_pid=an_18140170000&uls_trackid=578n66ik00gq&utm_campaign=id_d21c2865436647d7&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fxhecrmqjcg7",
+        "link_afiliado": "https://s.shopee.com.br/1LhkduE5XU",
+        "link_imagem": "https://i.promobit.com.br/500/570185582917960754094356220419.jpg",
+        "titulo": "Antena de Internet Via Satélite Starlink Mini",
+        "preco": 325.59,
+        "preco_original": 361.4049,
+        "desconto": 10.0,
+        "cupom": "RESGATE NA ABA CUPONS SHOPEE",
+        "vendas": 0,
+        "timestamp": 1796076791.7209747,
+        "expirado": false
     }
 ]
