@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_241689000",
+    "titulo": "Smart TV 65\" TCL 4K UHD SQD-Mini LED 65C7L Google TV 2026",
+    "preco_atual": 6014.05,
+    "preco_original": 14206.0,
+    "desconto": 57,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-65-tcl-4k-uhd-sqd-mini-led-65c7l-google-tv-2026/p/241689000/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/627267770117959572177197099426.png",
+    "cupom": "LU350",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795997518.5054832
+  },
+  {
+    "id": "MAGALU_242557800",
+    "titulo": "Smartphone Motorola Moto G37 128GB 5G 4GB RAM +8GB RAM Boost Grafite 6,7\" Câm. 50MP + Selfie 8MP",
+    "preco_atual": 989.1,
+    "preco_original": 2199.0,
+    "desconto": 55,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-grafite-67-cam-50mp-selfie-8mp/p/242557800/te/srmt/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-grafite-67-cam-50mp-selfie-8mp/magazineluiza/242557800/70ec611ecf5a8f6a27e8b18e55313273.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795997518.5054755
+  },
+  {
+    "id": "MAGALU_DJGAK7853B",
+    "titulo": "Tênis Asics Patriot 14 Masculino",
+    "preco_atual": 229.99,
+    "preco_original": 449.99,
+    "desconto": 48,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-patriot-14-masculino/p/djgak7853b/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-patriot-14-masculino/netshoes/sg4-0156-118-40/b78284285081a3437dcacea9d37f999f.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1795997518.5054643
+  },
+  {
     "id": "AMAZON_B0DXN1BRXP",
     "titulo": "TP-Link Deco X10 (3 un.) Roteador Mesh Wi-Fi 6 AX1500 Dual Band Cobertura de até 520 m",
     "preco_atual": 509.0,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795378261.4692569
-  },
-  {
-    "id": "AMAZON_B0CT5WQHH4",
-    "titulo": "JBL Authentics 300 Caixa de Som Bluetooth Portátil - Preto | Som Estéreo com Graves Profundos Wi-Fi Controle por Vo",
-    "preco_atual": 1208.8,
-    "preco_original": 3299.0,
-    "desconto": 63,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0CT5WQHH4?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/982538922817953541057818087257.jpg",
-    "cupom": "20BF26PRIME",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795371071.7189395
-  },
-  {
-    "id": "SHOPEE_20098202552",
-    "titulo": "Cadeira Gamer Ergonômica - Escritório, Casa e Universitário com Reclinação e Altura...",
-    "preco_atual": 402.95,
-    "preco_original": 1492.4074074074072,
-    "desconto": 73,
-    "link_afiliado": "https://s.shopee.com.br/8fU85Ck0VC",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mu7744w88r9c6f",
-    "cupom": "",
-    "vendas": 1396,
-    "loja": "Shopee",
-    "timestamp": 1795356750.6428545
-  },
-  {
-    "id": "SHOPEE_58210934637",
-    "titulo": "Maço de dólar GTA VI Giratório farm de dólar Gira igual ao dinheiro do Jogo Sem...",
-    "preco_atual": 34.1,
-    "preco_original": 69.59183673469389,
-    "desconto": 51,
-    "link_afiliado": "https://s.shopee.com.br/9AQOg7i6UH",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqy991mtodmuf6",
-    "cupom": "",
-    "vendas": 12,
-    "loja": "Shopee",
-    "timestamp": 1795356750.6428506
   }
 ]
