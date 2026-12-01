@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kappa-zenit-masculino-k135-padrao/p/MLB81297504?matt_event_ts=1796155587048&matt_d2id=d35caf78-0909-4aaf-a1bc-7ac7b4c86248&matt_tracing_id=7326c464-c034-49e7-96eb-0c7509e679fa#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=cdf75525-644b-43f6-9aee-e839d7ba3b02&tracking_id=5ac786db-6cee-4480-8b9d-735bf8f80e87&c_id=/home/card-featured/element&c_uid=bf1e1fe7-79a5-41cc-9a38-8776340638fa",
+    "titulo": "Tênis Mizuno Wave Inspire 18 Esportivo Treino Academia Full Pretobranco Geométrico 41",
+    "preco_atual": 112.31,
+    "preco_original": 468.21,
+    "desconto": 76,
+    "link_afiliado": "https://www.mercadolivre.com.br/kappa-zenit-masculino-k135-padrao/p/MLB81297504?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/254955662017961470559103785099.png",
+    "cupom": "MODODIVA",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796156078.0958517
+  },
+  {
+    "id": "https://www.magazineluiza.com.br/celular-samsung-galaxy-s25-256gb-azul-marinho-5g-fone-de-ouvido-bluetooth-samsung-buds-core/divulgador/oferta/239281400/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Celular Samsung Galaxy S25 256GB Azul Marinho - 5G + Fone de Ouvido Bluetooth Samsung Buds Core",
+    "preco_atual": 3398.99,
+    "preco_original": 7882.9,
+    "desconto": 56,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/celular-samsung-galaxy-s25-256gb-azul-marinho-5g-fone-de-ouvido-bluetooth-samsung-buds-core/p/239281400/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/853329300617961378278635681465.png",
+    "cupom": "MAGALU300",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796156078.095844
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-watch9-smartwatch-40mm-bt-galaxy-ai-preto/p/MLB75829849?matt_event_ts=1796155541142&matt_d2id=8ebefb81-6e59-4107-aeb1-66a82a85be91&matt_tracing_id=5a75acc9-2408-46c5-bddb-cd741961c626#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=a528c166-bcea-4256-869e-04d1841844ee&tracking_id=95006255-e4d9-41cb-91fd-fa9a710d6a6c&c_id=/home/card-featured/element&c_uid=3a1096d8-3a2c-48ad-b6a7-70bfbfc54a38",
+    "titulo": "Samsung Galaxy Watch9 Smartwatch 40mm Bt Galaxy Ai - Preto",
+    "preco_atual": 1159.06,
+    "preco_original": 2399.0,
+    "desconto": 51,
+    "link_afiliado": "https://www.mercadolivre.com.br/samsung-galaxy-watch9-smartwatch-40mm-bt-galaxy-ai-preto/p/MLB75829849?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/887517064217961545245846725980.png",
+    "cupom": "CASAINTELIGENTE",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796156078.0958328
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/MLBU5211249878?pdp_filters=item_id%3AMLB7645819580&matt_event_ts=1796148139222&matt_d2id=fe2446cd-c263-4239-b1d4-7dcf9749ac4e&matt_tracing_id=e70d1710-bd9f-4179-a5ce-2d2e11ca13cd#polycard_client=recommendations_home_affiliate-profile&wid=MLB7645819580&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=40cade82-ad70-42b7-8832-022e636a7dd8&tracking_id=0d1f5212-6a90-4d09-9826-5350b408ca69&c_id=/home/card-featured/element&c_uid=53011f92-765d-4245-8940-395906d40186",
     "titulo": "Tênis Adidas Response Runner 2",
     "preco_atual": 196.0,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795522327.0278423
-  },
-  {
-    "id": "MAGALU_242558400",
-    "titulo": "Smartphone Motorola Moto G37 128GB 5G 4GB RAM +8GB RAM Boost Azul Náutico 6,7\" Câm. 50MP + Selfie 8MP",
-    "preco_atual": 1079.1,
-    "preco_original": 2199.0,
-    "desconto": 50,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-azul-nautico-67-cam-50mp-selfie-8mp/p/242558400/te/srmt/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-azul-nautico-67-cam-50mp-selfie-8mp/magazineluiza/242558400/2793aa7c221e598359d202036109c4a0.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795522327.0278344
-  },
-  {
-    "id": "MAGALU_GCA1C54734",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 399.99,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/gca1c54734/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-026-38/7673838e317b35737cd8e51920d244e3.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795522327.0278249
-  },
-  {
-    "id": "ML_MLBU5979027942",
-    "titulo": "Monitor Gamer Tcl 25\" Qled Mini Led 300Hz Full Hd G64 1ms (GtG) Freesync Hdr 600 nits 25G64",
-    "preco_atual": 890.0,
-    "preco_original": 2300.0,
-    "desconto": 61,
-    "link_afiliado": "https://www.mercadolivre.com.br/monitor-gamer-tcl-25-qd-mini-led-full-hd-g64-300hz-25g64/up/MLBU5979027942?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/266379859617954354614667175747.png",
-    "cupom": "MELIGARANTE",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795464730.4301755
   }
 ]
