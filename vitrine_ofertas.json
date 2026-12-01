@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-watch9-smartwatch-40mm-bt-galaxy-ai-preto/p/MLB75829849?matt_event_ts=1796140984718&matt_d2id=458f50c0-dcc0-4647-91db-abf55bacb27a&matt_tracing_id=6182b5f6-f806-4ffc-885c-afa092fc6b47#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=27411046-604c-40f4-b47d-6871770b6fc6&tracking_id=b07b6d2e-5b86-4ceb-ba0b-3ebdf4b5947e&c_id=/home/card-featured/element&c_uid=00720b45-4b48-46db-a50f-d79a84f51f1a",
+    "titulo": "Samsung Galaxy Watch9 Smartwatch 40mm Bt, Galaxy Ai - Preto",
+    "preco_atual": 1133.15,
+    "preco_original": 2399.0,
+    "desconto": 52,
+    "link_afiliado": "https://www.mercadolivre.com.br/samsung-galaxy-watch9-smartwatch-40mm-bt-galaxy-ai-preto/p/MLB75829849?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/207306148117961393953283930799.png",
+    "cupom": "HOMETECH",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796141557.4622855
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/p/heec3bh14a/et/elit/?seller_id=eletrosid",
     "titulo": "Smart Tv 43 Philco Led Roku Tv Dolby Audio Ptv43va4regb",
     "preco_atual": 1471.55,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795457438.3541517
-  },
-  {
-    "id": "ML_MLB27727511",
-    "titulo": "Ar Condicionado LG Inverter Smart Voice AI 12.000 BTUs Frio R-32",
-    "preco_atual": 1949.0,
-    "preco_original": 2449.0,
-    "desconto": 20,
-    "link_afiliado": "https://www.mercadolivre.com.br/ar-condicionado-lg-inverter-smart-voice-ai-12000-btus-frio-r-32/p/MLB27727511?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/940982825317954562766202087346.png",
-    "cupom": "MELIGARANTE",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795457438.3541434
   }
 ]
