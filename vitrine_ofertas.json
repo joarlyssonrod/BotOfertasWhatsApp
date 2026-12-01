@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/p/heec3bh14a/et/elit/?seller_id=eletrosid",
+    "titulo": "Smart Tv 43 Philco Led Roku Tv Dolby Audio Ptv43va4regb",
+    "preco_atual": 1471.55,
+    "preco_original": 2990.0,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/p/heec3bh14a/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/eletrosid/ph167/64617ea06ea665b7f9c1fade14d262c5.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796134260.602772
+  },
+  {
+    "id": "https://www.amazon.com.br/Celular-Samsung-Galaxy-C%C3%83%C2%A2mera-Qu%C3%83%C2%A1drupla/dp/B0GKQBYWTY?tag=promobit-d-20",
+    "titulo": "Celular Samsung Galaxy S26 Ultra 5G 1TB 16GB RAM Câmera Quádrupla Tela Grande de 6.9\" - Preto",
+    "preco_atual": 6893.5,
+    "preco_original": 13099.0,
+    "desconto": 47,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GKQBYWTY?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/747984523817961306714099673003.jpg",
+    "cupom": "SAMSUNG250 e SAMSUNG5",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796134260.6027641
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B0CT922NH7/ref=sspa_dk_detail_13?pd_rd_wg=S0kQN&pd_rd_w=Dn7do&content-id=amzn1.sym.01db1132-7a41-4b6b-bb8e-16b3635a59d0&pd_rd_r=8cd094d6-08fa-42f4-b696-640016caac95&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&tag=promobit-d-20",
+    "titulo": "JBL Cinema SB180 Soundbar 2.1 Canais com Subwoofer Sem Fio Preta | Bluetooth Dolby Digital HDMI ARC Entrada Óptica",
+    "preco_atual": 670.1,
+    "preco_original": 879.0,
+    "desconto": 23,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0CT922NH7?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/600956971717960761304737972880.jpg",
+    "cupom": "ULTIMOBLACK + PIX NO CARRINHO",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796134260.6027508
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/dkhaf92ckb/in/nass/?seller_id=asus",
     "titulo": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
     "preco_atual": 2023.12,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795457438.3541434
-  },
-  {
-    "id": "ML_MLBU5682834787",
-    "titulo": "Console Nintendo Switch 2 Bundle Ea Sports Fc 27",
-    "preco_atual": 3509.1,
-    "preco_original": 4199.0,
-    "desconto": 16,
-    "link_afiliado": "https://www.mercadolivre.com.br/console-nintendo-switch-2-bundle-ea-sports-fc-27/up/MLBU5682834787?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/450632248917954526243063938664.png",
-    "cupom": "OFFPRATECH",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795457438.3541224
-  },
-  {
-    "id": "SHOPEE_22899652875",
-    "titulo": "Chinelo Ortopédico Adulto/Juvenil 2026",
-    "preco_atual": 53.99,
-    "preco_original": 99.98148148148148,
-    "desconto": 46,
-    "link_afiliado": "https://s.shopee.com.br/3LSdSYinHq",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mrtf47ohu7t184",
-    "cupom": "",
-    "vendas": 1877,
-    "loja": "Shopee",
-    "timestamp": 1795450326.287404
-  },
-  {
-    "id": "SHOPEE_58207585208",
-    "titulo": "Chinelo de Dedo Masculino Tira Tecido Leve Antiderrapante Praia Piscina John Oliver...",
-    "preco_atual": 44.99,
-    "preco_original": 80.33928571428571,
-    "desconto": 44,
-    "link_afiliado": "https://s.shopee.com.br/2VtWT1lxyX",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-ml7y33sssu87c1",
-    "cupom": "",
-    "vendas": 486,
-    "loja": "Shopee",
-    "timestamp": 1795450326.2873986
   }
 ]
