@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/B0DSY3357V?tag=promobit-d-20",
+    "titulo": "Samsung Galaxy S25 5G 256GB Verde",
+    "preco_atual": 3299.0,
+    "preco_original": 6999.0,
+    "desconto": 52,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0DSY3357V?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/774891591917961725554690621653.jpg",
+    "cupom": "SAMSUNG200",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796220851.5888765
+  },
+  {
     "id": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a57-128gb-azul-escuro-5g-fone-de-ouvido-bluetooth-samsung-buds-core/divulgador/oferta/239222100/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Samsung Galaxy A57 128GB 5G + Fone Samsung Buds Core",
     "preco_atual": 1642.3,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795536674.0410435
-  },
-  {
-    "id": "ML_MLB78949324",
-    "titulo": "Celular Samsung Galaxy S26 FE 128GB, 8GB RAM Tela 6,7\" Grafite",
-    "preco_atual": 1928.0,
-    "preco_original": 5499.0,
-    "desconto": 64,
-    "link_afiliado": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela-67-grafite/p/MLB78949324?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/302415480017955251083703658389.png",
-    "cupom": "OFFPRATECH",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795536674.041035
   }
 ]
