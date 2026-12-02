@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/magalu/divulgador/oferta/239225200/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smartphone Samsung Galaxy A57 128GB Cinza - 5G + Smartband Samsung Galaxy Fit3 Prata",
+    "preco_atual": 1643.0,
+    "preco_original": 4098.0,
+    "desconto": 59,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/magalu/p/239225200/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/809666338317961783037530878625.jpg",
+    "cupom": "MAGALU200",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796235280.04925
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/564780452/55450760237?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAwnv2Kh4RQ1VGNF3fX2XswW3JCWMTG12VSyi3ay74iOqkQxrIIAmSSw8V4JMSxpbQO7JOy7FSGnm55KcsaK3PYe8BkGzIUq1G-FUurJsi35YfxTMPiJuNykLkLVvml3Hp7BpUWBH3EKSMuLf36MP-5YaOMp0Yef1K91z8IclKTHTLOkMayuWYot_wMyJn1VZZhjiQw&mmp_pid=an_18140170000&uls_trackid=5796a13800fl&utm_campaign=id_fb51ec53ca009e66&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fxtcq7txv8hd",
+    "titulo": "Monitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C",
+    "preco_atual": 1300.13,
+    "preco_original": 2828.3,
+    "desconto": 54,
+    "link_afiliado": "https://s.shopee.com.br/60Td7uFi7T?lp=aff",
+    "link_imagem": "https://i.promobit.com.br/500/459939694317962335765535947760.jpg",
+    "cupom": "TECHTUDO10PB",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1796235280.04924
+  },
+  {
     "id": "https://www.amazon.com.br/dp/B0DSY3357V?tag=promobit-d-20",
     "titulo": "Samsung Galaxy S25 5G 256GB Verde",
     "preco_atual": 3299.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795543863.946842
-  },
-  {
-    "id": "MAGALU_AG0CG2HB24",
-    "titulo": "Jogo Grand Theft Auto GTA VI, PS5 - TT000272PS5",
-    "preco_atual": 345.0,
-    "preco_original": 449.9,
-    "desconto": 23,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/jogo-grand-theft-auto-gta-vi-ps5-tt000272ps5-playstation/p/ag0cg2hb24/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/904578984817955383495525579386.png",
-    "cupom": "CUPOMLU",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795543863.9468307
-  },
-  {
-    "id": "MAGALU_240351900",
-    "titulo": "Galaxy Watch 8 Bluetooth 40 mm",
-    "preco_atual": 979.1,
-    "preco_original": 2999.0,
-    "desconto": 67,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartwatch-samsung-galaxy-watch8-40mm-grafite-32gb-bluetooth/p/240351900/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/838312537117954714093443410782.png",
-    "cupom": "CARTEIRA100",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795536674.0410435
   }
 ]
