@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/impressora-canon-pixma-g3110/p/MLB52162730?matt_event_ts=1796321040590&matt_d2id=27aaedec-95c1-401a-90d5-e11f01a386f8&matt_tracing_id=f9a9ea87-145a-46f2-b3b8-1986ef9e49c1#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=98649e6b-d648-4064-bdce-0730f780b018&tracking_id=7d3ef9e9-8718-4474-9d1d-52cf682f70f7&c_id=/home/card-featured/element&c_uid=1a44a741-5140-4df5-915e-d10d8b76d531",
+    "titulo": "Impressora Canon Pixma G3110",
+    "preco_atual": 657.0,
+    "preco_original": 1099.0,
+    "desconto": 40,
+    "link_afiliado": "https://www.mercadolivre.com.br/impressora-canon-pixma-g3110/p/MLB52162730?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/509815571217963196226462030474.png",
+    "cupom": "CASAMELI",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796321508.4467645
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a07-4g-256gb-preto/p/ejac9k87kc/te/ga07/?seller_id=negociunoficial",
+    "titulo": "Smartphone Samsung Galaxy A07 4G 256GB Preto",
+    "preco_atual": 949.05,
+    "preco_original": 1269.0,
+    "desconto": 25,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a07-4g-256gb-preto/p/ejac9k87kc/te/ga07/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a07-4g-256gb-preto/negociunoficial/13668/b35211e48db73d5a8728275c07f1741a.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796321508.4467533
+  },
+  {
     "id": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?matt_event_ts=1796313685369&matt_d2id=aef930bc-14e4-438f-9ad9-573821416c65&matt_tracing_id=0cac2996-9fa6-4b8a-a555-d727185aa180#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3877dd20-6c15-499a-9fe3-cc5f69634d36&tracking_id=f42a7b6f-bdf8-4de4-8000-1f0c56f99494&c_id=/home/card-featured/element&c_uid=dc1d1647-5243-4e36-9014-18d71831ea4a",
     "titulo": "iPhone 17e 256GB Preto - Distribuidor Autorizado",
     "preco_atual": 3719.94,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795651805.5030777
-  },
-  {
-    "id": "MAGALU_FCH9633B6G",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 229.99,
-    "preco_original": 399.99,
-    "desconto": 42,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/fch9633b6g/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-38/068d0db9bf0a94b967e157418ed9abb9.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795630252.110434
-  },
-  {
-    "id": "SHOPEE_22798517148",
-    "titulo": "Pegboard G Premium Mdf Setup Gamer Home Office  Preto",
-    "preco_atual": 78.85,
-    "preco_original": 394.25000000000006,
-    "desconto": 80,
-    "link_afiliado": "https://s.shopee.com.br/gRvD0ICg5",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mrbnr0ke53ph59",
-    "cupom": "",
-    "vendas": 625,
-    "loja": "Shopee",
-    "timestamp": 1795608748.868132
   }
 ]
