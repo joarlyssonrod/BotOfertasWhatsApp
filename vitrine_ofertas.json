@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?matt_event_ts=1796313685369&matt_d2id=aef930bc-14e4-438f-9ad9-573821416c65&matt_tracing_id=0cac2996-9fa6-4b8a-a555-d727185aa180#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3877dd20-6c15-499a-9fe3-cc5f69634d36&tracking_id=f42a7b6f-bdf8-4de4-8000-1f0c56f99494&c_id=/home/card-featured/element&c_uid=dc1d1647-5243-4e36-9014-18d71831ea4a",
+    "titulo": "iPhone 17e 256GB Preto - Distribuidor Autorizado",
+    "preco_atual": 3719.94,
+    "preco_original": 5799.0,
+    "desconto": 35,
+    "link_afiliado": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/540550717917962536338738118832.png",
+    "cupom": "NO PLANO SEMPRE NOVO",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796314218.5724065
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/air-fryer-kitchen-art-16l-4-em-1-com-espeto-rotisserie-kaf16a-110v-philco/p/bd8agkhd00/ep/efso/?seller_id=lojawebcontinentalmarketplace",
+    "titulo": "Air Fryer Kitchen Art 16L 4 em 1 com Espeto Rotisserie KAF16A 110V - Philco",
+    "preco_atual": 431.11,
+    "preco_original": 593.9,
+    "desconto": 27,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/air-fryer-kitchen-art-16l-4-em-1-com-espeto-rotisserie-kaf16a-110v-philco/p/bd8agkhd00/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/air-fryer-kitchen-art-16l-4-em-1-com-espeto-rotisserie-kaf16a-110v-philco/lojawebcontinentalmarketplace/mkp006176000217/b06709a75d531537df6a27e78b7bfc26.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796314218.5723972
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/ad19ja298c/es/oedc/?seller_id=zattini",
     "titulo": "Tênis Adidas Response Runner 2 Masculino",
     "preco_atual": 249.99,
@@ -1012,31 +1038,5 @@
     "vendas": 625,
     "loja": "Shopee",
     "timestamp": 1795608748.868132
-  },
-  {
-    "id": "MAGALU_KAHA4G3D6A",
-    "titulo": "Tênis Asics Gel-Thunderlight 2 Masculino",
-    "preco_atual": 198.54,
-    "preco_original": 459.99,
-    "desconto": 56,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-thunderlight-2-masculino/p/kaha4g3d6a/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-gel-thunderlight-2-masculino/netshoes/sg4-02l7-004-42/1e87483079eca3ba04f515b9f64d72b5.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795608748.8681247
-  },
-  {
-    "id": "MAGALU_242054600",
-    "titulo": "Samsung Galaxy Watch9 Smartwatch 40mm BT Galaxy AI Cristal de Safira Preto",
-    "preco_atual": 1419.1,
-    "preco_original": 2999.0,
-    "desconto": 52,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/samsung-galaxy-watch9-smartwatch-40mm-bt-galaxy-ai-cristal-de-safira-preto/p/242054600/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/800274231317955358549134742204.png",
-    "cupom": "LU200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795565646.2493143
   }
 ]
