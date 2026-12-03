@@ -1,5 +1,44 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/smartphone-motorola-edge-70-fusion-256gb-5g-12gb-ram-12gb-ram-boost-verde-68-cam-dupla-50mp-13mp-selfie-32mp/divulgador/oferta/242557900/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smartphone Motorola Edge 70 Fusion 256GB 5G 12GB RAM Verde 68 Cam Dupla 50MP 13MP Selfie 32MP",
+    "preco_atual": 1697.2,
+    "preco_original": 3799.0,
+    "desconto": 55,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-256gb-5g-12gb-ram-12gb-ram-boost-verde-68-cam-dupla-50mp-13mp-selfie-32mp/p/242557900/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/850367186417962474923792636712.png",
+    "cupom": "MOTOROLA200",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796256785.8399017
+  },
+  {
+    "id": "https://www.amazon.com.br/Celular-Samsung-Galaxy-C%C3%A2mera-Qu%C3%A1drupla/dp/B0GKQFR5FQ",
+    "titulo": "Celular Samsung Galaxy S26 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla, Tela Grande de 6.9\" - Azul",
+    "preco_atual": 6998.76,
+    "preco_original": 11499.0,
+    "desconto": 39,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GKQFR5FQ?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61u92fFIOQL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796256785.8398921
+  },
+  {
+    "id": "https://www.amazon.com.br/Controle-sem-fio-PlayStation-DualSenseTM/dp/B0FY6Y9WZT",
+    "titulo": "Controle sem fio PlayStation DualSense™ – Midnight Black",
+    "preco_atual": 399.0,
+    "preco_original": 499.9,
+    "desconto": 20,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796256785.8398838
+  },
+  {
     "id": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-s25-256gb-prata-5g-smartwatch-samsung-galaxy-watch8-40mm-grafite/divulgador/oferta/239216700/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smartphone Samsung Galaxy S25 256GB Prata",
     "preco_atual": 3917.4,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795565646.2492967
-  },
-  {
-    "id": "SHOPEE_58256853481",
-    "titulo": "INOVA Caixa De Som Bluetooth 8W TWS Caixinha Portátil IPX6 Som Estéreo Graves...",
-    "preco_atual": 79.99,
-    "preco_original": 228.54285714285714,
-    "desconto": 65,
-    "link_afiliado": "https://s.shopee.com.br/W8U4sWGj7",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mtgcz78bqdxc5e",
-    "cupom": "",
-    "vendas": 671,
-    "loja": "Shopee",
-    "timestamp": 1795558289.9266224
-  },
-  {
-    "id": "SHOPEE_44969293984",
-    "titulo": "Astgn X Basike 160w de potência120W RMS Caixa De Som Portátil Bluetooth Som Potente...",
-    "preco_atual": 445.99,
-    "preco_original": 991.088888888889,
-    "desconto": 55,
-    "link_afiliado": "https://s.shopee.com.br/9fMizixN7X",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-82583-mubutkquqp6vd9",
-    "cupom": "",
-    "vendas": 20,
-    "loja": "Shopee",
-    "timestamp": 1795558289.926618
-  },
-  {
-    "id": "MAGALU_EBKD328FG2",
-    "titulo": "Tênis Adidas X PLR Path Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 399.99,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/ebkd328fg2/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-x-plr-path-masculino/netshoes/fb9-3772-026-41/b4df10ae143cca83d246152579e4d659.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795558289.9266136
   }
 ]
