@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/ad19ja298c/es/oedc/?seller_id=zattini",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 399.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/ad19ja298c/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-42/068d0db9bf0a94b967e157418ed9abb9.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796307274.166996
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-forno-oven-12l-mondial-vermelho-inox-2000w-afon12lri/p/dfh864g7h1/ep/efso/?seller_id=mercadofacilstore",
     "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial Vermelho Inox 2000W AFON12LRI",
     "preco_atual": 419.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795565646.2493143
-  },
-  {
-    "id": "ML_MLBU1987513774",
-    "titulo": "Good Girl Carolina Herrera Edp - Perfume Feminino 150ml",
-    "preco_atual": 589.0,
-    "preco_original": 1145.9,
-    "desconto": 48,
-    "link_afiliado": "https://www.mercadolivre.com.br/good-girl-carolina-herrera-edp-perfume-feminino-150ml/up/MLBU1987513774?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/743179290617955403018912535359.png",
-    "cupom": "VOCEDEZ",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795565646.2493072
   }
 ]
