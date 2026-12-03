@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/tenis-adidas-vl-move/divulgador/oferta/gda4k8e7c3/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Tênis Adidas Vl Move",
+    "preco_atual": 150.0,
+    "preco_original": 249.99,
+    "desconto": 40,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-vl-move/p/gda4k8e7c3/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/389319025217963033532518472309.png",
+    "cupom": "CUPOMDALU40",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796335961.360155
+  },
+  {
     "id": "https://www.mercadolivre.com.br/gabinete-geometric-future-model-2-the-ark-mesh-branco-para/p/MLB63018765?matt_event_ts=1796328229557&matt_d2id=59badbb6-b6cb-48eb-9eed-0de7963f6d68&matt_tracing_id=1365b300-b986-4d08-a37a-0f302ad845cc#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=7a381e1d-5d0e-4e07-bdd2-00e345568a0c&tracking_id=86c12624-2954-495d-a04e-2d23835ce93a&c_id=/home/card-featured/element&c_uid=6b5ab6b0-1309-4498-8df8-cebc95ba6b08",
     "titulo": "Gabinete The Ark Mesh Branco",
     "preco_atual": 483.12,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795709579.7430253
-  },
-  {
-    "id": "MAGALU_EKG7679CD0",
-    "titulo": "Tênis New Balance 480 Low Masculino - Preto",
-    "preco_atual": 149.99,
-    "preco_original": 549.99,
-    "desconto": 72,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-new-balance-480-low/p/ekg7679cd0/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/923253834017956509749608103082.png",
-    "cupom": "CUPOMLU",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795709579.7430155
   }
 ]
