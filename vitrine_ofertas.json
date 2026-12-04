@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/B0GVT85MNH?social_share=cm_sw_r_apan_dp_FVV7PK3B7DJ6EZ47Z7QX&tag=promobit-d-20",
+    "titulo": "Celular Samsung Galaxy A37 5G 128GB 6GB RAM Câmera 50MP (Verde)",
+    "preco_atual": 1232.75,
+    "preco_original": 3299.0,
+    "desconto": 62,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GVT85MNH?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/279008952517963834494144435132.jpg",
+    "cupom": "SAMSUNGSMART + 15IMPERDIVEL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796393641.809109
+  },
+  {
     "id": "https://www.magazineluiza.com.br/celular-samsung-galaxy-s25-256gb-prata-5g-fone-de-ouvido-bluetooth-samsung-galaxy-buds/divulgador/oferta/239287900/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Celular Samsung Galaxy S25 256GB Prata - 5G + Fone de Ouvido Bluetooth Samsung Galaxy Buds",
     "preco_atual": 3647.4,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795738340.6794112
-  },
-  {
-    "id": "MAGALU_BH65A2D3KJ",
-    "titulo": "Notebook Lenovo LOQ 15IRX9 Intel Core i5-13450HX 8GB 512GB SSD RTX 3050 Linux - 83KHS00000",
-    "preco_atual": 3825.0,
-    "preco_original": 5099.0,
-    "desconto": 25,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-lenovo-loq-15irx9-intel-core-i5-13450hx-8gb-512gb-ssd-rtx-3050-linux-83khs00000/p/bh65a2d3kj/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/234699468217956342005756336930.png",
-    "cupom": "NOTE10",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795738340.6794007
   }
 ]
