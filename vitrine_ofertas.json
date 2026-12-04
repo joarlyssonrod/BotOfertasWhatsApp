@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/B0BQ3MDQF1?language=pt-BR&btn_type=ss&tag=promobit-d-20",
+    "titulo": "Elements Cadeira de Escritorio Ergonômica Astra com Apoio Lombar e Cabeça Preta",
+    "preco_atual": 604.02,
+    "preco_original": 670.4622,
+    "desconto": 10,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0BQ3MDQF1?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/547192841217963990494286040127.jpg",
+    "cupom": "IMPERDIVEL30",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796400706.415117
+  },
+  {
     "id": "https://www.amazon.com.br/dp/B0GVT85MNH?social_share=cm_sw_r_apan_dp_FVV7PK3B7DJ6EZ47Z7QX&tag=promobit-d-20",
     "titulo": "Celular Samsung Galaxy A37 5G 128GB 6GB RAM Câmera 50MP (Verde)",
     "preco_atual": 1232.75,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795738340.679419
-  },
-  {
-    "id": "AMAZON_B0GYG4P437",
-    "titulo": "Notebook Dell 15, Intel Core 3 100U 13ª Geração, 8 GB RAM DDR5, 512GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Windows 11 Home, 1 Ano de Garantia — DC15-C3100-A20",
-    "preco_atual": 3199.0,
-    "preco_original": 4399.0,
-    "desconto": 27,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0GYG4P437?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/5152rTpvy5L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795738340.6794112
   }
 ]
