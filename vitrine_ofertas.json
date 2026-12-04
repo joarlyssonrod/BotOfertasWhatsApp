@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/nintendo-switch-2-2026-256gb-2-controles-joy-con-2-preto-com-ea-sports-fc-27/divulgador/oferta/242609300/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Nintendo Switch 2 256GB 2 Controles Preto",
+    "preco_atual": 3555.07,
+    "preco_original": 4899.0,
+    "desconto": 27,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/nintendo-switch-2-2026-256gb-2-controles-joy-con-2-preto-com-ea-sports-fc-27/p/242609300/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/739735117117964026669273349420.png",
+    "cupom": "LU350",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796422237.9939594
+  },
+  {
     "id": "https://www.amazon.com.br/dp/B0BQ3MDQF1?language=pt-BR&btn_type=ss&tag=promobit-d-20",
     "titulo": "Elements Cadeira de Escritorio Ergonômica Astra com Apoio Lombar e Cabeça Preta",
     "preco_atual": 604.02,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795738340.6794257
-  },
-  {
-    "id": "MAGALU_JD99KKAD78",
-    "titulo": "Fritadeira Inox DiamondTech Oster 7,5L com Visor Transparente",
-    "preco_atual": 379.91,
-    "preco_original": 1099.0,
-    "desconto": 65,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-inox-diamondtech-oster-75l-com-visor-transparente/p/jd99kkad78/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-inox-diamondtech-oster-75l-com-visor-transparente/osteroficial/18940/a39937e3169b7dafb7fb613e7becb18b.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795738340.679419
   }
 ]
