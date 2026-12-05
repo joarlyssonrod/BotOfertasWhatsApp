@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://www.amazon.com.br/Vonder-Kit-de-Ferramentas/dp/B07B2XB9D4/?tag=promobit-d-20",
+    "titulo": "Vonder, Parafusadeira E Furadeira 12 V",
+    "preco_atual": 62.18,
+    "preco_original": 242.08,
+    "desconto": 74,
+    "link_afiliado": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/696050869417964831931464189848.png",
+    "cupom": "IMPERDIVEL30",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796487265.6695268
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-hw-g-classic-gree-inverter-12k-frio-220v-r32/up/MLBU5291599664?pdp_filters=item_id%3AMLB5283346615&matt_event_ts=1796486747130&matt_d2id=ff8f3dae-4fdf-4e30-9fcf-f4c948118d61&matt_tracing_id=10b40919-2442-489a-a757-c00050a3ec08#polycard_client=recommendations_home_affiliate-profile&wid=MLB5283346615&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=2e8f220c-32cb-47de-9ec1-7bfeab6ebc08&tracking_id=c1d36651-de15-46b5-b367-d7ba330706d1&c_id=/home/card-featured/element&c_uid=54c0ece7-49a9-443f-9c9d-3517d67a47ef",
+    "titulo": "Ar Condicionado Gree G-classic Inverter 12.000 Btus",
+    "preco_atual": 1899.05,
+    "preco_original": 3412.17,
+    "desconto": 44,
+    "link_afiliado": "https://www.mercadolivre.com.br/ar-condicionado-hw-g-classic-gree-inverter-12k-frio-220v-r32/up/MLBU5291599664?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/943683486417964853374865631458.png",
+    "cupom": "LARCONECTADO",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796487265.6695206
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/jkcjae979g/es/oedc/?seller_id=zattini",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 399.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/jkcjae979g/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-39/068d0db9bf0a94b967e157418ed9abb9.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796487265.6695132
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/galaxy-a57-5g-128gb-cinza-galaxy-watch8-bt-40mm-grafite/p/MLB84230036?matt_event_ts=1796486485520&matt_d2id=4ed8ba7d-0baf-4260-9134-1e89c5129f7e&matt_tracing_id=1ac0d452-315e-4a5f-9e32-f48d033f4bc6#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=b90c466c-50c1-41f1-8c23-724fbe7a9ac0&tracking_id=6c81a654-01bf-4d94-96c8-0101484db79a&c_id=/home/card-featured/element&c_uid=1e65562c-c787-477b-b1f1-31af60a9d95a",
+    "titulo": "Smartphone Samsung Galaxy A57 5G 128GB Cinza com Smartwatch Galaxy Watch8 BT 40mm Grafite",
+    "preco_atual": 2314.0,
+    "preco_original": 2798.0,
+    "desconto": 17,
+    "link_afiliado": "https://www.mercadolivre.com.br/galaxy-a57-5g-128gb-cinza-galaxy-watch8-bt-40mm-grafite/p/MLB84230036?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/724053184117964852142183436417.png",
+    "cupom": "LARCONECTADO",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796487265.6695027
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/p/bhg3d3ajej/ep/efso/?seller_id=negociunoficial",
     "titulo": "Fritadeira Air Fryer Britânia BFR36A 4,2 Litros Preto 1500W 127V",
     "preco_atual": 232.75,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795803084.3538647
-  },
-  {
-    "id": "MAGALU_241762800",
-    "titulo": "Smart TV 43\" LG LB650 Full HD LCD 43LB6500PSB WebOS 26 2026",
-    "preco_atual": 1799.1,
-    "preco_original": 2699.0,
-    "desconto": 33,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-lg-lb650-full-hd-lcd-43lb6500psb-webos-26-2026/p/241762800/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-lg-lb650-full-hd-lcd-43lb6500psb-webos-26-2026/magazineluiza/241762800/fa928fbe1617c23c3e4218c239c3f56b.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795803084.3538537
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1248266601/58250692708",
-    "titulo": "Cerveja Premium 5L Barril Heineken",
-    "preco_atual": 64.0,
-    "preco_original": 166.67,
-    "desconto": 61,
-    "link_afiliado": "https://s.shopee.com.br/6AmvDCcaky?lp=aff",
-    "link_imagem": "https://i.promobit.com.br/500/271668981417957819619134585411.jpg",
-    "cupom": "C3RV3J410OFF",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1795795778.3741179
-  },
-  {
-    "id": "ML_MLBU5288199054",
-    "titulo": "Kit Starlink Mini X Internet Via Satélite (Antena + Roteador)",
-    "preco_atual": 359.2,
-    "preco_original": 699.0,
-    "desconto": 48,
-    "link_afiliado": "https://www.mercadolivre.com.br/kit-starlink-mini-x-internet-via-satelite-antena-router/up/MLBU5288199054?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/341995588717957873179600849779.png",
-    "cupom": "SOHOJEBF",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795788714.2714415
-  },
-  {
-    "id": "AMAZON_B0FY47ZRZF",
-    "titulo": "Ar Condicionado Split LG AI Smart Inverter Voice 9.000 BTUh Frio 220V",
-    "preco_atual": 1666.0,
-    "preco_original": 1849.2600000000002,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FY47ZRZF?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/297932655117957816598285512652.jpg",
-    "cupom": "BLACK100OFF",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795788714.2714295
   }
 ]
