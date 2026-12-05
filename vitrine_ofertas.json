@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/p/bhg3d3ajej/ep/efso/?seller_id=negociunoficial",
+    "titulo": "Fritadeira Air Fryer Britânia BFR36A 4,2 Litros Preto 1500W 127V",
+    "preco_atual": 232.75,
+    "preco_original": 319.0,
+    "desconto": 27,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/p/bhg3d3ajej/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/negociunoficial/12723/c35dd943ee4025e8dc84ac7b91f078c7.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796472693.684975
+  },
+  {
     "id": "https://www.magazineluiza.com.br/smart-tv-58-philips-4k-uhd-dled-58pug7011-78-google-tv-2026/divulgador/oferta/242607900/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smart TV 58\" Philips 4K UHD DLED 58PUG701178 Google TV 2026",
     "preco_atual": 2839.05,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795788714.2714295
-  },
-  {
-    "id": "MAGALU_241869700",
-    "titulo": "Smart TV 55\" TCL 4K UHD QLED 55T6C Google TV 2026",
-    "preco_atual": 2369.0,
-    "preco_original": 6198.0,
-    "desconto": 61,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-55-tcl-4k-uhd-qled-55t6c-google-tv-2026/p/241869700/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-55-tcl-4k-uhd-qled-55t6c-google-tv-2026/magazineluiza/241869700/919fd563775b1ec365ffb14bb9e9b91b.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795781571.758933
   }
 ]
