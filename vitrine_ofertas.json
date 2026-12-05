@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/carrinho-eletrico-jipe-vermelho-maxi-toys-12v-bluetooth-controle-remoto/p/MLB55902079?matt_event_ts=1796508275331&matt_d2id=403bb2b6-0916-4e9c-8284-d80530b69d17&matt_tracing_id=8eed27c0-3c2d-4e60-9fa2-889550580c1d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=9199e1a1-c9ba-400a-89ae-5e21a2939baa&tracking_id=ee74fb7e-5d63-43e7-a895-ccaaca133837&c_id=/home/card-featured/element&c_uid=0cc269db-2425-40bb-b397-183f21e218d8",
+    "titulo": "Jipe Elétrico Infantil 12V Bluetooth e Controle Remoto",
+    "preco_atual": 578.0,
+    "preco_original": 1599.9,
+    "desconto": 63,
+    "link_afiliado": "https://www.mercadolivre.com.br/carrinho-eletrico-jipe-vermelho-maxi-toys-12v-bluetooth-controle-remoto/p/MLB55902079?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/878426342017965077159931180656.png",
+    "cupom": "MUNDOINFANTIL",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796508867.1331668
+  },
+  {
     "id": "https://www.amazon.com.br/Vonder-Kit-de-Ferramentas/dp/B07B2XB9D4/?tag=promobit-d-20",
     "titulo": "Vonder, Parafusadeira E Furadeira 12 V",
     "preco_atual": 62.18,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1795803084.3538718
-  },
-  {
-    "id": "MAGALU_242558500",
-    "titulo": "Smartphone Motorola Moto G37 128GB 5G 4GB RAM +8GB RAM Boost Rosa 6,7\" Câm. 50MP + Selfie 8MP",
-    "preco_atual": 989.1,
-    "preco_original": 2199.0,
-    "desconto": 55,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-rosa-67-cam-50mp-selfie-8mp/p/242558500/te/srmt/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-rosa-67-cam-50mp-selfie-8mp/magazineluiza/242558500/db93d46f7cc195c386e956e9d8559fca.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795803084.3538647
   }
 ]
