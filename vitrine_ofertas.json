@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/smart-tv-58-philips-4k-uhd-dled-58pug7011-78-google-tv-2026/divulgador/oferta/242607900/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smart TV 58\" Philips 4K UHD DLED 58PUG701178 Google TV 2026",
+    "preco_atual": 2839.05,
+    "preco_original": 3449.0,
+    "desconto": 17,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-58-philips-4k-uhd-dled-58pug7011-78-google-tv-2026/p/242607900/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/907862660717964276118012315858.png",
+    "cupom": "LU200",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796429632.6520233
+  },
+  {
     "id": "https://www.magazineluiza.com.br/nintendo-switch-2-2026-256gb-2-controles-joy-con-2-preto-com-ea-sports-fc-27/divulgador/oferta/242609300/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Nintendo Switch 2 256GB 2 Controles Preto",
     "preco_atual": 3555.07,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795781571.758933
-  },
-  {
-    "id": "ML_MLB52056796",
-    "titulo": "Caixa de som LG XBOOM XL5T 200W com 12 horas de bateria",
-    "preco_atual": 648.72,
-    "preco_original": 1999.0,
-    "desconto": 67,
-    "link_afiliado": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-lg-xboom-200w-rms-12-horas-de-bateria-ipx4-iluminacao-de-festa-e-visor-de-pixel-led-xl5t/p/MLB52056796?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/606499524217957112676878482036.png",
-    "cupom": "VIPTECH",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795738340.6794257
   }
 ]
