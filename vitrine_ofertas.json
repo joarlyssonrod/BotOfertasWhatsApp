@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/B09FTL6HQW?m=A1ZZFT5FULY4LN&tag=promobit-d-20",
+    "titulo": "Horizon Forbidden West Edição Padrão - PlayStation 5",
+    "preco_atual": 135.91,
+    "preco_original": 279.9,
+    "desconto": 51,
+    "link_afiliado": "https://www.amazon.com.br/dp/B09FTL6HQW?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/974471889317965866218637122191.jpg",
+    "cupom": "GAMES15OFF",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796587961.6768847
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-67-verde/p/MLB79122898?matt_event_ts=1796587348227&matt_d2id=014e3168-6603-4f4b-bc18-cec832f990f0&matt_tracing_id=3063a29f-42d2-437a-8cb6-870ccca824d9#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=ee9a7df2-9122-4bce-bf1a-dabfdccb9939&tracking_id=f6903201-001c-48a4-9c76-4825edb0941e&c_id=/home/card-featured/element&c_uid=9301f435-fea5-49f9-8e65-17f30696ed5a",
+    "titulo": "Smartphone Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh, 6,7\"",
+    "preco_atual": 744.0,
+    "preco_original": 1399.0,
+    "desconto": 46,
+    "link_afiliado": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-67-verde/p/MLB79122898?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/878094281717965858329261199839.png",
+    "cupom": "PROMOTECH",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796587961.6768756
+  },
+  {
     "id": "https://www.amazon.com.br/dp/B0HKYBZRN1?lv=shuf&social_share=cm_sw_r_apin_dp_2YEC1R48SZJKRDP64ZTX&channelId=704&tag=promobit-d-20&plpRedirect=mhFallback",
     "titulo": "Bundle Nintendo Switch 2 + EA Sports FC 27",
     "preco_atual": 3799.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1795896691.2311423
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/300375300/52852826989",
-    "titulo": "Kit 03 a 10 Toalha de Louça Pano de Prato Branco Xadrez Grande 100% Algodão Alta Absorção Laune Haus",
-    "preco_atual": 13.0,
-    "preco_original": 60.42,
-    "desconto": 78,
-    "link_afiliado": "https://s.shopee.com.br/7fbkjHONIU?lp=aff",
-    "link_imagem": "https://i.promobit.com.br/500/385116892017958342258734096813.jpg",
-    "cupom": "50% VIP",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1795889599.4598284
-  },
-  {
-    "id": "MAGALU_DH9J2650G6",
-    "titulo": "Tênis Asics Gel-Nagoya 8 Masculino",
-    "preco_atual": 227.99,
-    "preco_original": 549.99,
-    "desconto": 58,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-nagoya-8-masculino/p/dh9j2650g6/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-gel-nagoya-8-masculino/netshoes/sg4-0260-220-44/3967da0baa12222185c974580caa8415.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795889599.4598224
   }
 ]
