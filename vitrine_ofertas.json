@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/cortador-grama-gasolina-75hp-224cc-24-polegadas-toyama/divulgador/oferta/hfjbf2d5j1/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Cortador Grama Gasolina 75HP 224cc 24 Polegadas - Toyama",
+    "preco_atual": 8490.82,
+    "preco_original": 12062.99,
+    "desconto": 29,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/cortador-grama-gasolina-75hp-224cc-24-polegadas-toyama/p/hfjbf2d5j1/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/878681693117965140722833777279.png",
+    "cupom": "CONSTRU300",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796516072.034006
+  },
+  {
+    "id": "https://www.magazineluiza.com.br/geladeira-electrolux-cycle-defrost-260l-super-freezer-duplex-branca-dc35a/divulgador/oferta/013070601/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Geladeira Electrolux Cycle Defrost 260L Super Freezer Duplex Branca DC35A",
+    "preco_atual": 1786.34,
+    "preco_original": 2113.13,
+    "desconto": 15,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/geladeira-electrolux-cycle-defrost-260l-super-freezer-duplex-branca-dc35a/p/013070601/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/301330095317965146113078588462.png",
+    "cupom": "LU200",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796516072.0339956
+  },
+  {
     "id": "https://www.mercadolivre.com.br/carrinho-eletrico-jipe-vermelho-maxi-toys-12v-bluetooth-controle-remoto/p/MLB55902079?matt_event_ts=1796508275331&matt_d2id=403bb2b6-0916-4e9c-8284-d80530b69d17&matt_tracing_id=8eed27c0-3c2d-4e60-9fa2-889550580c1d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=9199e1a1-c9ba-400a-89ae-5e21a2939baa&tracking_id=ee74fb7e-5d63-43e7-a895-ccaaca133837&c_id=/home/card-featured/element&c_uid=0cc269db-2425-40bb-b397-183f21e218d8",
     "titulo": "Jipe Elétrico Infantil 12V Bluetooth e Controle Remoto",
     "preco_atual": 578.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1795810382.8581991
-  },
-  {
-    "id": "MAGALU_241202100",
-    "titulo": "Smartphone Motorola Moto G67 5G 256GB 12GB (4GB RAM + 8GB RAM Boost) Câmera 50MP Sony Lytia 600 Tela 1.5K Extreme Amoled 120Hz Ultrarresistente",
-    "preco_atual": 1439.1,
-    "preco_original": 1999.0,
-    "desconto": 28,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g67-5g-256gb-12gb-4gb-ram-8gb-ram-boost-camera-50mp-sony-lytia-600-tela-1-5k-extreme-amoled-120hz-ultrarresistente/p/241202100/te/mg67/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g67-5g-256gb-12gb-4gb-ram-8gb-ram-boost-camera-50mp-sony-lytia-600-tela-1-5k-extreme-amoled-120hz-ultrarresistente/magazineluiza/241202100/840a4ebc0308ead5fb4db1853d79ecff.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795810382.8581872
-  },
-  {
-    "id": "ML_MLBU6068708132",
-    "titulo": "Ar Condicionado Split Inverter Tcl Semp 12000 Btus Frio 220v",
-    "preco_atual": 1349.0,
-    "preco_original": 3694.9,
-    "desconto": 63,
-    "link_afiliado": "https://www.mercadolivre.com.br/ar-condicionado-split-inverter-tcl-semp-12000-btus-frio-220v/up/MLBU6068708132?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/829547668817957955283689670986.png",
-    "cupom": "TECHONOMELI",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1795803084.3538718
   }
 ]
