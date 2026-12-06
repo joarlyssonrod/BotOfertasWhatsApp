@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/B0HKYBZRN1?lv=shuf&social_share=cm_sw_r_apin_dp_2YEC1R48SZJKRDP64ZTX&channelId=704&tag=promobit-d-20&plpRedirect=mhFallback",
+    "titulo": "Bundle Nintendo Switch 2 + EA Sports FC 27",
+    "preco_atual": 3799.0,
+    "preco_original": 4699.9,
+    "desconto": 19,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HKYBZRN1?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/747163464517965794148639876849.jpg",
+    "cupom": "GAMES15OFF",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796580825.9308205
+  },
+  {
     "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-ultra-5g-256gb-12gb-ram-camera-quadrupla-tela-grande-de-69-violeta/p/MLB65503990?matt_event_ts=1796573040349&matt_d2id=6b3bc331-160a-47eb-9269-ad1170d6a893&matt_tracing_id=f1229c58-f6df-4a84-959b-1fdfec1284dd#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=713c18d2-6fb9-49e1-97ed-80db1b20f719&tracking_id=de140288-ff5a-4675-aa89-de7c776e3333&c_id=/home/card-featured/element&c_uid=69f0ccab-2c67-4354-a973-a9d8d14dac04",
     "titulo": "Celular Samsung Galaxy S26 Ultra 5G 256GB 12GB RAM Câmera Quádrupla Tela Grande de 6.9\" Violeta",
     "preco_atual": 4349.1,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795889599.4598224
-  },
-  {
-    "id": "MAGALU_KG6DEBB8F3",
-    "titulo": "Detergente Ypê Clear 5l",
-    "preco_atual": 14.25,
-    "preco_original": 32.9,
-    "desconto": 56,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/detergente-ype-clear-5l/p/kg6debb8f3/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/244724501717958672369417524314.png",
-    "cupom": "MEBLACK15OFF",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795889599.4598143
   }
 ]
