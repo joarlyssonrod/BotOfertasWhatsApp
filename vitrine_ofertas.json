@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://www.amazon.com.br/clp/B0FDX5NC1G?lv=shuf&social_share=cm_sw_r_apan_dp_4ZCMNAE9QY7EJ4FYJ5MR&channelId=704&tag=promobit-d-20",
+    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT Galaxy AI - Grafite",
+    "preco_atual": 799.11,
+    "preco_original": 2399.0,
+    "desconto": 66,
+    "link_afiliado": "https://www.amazon.com.br/clp/B0FDX5NC1G?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/834435209817965953733482903925.jpg",
+    "cupom": "WATCHES 100",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796602441.6358793
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/jh6c813b1c/es/osnr/?seller_id=netshoes",
+    "titulo": "Tênis Adidas X PLR Path Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 399.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/jh6c813b1c/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-x-plr-path-masculino/netshoes/fb9-3772-006-39/648913994d12734476630aa5c734372d.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796602441.635873
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-split-hw-inverter-agratto-zen-12k-r32-fr-220/up/MLBU3947452046?pdp_filters=item_id%3AMLB6716034836&matt_event_ts=1796601913385&matt_d2id=e0bafb38-cd55-44e7-9c45-afb2a9d5f8ae&matt_tracing_id=5fadb90e-cb2e-4c5d-a79f-2a34c9608568#polycard_client=recommendations_home_affiliate-profile&wid=MLB6716034836&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3c1da309-43ca-4a0c-ab01-17f376dd7923&tracking_id=f72b422c-8aec-427a-ab85-2888073c6c9b&c_id=/home/card-featured/element&c_uid=c7bb38d3-f0dc-4cc8-8755-681c1f8f9bd5",
+    "titulo": "Ar-condicionado Split Hw Inverter Agratto Zen 12k R32 Fr 220 Branco 220v",
+    "preco_atual": 1619.0,
+    "preco_original": 1999.0,
+    "desconto": 19,
+    "link_afiliado": "https://www.mercadolivre.com.br/ar-condicionado-split-hw-inverter-agratto-zen-12k-r32-fr-220/up/MLBU3947452046?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/611369882717965606999935621058.png",
+    "cupom": "PROMOTECH",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796602441.6358657
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B0HKYBZRN1?tag=promobit-d-20",
+    "titulo": "Bundle Nintendo Switch 2 + EA Sports FC 27",
+    "preco_atual": 3922.41,
+    "preco_original": 4353.8751,
+    "desconto": 10,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HKYBZRN1?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/850473842417966007081276511924.jpg",
+    "cupom": "GAMES15OFF",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796602441.635856
+  },
+  {
     "id": "https://www.amazon.com.br/dp/B07XHBFNVP?m=A1ZZFT5FULY4LN&tag=promobit-d-20",
     "titulo": "Concrete Genie - PlayStation 4",
     "preco_atual": 50.91,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795968599.8112996
-  },
-  {
-    "id": "MAGALU_HG126224H9",
-    "titulo": "Fritadeira Air Fryer Gallant GFE05 Digital Family Sem Óleo 5L 1400w 127v",
-    "preco_atual": 222.0,
-    "preco_original": 281.18,
-    "desconto": 21,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/p/hg126224h9/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-gallant-gfe05-digital-family-sem-oleo-5l-1400w-127v/continentalcenter/301360340151000191/6488306487c24526864b998909ba808b.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795961670.1733453
-  },
-  {
-    "id": "AMAZON_B0FPYZD4Y5",
-    "titulo": "Samsung Galaxy A17 4G",
-    "preco_atual": 699.0,
-    "preco_original": 1599.0,
-    "desconto": 56,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/645149074017959509714099900817.jpg",
-    "cupom": "15IMPERDIVEL",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795954505.9504807
-  },
-  {
-    "id": "MAGALU_021756700",
-    "titulo": "Liquidificador Mondial Turbo Power L-99-FB - 3 Velocidades 550W",
-    "preco_atual": 49.99,
-    "preco_original": 99.99,
-    "desconto": 50,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/liquidificador-mondial-turbo-power-l-99-fb-preto-com-filtro-3-velocidades-550w/p/021756700/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/959110412117959050366934719266.png",
-    "cupom": "CUPOMBLACKLU30",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795954505.9504707
-  },
-  {
-    "id": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K",
-    "titulo": "Celular Samsung Galaxy A17 5g Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 Preto",
-    "preco_atual": 682.0,
-    "preco_original": 757.0200000000001,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/promotion/psp/A3FYKSNZYLX09K?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/702098571017958702253906032471.jpg",
-    "cupom": "OFERTAPARAVC",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1795911112.412134
   }
 ]
