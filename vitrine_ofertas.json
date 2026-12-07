@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip64-nfc-dual-sim-recursos-ia-preto/p/MLB75638683?matt_event_ts=1796681102391&matt_d2id=cdb4cd3f-a88c-417a-821e-2cb1dd2cced6&matt_tracing_id=3f1a2022-6532-4854-b25a-d4302ea42d9a#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=d66e87c6-03d9-492d-b52c-0cf76b90428d&tracking_id=6b574966-9c65-45a1-9bef-8d01cd3b4f05&c_id=/home/card-featured/element&c_uid=642dba46-826f-4cf7-8659-4d83453b724d",
+    "titulo": "Smartphone Samsung Galaxy A27 5G",
+    "preco_atual": 1169.0,
+    "preco_original": 2399.0,
+    "desconto": 51,
+    "link_afiliado": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip64-nfc-dual-sim-recursos-ia-preto/p/MLB75638683?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/613842639817966544141823028742.png",
+    "cupom": "OFERTATECHCASA",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796681655.6696885
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B0FCYJ336S?tag=promobit-d-20",
+    "titulo": "Smartphone Motorola Moto g86 512GB 8GB RAM",
+    "preco_atual": 1588.0,
+    "preco_original": 2799.0,
+    "desconto": 43,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FCYJ336S?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/127990790217966471285062199658.png",
+    "cupom": "ELETRONATAL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796681655.6696768
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel/p/MLB69330481?matt_event_ts=1796673923314&matt_d2id=6c9546d3-eba5-4964-ae5c-46e0fab4d429&matt_tracing_id=64dbc49d-4d3a-4cb4-9f44-126bba69f108#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=90c6d637-5ceb-4bbf-be78-d2de2cd09e8a&tracking_id=0f67b2cf-e0a0-4190-8545-c1c859bc2764&c_id=/home/card-featured/element&c_uid=28b54236-a486-4600-8bec-88488c472f14",
     "titulo": "Lavadora de Alta Pressão Aqua Power Mondial 1400w Lap-04-gy 220v",
     "preco_atual": 255.0,
@@ -1012,31 +1038,5 @@
     "vendas": 156,
     "loja": "Shopee",
     "timestamp": 1796076792.1363122
-  },
-  {
-    "id": "SHOPEE_58223311516",
-    "titulo": "Jogo Grand Theft Auto VI (GTA 6) PS5 - Code in Box Pré-venda",
-    "preco_atual": 374.27,
-    "preco_original": 415.4397,
-    "desconto": 10,
-    "link_afiliado": "https://s.shopee.com.br/7VINzEqc0C",
-    "link_imagem": "https://i.promobit.com.br/500/628067675117960754681690826042.jpg",
-    "cupom": "RESGATE NA ABA CUPONS SHOPEE",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796076792.1363065
-  },
-  {
-    "id": "SHOPEE_58269931079",
-    "titulo": "Antena de Internet Via Satélite Starlink Mini",
-    "preco_atual": 325.59,
-    "preco_original": 361.4049,
-    "desconto": 10,
-    "link_afiliado": "https://s.shopee.com.br/1LhkduE5XU",
-    "link_imagem": "https://i.promobit.com.br/500/570185582917960754094356220419.jpg",
-    "cupom": "RESGATE NA ABA CUPONS SHOPEE",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796076792.1362975
   }
 ]
