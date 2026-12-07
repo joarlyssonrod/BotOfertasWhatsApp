@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/MLB-4213041943-tnis-kappa-galaxy-masculino-feminino-academia-caminhada-_JM?searchVariation=185576599858&matt_event_ts=1796659336092&matt_d2id=a2b757a4-6770-4661-a0f7-c24258352da1&matt_tracing_id=cf1a77dc-5c1d-4d65-9ad1-7eee11fbd523#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=1d0a2188-5e99-4c66-85e5-40fc887e698f&tracking_id=d6d51695-58f4-4bb9-9260-2a1de171aba9&c_id=/home/card-featured/element&c_uid=f96d3d2a-dd6a-477f-99ee-7a3fe176711c",
+    "titulo": "Tenis Kappa Galaxy Masculino Feminino Academia Caminhada",
+    "preco_atual": 79.2,
+    "preco_original": 169.99,
+    "desconto": 53,
+    "link_afiliado": "https://produto.mercadolivre.com.br/MLB-4213041943-tnis-kappa-galaxy-masculino-feminino-academia-caminhada-_JM?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/667510895917966578622303962066.png",
+    "cupom": "MELI0R",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796660010.763336
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B005NCOKTM?tag=promobit-d-20",
+    "titulo": "Cooler Master Notepal L1 Base para Notebook",
+    "preco_atual": 36.5,
+    "preco_original": 40.515,
+    "desconto": 10,
+    "link_afiliado": "https://www.amazon.com.br/dp/B005NCOKTM?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/114074938017966582524847409321.jpg",
+    "cupom": "ACELERA45",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796660010.7633243
+  },
+  {
     "id": "https://www.magazineluiza.com.br/smart-tv-65-tcl-4k-uhd-qled-65p7l-google-tv-2026/divulgador/oferta/241502900/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smart TV 65\" TCL 4K UHD QLED 65P7L Google TV 2026",
     "preco_atual": 2849.1,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796048039.5339262
-  },
-  {
-    "id": "MAGALU_241689000",
-    "titulo": "Smart TV 65\" TCL 4K UHD SQD-Mini LED 65C7L Google TV 2026",
-    "preco_atual": 6014.05,
-    "preco_original": 14206.0,
-    "desconto": 57,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-65-tcl-4k-uhd-sqd-mini-led-65c7l-google-tv-2026/p/241689000/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/627267770117959572177197099426.png",
-    "cupom": "LU350",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795997518.5054832
-  },
-  {
-    "id": "MAGALU_242557800",
-    "titulo": "Smartphone Motorola Moto G37 128GB 5G 4GB RAM +8GB RAM Boost Grafite 6,7\" Câm. 50MP + Selfie 8MP",
-    "preco_atual": 989.1,
-    "preco_original": 2199.0,
-    "desconto": 55,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-grafite-67-cam-50mp-selfie-8mp/p/242557800/te/srmt/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g37-128gb-5g-4gb-ram-8gb-ram-boost-grafite-67-cam-50mp-selfie-8mp/magazineluiza/242557800/70ec611ecf5a8f6a27e8b18e55313273.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795997518.5054755
   }
 ]
