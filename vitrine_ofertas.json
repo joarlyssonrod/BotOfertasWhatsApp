@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/jogo-the-legend-of-zelda-ocarina-of-time-para-nintendo-switch-2-capa-regular/divulgador/oferta/242539200/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Jogo The Legend Of Zelda Ocarina Of Time para Nintendo Switch 2",
+    "preco_atual": 314.3,
+    "preco_original": 899.0,
+    "desconto": 65,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/jogo-the-legend-of-zelda-ocarina-of-time-para-nintendo-switch-2-capa-regular/p/242539200/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/918190398817966598277595465498.png",
+    "cupom": "FERIAS20",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796667244.0438993
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B0FCYJ336S?lv=shuf&social_share=cm_sw_r_apan_dp_FHCKETNQ6KB1B01DJY2Z&channelId=704&plpRedirect=mhFallback&tag=promobit-d-20",
+    "titulo": "Smartphone Motorola Moto g86 512GB 8GB RAM+12GB Ram Boost Tela 1.5K pOLED 50MP Sony camera OIS Moto AI videos em 4K",
+    "preco_atual": 1609.3,
+    "preco_original": 2799.0,
+    "desconto": 42,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FCYJ336S?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/618302447817966430389127236709.png",
+    "cupom": "ELETRONATAL",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796667244.043887
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/MLB-4213041943-tnis-kappa-galaxy-masculino-feminino-academia-caminhada-_JM?searchVariation=185576599858&matt_event_ts=1796659336092&matt_d2id=a2b757a4-6770-4661-a0f7-c24258352da1&matt_tracing_id=cf1a77dc-5c1d-4d65-9ad1-7eee11fbd523#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=1d0a2188-5e99-4c66-85e5-40fc887e698f&tracking_id=d6d51695-58f4-4bb9-9260-2a1de171aba9&c_id=/home/card-featured/element&c_uid=f96d3d2a-dd6a-477f-99ee-7a3fe176711c",
     "titulo": "Tenis Kappa Galaxy Masculino Feminino Academia Caminhada",
     "preco_atual": 79.2,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1796048039.533942
-  },
-  {
-    "id": "https://www.amazon.com.br/clp/B0FHWYPYF4",
-    "titulo": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-    "preco_atual": 107.91,
-    "preco_original": 149.9,
-    "desconto": 28,
-    "link_afiliado": "https://www.amazon.com.br/clp/B0FHWYPYF4?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/929923742017960459531772458036.jpg",
-    "cupom": "Ativar 10% Off",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796048039.5339355
-  },
-  {
-    "id": "MAGALU_241681500",
-    "titulo": "Freezer Vertical Electrolux 249L 1 Porta Inverter Efficient FEI27T",
-    "preco_atual": 2449.0,
-    "preco_original": 2943.33,
-    "desconto": 16,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/freezer-vertical-electrolux-249l-1-porta-inverter-efficient-fei27t/p/241681500/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/682056376617960355308706089694.png",
-    "cupom": "WMM200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796048039.5339262
   }
 ]
