@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel/p/MLB69330481?matt_event_ts=1796673923314&matt_d2id=6c9546d3-eba5-4964-ae5c-46e0fab4d429&matt_tracing_id=64dbc49d-4d3a-4cb4-9f44-126bba69f108#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=90c6d637-5ceb-4bbf-be78-d2de2cd09e8a&tracking_id=0f67b2cf-e0a0-4190-8545-c1c859bc2764&c_id=/home/card-featured/element&c_uid=28b54236-a486-4600-8bec-88488c472f14",
+    "titulo": "Lavadora de Alta Pressão Aqua Power Mondial 1400w Lap-04-gy 220v",
+    "preco_atual": 255.0,
+    "preco_original": 479.9,
+    "desconto": 46,
+    "link_afiliado": "https://www.mercadolivre.com.br/mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel/p/MLB69330481?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/152651027217966728362043850078.png",
+    "cupom": "02MELI",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796674442.9869254
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-4k-50-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-50qned70bsa/p/MLB75001430?matt_event_ts=1796673646320&matt_d2id=33ff1c3a-cc9f-4882-92cf-60a050497c19&matt_tracing_id=333edb94-9785-40c7-87e0-1f2ab25ca8e9#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=e263512b-f116-4417-98c8-037c3a37c008&tracking_id=38cbb539-cd2e-4c99-a7cc-c92014e78d45&c_id=/home/card-featured/element&c_uid=04232d12-14a8-4522-b2b9-5f2c40d5a7e2",
+    "titulo": "Smart TV LG 50\" QNED Mini LED 4K AI a7",
+    "preco_atual": 2079.0,
+    "preco_original": 3099.0,
+    "desconto": 32,
+    "link_afiliado": "https://www.mercadolivre.com.br/smart-tv-4k-50-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-50qned70bsa/p/MLB75001430?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/138735535417966711091425038951.png",
+    "cupom": "KFMELI",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796674442.9869149
+  },
+  {
     "id": "https://www.magazineluiza.com.br/jogo-the-legend-of-zelda-ocarina-of-time-para-nintendo-switch-2-capa-regular/divulgador/oferta/242539200/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Jogo The Legend Of Zelda Ocarina Of Time para Nintendo Switch 2",
     "preco_atual": 314.3,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1796076792.1362975
-  },
-  {
-    "id": "MAGALU_DF5J14204B",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 229.99,
-    "preco_original": 399.99,
-    "desconto": 42,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/df5j14204b/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-112-42/5e839a86433a0a1bbb1aa29cb7ccd64a.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796055236.9919908
-  },
-  {
-    "id": "AMAZON_B0HJB9STFM",
-    "titulo": "Apple AirPods 5 com Caixa de Carregamento Wireless",
-    "preco_atual": 974.0,
-    "preco_original": 1499.0,
-    "desconto": 35,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/623215599817960391094496951038.jpg",
-    "cupom": "15IMPERDIVEL",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796048039.533942
   }
 ]
