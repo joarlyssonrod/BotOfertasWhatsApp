@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/LEGO-Venusaur-Charizard-Blastoise-Conjunto/dp/B0G2SYW75X",
+    "titulo": "LEGO Pokémon Venusaur, Charizard e Blastoise, Conjunto 72153 (6.838 Peças)",
+    "preco_atual": 3675.83,
+    "preco_original": 5499.99,
+    "desconto": 33,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0G2SYW75X?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/81L7LfsaikL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796645432.442664
+  },
+  {
     "id": "https://www.amazon.com.br/clp/B0FDX5NC1G?lv=shuf&social_share=cm_sw_r_apan_dp_4ZCMNAE9QY7EJ4FYJ5MR&channelId=704&tag=promobit-d-20",
     "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT Galaxy AI - Grafite",
     "preco_atual": 799.11,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1795983080.50109
-  },
-  {
-    "id": "MAGALU_CAA452B16G",
-    "titulo": "Geladeira Frost Free Duplex 399 Litros Consul com Freezer Embaixo - CRE45MB",
-    "preco_atual": 2526.27,
-    "preco_original": 4748.0,
-    "desconto": 46,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/produto/p/caa452b16g/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/431221431217959118714216626432.png",
-    "cupom": "300BFELETRO",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1795968599.8112996
   }
 ]
