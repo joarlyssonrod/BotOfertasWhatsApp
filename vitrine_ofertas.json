@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/lapromotion/divulgador/oferta/dj0f1e1358/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smart TV 65 polegadas Philips 4K Ambilight 65Pug810078 Titan Os Hdr10+ Dolby Atmos",
+    "preco_atual": 2678.0,
+    "preco_original": 4999.0,
+    "desconto": 46,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/lapromotion/p/dj0f1e1358/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/132808430017966815374920606865.png",
+    "cupom": "PRESENTE320",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796760829.8796394
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g86-512gb-5g-12gb-12gb-ram-boost-inteligente-verde-escuro-67-cam-dupla-selfie-32mp/p/240979700/te/mg86/?seller_id=magazineluiza",
+    "titulo": "Smartphone Motorola Moto g86 512GB 5G 12GB +12GB RAM Boost Inteligente Verde Escuro 6,7\" Câm. Dupla + Selfie 32MP",
+    "preco_atual": 2069.1,
+    "preco_original": 2999.0,
+    "desconto": 31,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-moto-g86-512gb-5g-12gb-12gb-ram-boost-inteligente-verde-escuro-67-cam-dupla-selfie-32mp/p/240979700/te/mg86/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-moto-g86-512gb-5g-12gb-12gb-ram-boost-inteligente-verde-escuro-67-cam-dupla-selfie-32mp/magazineluiza/240979700/a2c9e1001bdfca0e8471efbb6cbb8245.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796760829.8796294
+  },
+  {
     "id": "https://s.shopee.com.br/3g5rupLBdR",
     "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
     "preco_atual": 469.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796170346.4627788
-  },
-  {
-    "id": "https://s.shopee.com.br/1qe2xsWxJQ",
-    "titulo": "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab",
-    "preco_atual": 19.9,
-    "preco_original": 39.8,
-    "desconto": 50,
-    "link_afiliado": "https://s.shopee.com.br/1qe2xsWxJQ",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mtgx7f7kk0le5a",
-    "cupom": "",
-    "vendas": 1385,
-    "loja": "Shopee",
-    "timestamp": 1796170346.46277
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/B0D9332XX9?tag=promobit-d-20",
-    "titulo": "Smartphone Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM Tela 7.60 - Azul",
-    "preco_atual": 4899.1,
-    "preco_original": 8473.06,
-    "desconto": 42,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0D9332XX9?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/598705078017961227015977426764.jpg",
-    "cupom": "IMPERDIVEL15",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796170346.4627626
   }
 ]
