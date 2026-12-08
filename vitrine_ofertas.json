@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/panificadora-britania-multipane-12-programas-550w-127v-branca/divulgador/oferta/adaac29k89/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Panificadora Britânia Multipane 12 Programas 550W",
+    "preco_atual": 329.0,
+    "preco_original": 650.9,
+    "desconto": 49,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/panificadora-britania-multipane-12-programas-550w-127v-branca/p/adaac29k89/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/715608124417966602301733647829.png",
+    "cupom": "FERIAS20",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796732051.1106882
+  },
+  {
+    "id": "https://s.shopee.com.br/5fqvtpspy9",
+    "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
+    "preco_atual": 469.0,
+    "preco_original": 700.0000000000001,
+    "desconto": 33,
+    "link_afiliado": "https://s.shopee.com.br/5fqvtpspy9",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+    "cupom": "",
+    "vendas": 843,
+    "loja": "Shopee",
+    "timestamp": 1796732051.1106741
+  },
+  {
     "id": "https://s.shopee.com.br/AAJI4Pi5Yq",
     "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
     "preco_atual": 469.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1796134260.6027508
-  },
-  {
-    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/dkhaf92ckb/in/nass/?seller_id=asus",
-    "titulo": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
-    "preco_atual": 2023.12,
-    "preco_original": 4999.0,
-    "desconto": 59,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/dkhaf92ckb/in/nass/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/asus/90nb0uj7-m01ze0/d6e35e4e9b2d3a945dc3338756cdfe49.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796127169.3213308
-  },
-  {
-    "id": "https://s.shopee.com.br/5qA8XSLJq3",
-    "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
-    "preco_atual": 427.9,
-    "preco_original": 701.4754098360655,
-    "desconto": 39,
-    "link_afiliado": "https://s.shopee.com.br/5qA8XSLJq3",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
-    "cupom": "",
-    "vendas": 446,
-    "loja": "Shopee",
-    "timestamp": 1796127169.3213186
   }
 ]
