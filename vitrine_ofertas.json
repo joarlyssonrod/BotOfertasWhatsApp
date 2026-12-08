@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://s.shopee.com.br/3g5rupLBdR",
+    "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
+    "preco_atual": 469.0,
+    "preco_original": 700.0000000000001,
+    "desconto": 33,
+    "link_afiliado": "https://s.shopee.com.br/3g5rupLBdR",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+    "cupom": "",
+    "vendas": 843,
+    "loja": "Shopee",
+    "timestamp": 1796753576.6298292
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6/p/MLB65276331?matt_event_ts=1796753001137&matt_d2id=a3e8f30e-33c3-433f-acbb-2ede374e1549&matt_tracing_id=6d8a4374-8158-4b55-98f2-ff5dc5bdcf3b#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=55381bab-69dd-40bc-8869-63b82e7de956&tracking_id=20c37e55-5a7c-4ab4-871c-8994d3e30c79&c_id=/home/card-featured/element&c_uid=ee3266c0-d15c-478b-a91c-8d38dd78824b",
+    "titulo": "Starlink Mini X Internet Via Satélite Com Antena Mini E Roteador Wi-fi 6",
+    "preco_atual": 339.79,
+    "preco_original": 474.55,
+    "desconto": 28,
+    "link_afiliado": "https://www.mercadolivre.com.br/starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6/p/MLB65276331?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/195397908717967523951391763292.png",
+    "cupom": "OFFPRATECHCASA",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796753576.6298215
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/dkhaf92ckb/in/nass/?seller_id=asus",
     "titulo": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
     "preco_atual": 2039.15,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1796170346.4627626
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kappa-zenit-masculino-k135-padrao/p/MLB81297504?matt_event_ts=1796155587048&matt_d2id=d35caf78-0909-4aaf-a1bc-7ac7b4c86248&matt_tracing_id=7326c464-c034-49e7-96eb-0c7509e679fa#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=cdf75525-644b-43f6-9aee-e839d7ba3b02&tracking_id=5ac786db-6cee-4480-8b9d-735bf8f80e87&c_id=/home/card-featured/element&c_uid=bf1e1fe7-79a5-41cc-9a38-8776340638fa",
-    "titulo": "Tênis Mizuno Wave Inspire 18 Esportivo Treino Academia Full Pretobranco Geométrico 41",
-    "preco_atual": 112.31,
-    "preco_original": 468.21,
-    "desconto": 76,
-    "link_afiliado": "https://www.mercadolivre.com.br/kappa-zenit-masculino-k135-padrao/p/MLB81297504?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/254955662017961470559103785099.png",
-    "cupom": "MODODIVA",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796156078.0958517
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/celular-samsung-galaxy-s25-256gb-azul-marinho-5g-fone-de-ouvido-bluetooth-samsung-buds-core/divulgador/oferta/239281400/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Celular Samsung Galaxy S25 256GB Azul Marinho - 5G + Fone de Ouvido Bluetooth Samsung Buds Core",
-    "preco_atual": 3398.99,
-    "preco_original": 7882.9,
-    "desconto": 56,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/celular-samsung-galaxy-s25-256gb-azul-marinho-5g-fone-de-ouvido-bluetooth-samsung-buds-core/p/239281400/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/853329300617961378278635681465.png",
-    "cupom": "MAGALU300",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796156078.095844
   }
 ]
