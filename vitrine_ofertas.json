@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://s.shopee.com.br/AAJI4Pi5Yq",
+    "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
+    "preco_atual": 469.0,
+    "preco_original": 700.0000000000001,
+    "desconto": 33,
+    "link_afiliado": "https://s.shopee.com.br/AAJI4Pi5Yq",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+    "cupom": "",
+    "vendas": 843,
+    "loja": "Shopee",
+    "timestamp": 1796688910.1041982
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip64-nfc-dual-sim-recursos-ia-preto/p/MLB75638683?matt_event_ts=1796681102391&matt_d2id=cdb4cd3f-a88c-417a-821e-2cb1dd2cced6&matt_tracing_id=3f1a2022-6532-4854-b25a-d4302ea42d9a#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=d66e87c6-03d9-492d-b52c-0cf76b90428d&tracking_id=6b574966-9c65-45a1-9bef-8d01cd3b4f05&c_id=/home/card-featured/element&c_uid=642dba46-826f-4cf7-8659-4d83453b724d",
     "titulo": "Smartphone Samsung Galaxy A27 5G",
     "preco_atual": 1169.0,
@@ -1025,18 +1038,5 @@
     "vendas": 446,
     "loja": "Shopee",
     "timestamp": 1796127169.3213186
-  },
-  {
-    "id": "SHOPEE_54068692663",
-    "titulo": "Cadeira De Escritório Presidente Ergonômica Thronus Marqs Home NR17 Couro Sintético...",
-    "preco_atual": 499.9,
-    "preco_original": 1041.4583333333333,
-    "desconto": 52,
-    "link_afiliado": "https://s.shopee.com.br/9zzixpchAO",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtskvpmgesjnde",
-    "cupom": "",
-    "vendas": 156,
-    "loja": "Shopee",
-    "timestamp": 1796076792.1363122
   }
 ]
