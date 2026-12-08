@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/controle-sem-fio-sony-dualsense-adamantium-de-marvel-s-wolverine-edicao-limitada-1000056823/divulgador/oferta/cb5e636b9e/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Controle Sem Fio Sony DualSense Wolverine",
+    "preco_atual": 408.0,
+    "preco_original": 599.0,
+    "desconto": 31,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/controle-sem-fio-sony-dualsense-adamantium-de-marvel-s-wolverine-edicao-limitada-1000056823/p/cb5e636b9e/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/901103532117966598818141735691.png",
+    "cupom": "FERIAS20",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796768011.5471814
+  },
+  {
+    "id": "https://www.magazineluiza.com.br/magalu/divulgador/oferta/ddc9fj350j/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Caixa de Som Amplificada Philco Bluetooth PCX4500 300W",
+    "preco_atual": 312.0,
+    "preco_original": 439.9,
+    "desconto": 29,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/magalu/p/ddc9fj350j/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/487962526117966896968900025120.png",
+    "cupom": "RENA50",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796768011.5471709
+  },
+  {
     "id": "https://www.magazineluiza.com.br/lapromotion/divulgador/oferta/dj0f1e1358/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smart TV 65 polegadas Philips 4K Ambilight 65Pug810078 Titan Os Hdr10+ Dolby Atmos",
     "preco_atual": 2678.0,
@@ -1012,31 +1038,5 @@
     "vendas": 1385,
     "loja": "Shopee",
     "timestamp": 1796213884.9177551
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1343318906/51563938794?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAx9C51WMI9x0-evJCC5V-enO1HZr_K9uUfyxu_F__aptJrivut8lTwplD1NlUkSQ9z7853QMWre4-FqiqFskqM2tURi5K52V8IFfUTdflqxLMa4hYFLaIzh3x1jew2-luDlpHPGE-Ys8hZCIgtKoFxSYKi8q1YWKzCvOwl9lB7x0kWftrxHjAwjJCwn2aPCmW8yQr_Xgw&mmp_pid=an_18140170000&uls_trackid=579487at00fu&utm_campaign=id_3a32ef0c06cb1df6&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fxrv3a4evydh",
-    "titulo": "Smart TV 50 Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
-    "preco_atual": 1677.0,
-    "preco_original": 2780.14,
-    "desconto": 39,
-    "link_afiliado": "https://s.shopee.com.br/LpFyzdFWq?lp=aff",
-    "link_imagem": "https://i.promobit.com.br/500/336713394017962114925352633196.jpg",
-    "cupom": "3SQU3NT41212",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796213884.9177258
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/celular-samsung-galaxy-s25-5g-256gb-galaxy-ai-verde-62-12gb-ram-cam-tripla-50-12-10mp-bateria-4000mah-dual-chip/divulgador/oferta/238921500/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Celular Samsung Galaxy S25 5G 256GB Galaxy AI Verde 62\" 12GB RAM Câm Tripla 50+12+10MP Bateria 4000mAh Dual Chip",
-    "preco_atual": 3199.2,
-    "preco_original": 7499.0,
-    "desconto": 57,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/celular-samsung-galaxy-s25-5g-256gb-galaxy-ai-verde-62-12gb-ram-cam-tripla-50-12-10mp-bateria-4000mah-dual-chip/p/238921500/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/974286135517961249818378691928.png",
-    "cupom": "TEL300",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796170346.4627788
   }
 ]
