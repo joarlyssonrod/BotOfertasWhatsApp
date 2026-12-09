@@ -59038,5 +59038,61 @@
         "vendas": 0,
         "timestamp": 1796076791.7209747,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22594180088",
+        "link_bruto": "https://s.shopee.com.br/907Q7gIwMH",
+        "link_afiliado": "https://s.shopee.com.br/907Q7gIwMH",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj5chprtklqa75",
+        "titulo": "Suporte giratório para tablet e telefone em liga de alumínio, elegante, totalmente...",
+        "preco": 21.9,
+        "preco_original": 49.77272727272727,
+        "desconto": 56,
+        "cupom": null,
+        "vendas": 574,
+        "timestamp": 1796854133.7033365,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58266189100",
+        "link_bruto": "https://s.shopee.com.br/AUwDuRDEJQ",
+        "link_afiliado": "https://s.shopee.com.br/AUwDuRDEJQ",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvh7eueaof0h61",
+        "titulo": "Pistola de Pintura Elétrica 500W Profissional Amarela com Reservatório Kit - 110V ou...",
+        "preco": 146.0,
+        "preco_original": 317.3913043478261,
+        "desconto": 54,
+        "cupom": null,
+        "vendas": 15,
+        "timestamp": 1796854184.905983,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_241502900",
+        "link_bruto": "https://www.magazineluiza.com.br/smart-tv-65-tcl-4k-uhd-qled-65p7l-google-tv-2026/divulgador/oferta/241502900/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-65-tcl-4k-uhd-qled-65p7l-google-tv-2026/p/241502900/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/419158652217968282515083236398.png",
+        "titulo": "Smart Tv 65 TCL QLED 4K P7L Lançamento 2026",
+        "preco": 2843.7,
+        "preco_original": 5899.0,
+        "desconto": 51.8,
+        "cupom": "INFLUDEZ300",
+        "vendas": 0,
+        "timestamp": 1796854229.5720599,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_52768536168",
+        "link_bruto": "https://s.shopee.com.br/7pvSjXNNie",
+        "link_afiliado": "https://s.shopee.com.br/7pvSjXNNie",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
+        "titulo": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
+        "preco": 129.9,
+        "preco_original": 245.0943396226415,
+        "desconto": 47,
+        "cupom": null,
+        "vendas": 5489,
+        "timestamp": 1796854259.6074805,
+        "expirado": false
     }
 ]
