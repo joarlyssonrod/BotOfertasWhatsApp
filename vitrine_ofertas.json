@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/magalu/divulgador/oferta/241502900/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+    "preco_atual": 2823.0,
+    "preco_original": 5899.0,
+    "desconto": 52,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/magalu/p/241502900/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/347033933517966820177584421909.png",
+    "cupom": "PRESENTE320",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796818389.9556704
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-256gb-5g-12gb-ram-12gb-ram-boost-branco-68-cam-dupla-50mp-13mp-selfie-32mp/p/242558100/te/m70f/?seller_id=magazineluiza",
+    "titulo": "Smartphone Motorola Edge 70 Fusion 256GB 5G 12GB RAM +12GB RAM Boost Branco 6,8\" Câm. Dupla 50MP+13MP + Selfie 32MP",
+    "preco_atual": 1897.2,
+    "preco_original": 3799.0,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-256gb-5g-12gb-ram-12gb-ram-boost-branco-68-cam-dupla-50mp-13mp-selfie-32mp/p/242558100/te/m70f/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-edge-70-fusion-256gb-5g-12gb-ram-12gb-ram-boost-branco-68-cam-dupla-50mp-13mp-selfie-32mp/magazineluiza/242558100/1c1c65f03c1ff4c834ce1db33a22add4.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796818389.9556606
+  },
+  {
     "id": "https://www.amazon.com.br/Protetor-Solar-Sundown%C2%AE-FPS60-100ml/dp/B0FPP1FTKY?tag=promobit-d-20",
     "titulo": "Protetor Solar Corporal em Loção Sundown Kids, FPS 60, 100ml",
     "preco_atual": 29.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1796235280.04924
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/B0DSY3357V?tag=promobit-d-20",
-    "titulo": "Samsung Galaxy S25 5G 256GB Verde",
-    "preco_atual": 3299.0,
-    "preco_original": 6999.0,
-    "desconto": 52,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0DSY3357V?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/774891591917961725554690621653.jpg",
-    "cupom": "SAMSUNG200",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796220851.5888765
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a57-128gb-azul-escuro-5g-fone-de-ouvido-bluetooth-samsung-buds-core/divulgador/oferta/239222100/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Samsung Galaxy A57 128GB 5G + Fone Samsung Buds Core",
-    "preco_atual": 1642.3,
-    "preco_original": 3982.9,
-    "desconto": 58,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a57-128gb-azul-escuro-5g-fone-de-ouvido-bluetooth-samsung-buds-core/p/239222100/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/463405175217961729125706646315.png",
-    "cupom": "MAGALU200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796213884.9177656
   }
 ]
