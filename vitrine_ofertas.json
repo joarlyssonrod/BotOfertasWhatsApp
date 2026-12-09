@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/smart-tv-43-semp-full-hd-led-43s42r-roku/divulgador/oferta/242667700/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smart TV 43\" Semp Full HD LED 43S42R Roku",
+    "preco_atual": 1369.02,
+    "preco_original": 1699.0,
+    "desconto": 19,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-semp-full-hd-led-43s42r-roku/p/242667700/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/489644602317968387343266594829.png",
+    "cupom": "INFLU100",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796839933.6722028
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/djje5kh5ae/es/osnr/?seller_id=zattini",
     "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
     "preco_atual": 179.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796242321.486415
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/MLB-5499580598-tnis-casual-masculino-new-balance-500-v2-original-leve-_JM?searchVariation=202373240977&matt_event_ts=1796241866425&matt_d2id=b74da756-0d90-408f-9264-20a8c1647387&matt_tracing_id=0df9f34b-188b-4d81-9150-98e0eb39498c#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=1f5f8cf8-49f5-419a-9376-cbd84c689f0e&tracking_id=71e8a1ae-0026-4154-bf69-82b0fbbb1753&c_id=/home/card-featured/element&c_uid=01a468fc-a54b-4084-b259-ed1c3c7f4cb1",
-    "titulo": "Tenis New Balance 500 V2",
-    "preco_atual": 215.0,
-    "preco_original": 511.73,
-    "desconto": 58,
-    "link_afiliado": "https://produto.mercadolivre.com.br/MLB-5499580598-tnis-casual-masculino-new-balance-500-v2-original-leve-_JM?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/846085100717962406545884916634.png",
-    "cupom": "MODODIVA",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796242321.486406
   }
 ]
