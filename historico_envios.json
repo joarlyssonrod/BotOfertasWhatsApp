@@ -59040,6 +59040,20 @@
         "expirado": false
     },
     {
+        "id": "SHOPEE_58218504717",
+        "link_bruto": "https://s.shopee.com.br/8pnzvNJZhG",
+        "link_afiliado": "https://s.shopee.com.br/8pnzvNJZhG",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mtbjwsf406bl12",
+        "titulo": "Pré Treino 300g Sabor Tangerina  Beta-Alanina Cafeína Taurina L-Arginina",
+        "preco": 33.9,
+        "preco_original": 147.3913043478261,
+        "desconto": 77,
+        "cupom": null,
+        "vendas": 138,
+        "timestamp": 1796854439.9916828,
+        "expirado": false
+    },
+    {
         "id": "SHOPEE_22594180088",
         "link_bruto": "https://s.shopee.com.br/907Q7gIwMH",
         "link_afiliado": "https://s.shopee.com.br/907Q7gIwMH",
@@ -59050,7 +59064,7 @@
         "desconto": 56,
         "cupom": null,
         "vendas": 574,
-        "timestamp": 1796854133.7033365,
+        "timestamp": 1796854461.8015056,
         "expirado": false
     },
     {
@@ -59064,7 +59078,7 @@
         "desconto": 54,
         "cupom": null,
         "vendas": 15,
-        "timestamp": 1796854184.905983,
+        "timestamp": 1796854476.0391786,
         "expirado": false
     },
     {
@@ -59078,7 +59092,7 @@
         "desconto": 51.8,
         "cupom": "INFLUDEZ300",
         "vendas": 0,
-        "timestamp": 1796854229.5720599,
+        "timestamp": 1796854494.8036246,
         "expirado": false
     },
     {
@@ -59092,7 +59106,7 @@
         "desconto": 47,
         "cupom": null,
         "vendas": 5489,
-        "timestamp": 1796854259.6074805,
+        "timestamp": 1796854525.5189931,
         "expirado": false
     }
 ]

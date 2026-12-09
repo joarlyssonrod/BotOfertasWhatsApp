@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_58218504717",
+    "titulo": "Pré Treino 300g Sabor Tangerina  Beta-Alanina Cafeína Taurina L-Arginina",
+    "preco_atual": 33.9,
+    "preco_original": 147.3913043478261,
+    "desconto": 77,
+    "link_afiliado": "https://s.shopee.com.br/8pnzvNJZhG",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mtbjwsf406bl12",
+    "cupom": "",
+    "vendas": 138,
+    "loja": "Shopee",
+    "timestamp": 1796854525.9755287
+  },
+  {
     "id": "https://s.shopee.com.br/8pnzvNJZhG",
     "titulo": "Pré Treino 300g Sabor Tangerina  Beta-Alanina Cafeína Taurina L-Arginina",
     "preco_atual": 33.9,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796321508.4467533
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?matt_event_ts=1796313685369&matt_d2id=aef930bc-14e4-438f-9ad9-573821416c65&matt_tracing_id=0cac2996-9fa6-4b8a-a555-d727185aa180#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3877dd20-6c15-499a-9fe3-cc5f69634d36&tracking_id=f42a7b6f-bdf8-4de4-8000-1f0c56f99494&c_id=/home/card-featured/element&c_uid=dc1d1647-5243-4e36-9014-18d71831ea4a",
-    "titulo": "iPhone 17e 256GB Preto - Distribuidor Autorizado",
-    "preco_atual": 3719.94,
-    "preco_original": 5799.0,
-    "desconto": 35,
-    "link_afiliado": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/540550717917962536338738118832.png",
-    "cupom": "NO PLANO SEMPRE NOVO",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796314218.5724065
   }
 ]
