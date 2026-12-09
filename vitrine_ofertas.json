@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazineluiza.com.br/smart-tv-65-polegadas-philips-4k-ambilight-65pug8100-78-titan-os-hdr10-dolby-atmos/divulgador/oferta/dj0f1e1358/pb/ofer/?promoter_id=50441&partner_id=3440",
+    "titulo": "Smart TV 65 polegadas Philips 4K Ambilight 65PUG810078 Titan OS HDR10+ Dolby Atmos",
+    "preco_atual": 2778.28,
+    "preco_original": 4999.0,
+    "desconto": 44,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-65-polegadas-philips-4k-ambilight-65pug8100-78-titan-os-hdr10-dolby-atmos/p/dj0f1e1358/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/212633191617966755013417681181.png",
+    "cupom": "HOHOHO220",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796847245.5072548
+  },
+  {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/ea8k8c4jek/es/osnr/?seller_id=zattini",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 179.99,
+    "preco_original": 299.99,
+    "desconto": 40,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/ea8k8c4jek/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-006-44/f982d671b265f5e429071c5b1080c117.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796847245.507245
+  },
+  {
     "id": "https://www.magazineluiza.com.br/smart-tv-43-semp-full-hd-led-43s42r-roku/divulgador/oferta/242667700/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smart TV 43\" Semp Full HD LED 43S42R Roku",
     "preco_atual": 1369.02,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1796256785.8398921
-  },
-  {
-    "id": "https://www.amazon.com.br/Controle-sem-fio-PlayStation-DualSenseTM/dp/B0FY6Y9WZT",
-    "titulo": "Controle sem fio PlayStation DualSense™ – Midnight Black",
-    "preco_atual": 399.0,
-    "preco_original": 499.9,
-    "desconto": 20,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796256785.8398838
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-s25-256gb-prata-5g-smartwatch-samsung-galaxy-watch8-40mm-grafite/divulgador/oferta/239216700/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Smartphone Samsung Galaxy S25 256GB Prata",
-    "preco_atual": 3917.4,
-    "preco_original": 10498.0,
-    "desconto": 62,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-s25-256gb-prata-5g-smartwatch-samsung-galaxy-watch8-40mm-grafite/p/239216700/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/384144669117962273325771320368.png",
-    "cupom": "MAGALU300",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796242321.486415
   }
 ]
