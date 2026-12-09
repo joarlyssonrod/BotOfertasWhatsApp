@@ -282,14 +282,59 @@ def buscar_ofertas_do_dia_shopee(desconto_minimo=10, limite=20):
     ofertas_validas.sort(key=lambda x: (x.get("comissao_taxa", 0) * 100) + min(x.get("vendas", 0) / 100, 40) + x.get("desconto", 0), reverse=True)
     return ofertas_validas[:limite]
 
-def converter_link_shopee(url_original):
+def converter_link_shopee(url_original, ja_eh_nosso_afiliado=False):
     """
     Converte um link bruto de produto da Shopee em link de afiliado oficial (shortLink).
+    Retorna None se o link não for um produto válido ou se a API falhar (evitando enviar
+    links quebrados ou de afiliados de terceiros).
     """
-    # Se ja for um link curto de afiliado da Shopee, retorna diretamente
-    if "s.shopee.com.br" in url_original:
-        return url_original
-        
+    import re
+
+    url = (url_original or "").strip()
+    if not url:
+        return None
+
+    # Se veio diretamente da nossa própria Shopee API, o shortLink já pertence à nossa conta
+    if ja_eh_nosso_afiliado and "s.shopee.com.br/" in url:
+        return url
+
+    # Se for um link curto de terceiros (ex: Promobit), resolve o destino real para converter com nosso afiliado
+    if "s.shopee.com.br/" in url or "shp.ee/" in url:
+        try:
+            resp = requests.get(
+                url,
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+                allow_redirects=True,
+                timeout=10,
+                verify=False,
+            )
+            if resp.url:
+                url = resp.url
+        except Exception as e:
+            print(f"⚠️ [Shopee API] Falha ao resolver link curto ({url[:50]}): {e}")
+            return None
+
+    url_lower = url.lower()
+    # Bloqueia páginas de login, captcha, busca ou promoções genéricas
+    padroes_bloqueados = ("/buyer/login", "/verify/", "/flash_sale", "/search?", "/cart", "/user/")
+    if any(p in url_lower for p in padroes_bloqueados):
+        print(f"🚫 [Shopee API] Link bloqueado (não é página de produto): {url[:80]}")
+        return None
+
+    # Limpa query strings de afiliados de terceiros (utm_source, mmp_pid, etc.)
+    url_limpa = url.split("?")[0].split("#")[0]
+
+    # Valida que realmente é uma página de produto Shopee (/product/shopId/itemId, /opaanlp/shopId/itemId ou -i.shopId.itemId)
+    m_prod = re.search(r'/(?:product|opaanlp)/(\d+)/(\d+)', url_limpa)
+    m_item = re.search(r'-i\.(\d+)\.(\d+)', url_limpa)
+    if m_prod:
+        url_limpa = f"https://shopee.com.br/product/{m_prod.group(1)}/{m_prod.group(2)}"
+    elif m_item:
+        url_limpa = f"https://shopee.com.br/product/{m_item.group(1)}/{m_item.group(2)}"
+    else:
+        print(f"🚫 [Shopee API] URL da Shopee sem ID de produto válido: {url_limpa[:80]}")
+        return None
+
     graphql_mutation = """
     mutation GenerateLink($input: ShortLinkInput!) {
       generateShortLink(input: $input) {
@@ -297,30 +342,32 @@ def converter_link_shopee(url_original):
       }
     }
     """
-    
+
     payload = {
         "query": graphql_mutation,
         "variables": {
             "input": {
-                "originUrl": url_original
+                "originUrl": url_limpa
             }
         }
     }
-    
+
     res_data = enviar_requisicao_shopee(payload)
     if not res_data:
-        return url_original
-        
+        print(f"❌ [Shopee API] Sem resposta ao converter link: {url_limpa}")
+        return None
+
     if "errors" in res_data:
         print(f"⚠️ [Shopee API] Erros ao converter link no GraphQL: {res_data['errors']}")
-        return url_original
-        
+        return None
+
     short_link = res_data.get("data", {}).get("generateShortLink", {}).get("shortLink")
-    if short_link:
+    if short_link and short_link.startswith("http"):
         print(f"✅ Link Shopee convertido via API: {short_link}")
         return short_link
-        
-    return url_original
+
+    print(f"❌ [Shopee API] Não foi possível gerar shortLink para: {url_limpa}")
+    return None
 
 if __name__ == "__main__":
     print("🧪 Testando Shopee API em isolamento:")

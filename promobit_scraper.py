@@ -17,8 +17,12 @@ sys.stdout.reconfigure(encoding='utf-8')
 # Lista de domínios que o bot sabe converter para afiliados (Apenas lojas suportadas)
 DOMINIOS_SUPORTADOS = [
     "amazon.com.br",
+    "amzn.to",
     "mercadolivre.com.br",
+    "mercadolivre.com",
     "magazineluiza.com.br",
+    "magazinevoce.com.br",
+    "magalu.com",
     "shopee.com.br",
     "aliexpress.com"
 ]
@@ -34,7 +38,7 @@ def resolve_target_url(offer_url):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36",
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             viewport={"width": 1280, "height": 800}
         )
         page = context.new_page()
@@ -47,24 +51,44 @@ def resolve_target_url(offer_url):
             # Clica no primeiro botão "Ir à loja" (azul na tela do produto)
             first_btn = page.locator('button:has-text("Ir à loja"), a:has-text("Ir à loja")').first
             if first_btn.is_visible():
-                first_btn.click()
-                page.wait_for_timeout(1500)
-                
-                # Verifica se há o modal de cupom aberto (que contém outro botão "Ir à loja")
-                btn_locator = page.locator('button:has-text("Ir à loja"), a:has-text("Ir à loja")')
-                btn_count = btn_locator.count()
-                
-                # Aguarda e captura a abertura da nova aba (redirecionamento da loja)
-                with context.expect_page(timeout=10000) as new_page_info:
-                    if btn_count > 1:
-                        # O botão de ir para a loja no modal é o último adicionado no DOM
-                        btn_locator.last.click()
+                redirect_href = None
+                try:
+                    redirect_link = page.locator('a[href*="/Redirect/to/"]').first
+                    if redirect_link.count() > 0:
+                        redirect_href = redirect_link.get_attribute("href")
+                except Exception:
+                    pass
+
+                try:
+                    first_btn.click(timeout=8000, force=True)
+                    page.wait_for_timeout(1500)
+                    
+                    # Verifica se há o modal de cupom aberto (que contém outro botão "Ir à loja")
+                    btn_locator = page.locator('button:has-text("Ir à loja"), a:has-text("Ir à loja")')
+                    btn_count = btn_locator.count()
+                    
+                    # Aguarda e captura a abertura da nova aba (redirecionamento da loja)
+                    with context.expect_page(timeout=10000) as new_page_info:
+                        if btn_count > 1:
+                            btn_locator.last.click(timeout=8000, force=True)
+                        else:
+                            btn_locator.first.click(timeout=8000, force=True)
+                    new_page = new_page_info.value
+                except Exception as click_err:
+                    # Fallback: se o clique falhou/deu timeout mas temos o href /Redirect/to/, navega direto
+                    if redirect_href:
+                        if redirect_href.startswith("/"):
+                            redirect_href = "https://www.promobit.com.br" + redirect_href
+                        new_page = context.new_page()
+                        new_page.goto(redirect_href, timeout=20000, wait_until="domcontentloaded")
                     else:
-                        btn_locator.first.click()
-                        
-                new_page = new_page_info.value
+                        raise click_err
+
                 # Espera os redirects carregarem na nova aba
-                new_page.wait_for_load_state("domcontentloaded", timeout=15000)
+                try:
+                    new_page.wait_for_load_state("domcontentloaded", timeout=15000)
+                except Exception:
+                    pass
                 new_page.wait_for_timeout(4000) # tempo para resolver os redirects de afiliados (ex: Lomadee/Awin)
                 
                 final_url = new_page.url
@@ -78,10 +102,26 @@ def resolve_target_url(offer_url):
                         if target_href:
                             final_url = target_href
                             print(f"🎯 [Promobit Resolver] Link de Perfil Social do ML extraído com sucesso: '{final_url}'")
+                        else:
+                            print("⚠️ [Promobit Resolver] Perfil Social do ML sem link de produto. Descartando.")
+                            final_url = None
                     except Exception as social_err:
-                        print(f"⚠️ [Promobit Resolver] Não foi possível extrair o link do botão 'Ir para produto': {social_err}")
+                        print(f"⚠️ [Promobit Resolver] Não foi possível extrair o link do botão 'Ir para produto': {social_err}. Descartando.")
+                        final_url = None
+
+                # Descarta links que ficaram presos em redirecionadores, login, captcha ou página do próprio Promobit
+                if final_url:
+                    fl = final_url.lower()
+                    invalidos = (
+                        "promobit.com.br", "about:blank", "lomadee.com", "awin1.com",
+                        "/login", "/signin", "/captcha", "/verify/", "account-verification", "/errors/"
+                    )
+                    if any(inv in fl for inv in invalidos):
+                        print(f"🚫 [Promobit Resolver] URL final inválida/intermediária descartada: '{final_url[:80]}'")
+                        final_url = None
                 
-                print(f"🎯 [Promobit Resolver] URL resolvida com sucesso: '{final_url}'")
+                if final_url:
+                    print(f"🎯 [Promobit Resolver] URL resolvida com sucesso: '{final_url}'")
             else:
                 print("⚠️ [Promobit Resolver] Botão 'Ir à loja' não encontrado na página.")
                 

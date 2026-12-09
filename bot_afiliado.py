@@ -79,72 +79,194 @@ def _converter_link_ml_api(url_limpa, affiliate_id="joarlyssonrodrigues"):
 
     return None
 
-def gerar_link_bot(url_produto, pagina_ativa=None):
+def _resolver_redirecionamento(url, timeout=10):
+    """Segue redirecionamentos HTTP para descobrir a URL final de produto."""
+    try:
+        from curl_cffi import requests as req_lib
+        resp = req_lib.get(url, impersonate="chrome", allow_redirects=True, timeout=timeout, verify=False)
+        return resp.url or url
+    except Exception:
+        try:
+            import requests as req_lib
+            resp = req_lib.get(
+                url,
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+                allow_redirects=True,
+                timeout=timeout,
+                verify=False,
+            )
+            return resp.url or url
+        except Exception:
+            return url
+
+def validar_link_final_oferta(link_afiliado):
+    """
+    Valida estruturalmente (e via HTTP quando aplicável) que o link final de afiliado
+    é uma URL válida de produto/afiliado e não uma página 404, login, busca ou link quebrado.
+    """
+    if not link_afiliado or not isinstance(link_afiliado, str):
+        return False, "link vazio"
+
+    url = link_afiliado.strip()
+    if any(ch.isspace() for ch in url):
+        return False, "link contém espaços/quebras de linha"
+
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        return False, "esquema ou domínio inválido"
+
+    host = parsed.netloc.lower()
+    path = parsed.path or ""
+    url_lower = url.lower()
+
+    # Bloqueia domínios quebrados ou páginas claramente inválidas
+    if "m.www." in host or "promobit.com.br" in host:
+        return False, f"domínio inválido ({host})"
+
+    padroes_invalidos = (
+        "/social/", "/login", "/signin", "/captcha", "/verify/",
+        "account-verification", "/errors/", "/404", "/not-found",
+        "/busca/", "/search?", "/cart", "/checkout"
+    )
+    if any(p in url_lower for p in padroes_invalidos):
+        return False, "link aponta para página inválida (login/captcha/busca/social)"
+
+    # Validação estrutural específica por loja
+    if "amazon.com.br" in host:
+        if not re.search(r'/dp/[A-Z0-9]{10}\b', path, re.IGNORECASE):
+            return False, "link Amazon sem ASIN válido (/dp/)"
+        if "tag=" not in parsed.query.lower():
+            return False, "link Amazon sem tag de afiliado"
+
+    elif "magazinevoce.com.br" in host:
+        store_name = obter_store_name().lower()
+        if f"/{store_name}/" not in path.lower() or not re.search(r'/p/[a-zA-Z0-9]+', path):
+            return False, "link Magalu sem loja/produto válido (/p/)"
+        # Validação HTTP ao vivo (Magalu retorna 404 confiável via curl_cffi quando o produto não existe na loja)
+        try:
+            from curl_cffi import requests as cffi_requests
+            resp = cffi_requests.get(url, impersonate="chrome", allow_redirects=True, timeout=10, verify=False)
+            if resp.status_code in (404, 410):
+                return False, f"link Magalu retornou HTTP {resp.status_code}"
+            final_path = urllib.parse.urlparse(resp.url).path.lower()
+            if "/p/" not in final_path:
+                return False, f"link Magalu redirecionou fora da página de produto ({resp.url[:70]})"
+        except Exception as e:
+            print(f"⚠️ [Validador] Aviso ao checar HTTP Magalu (mantendo oferta válida): {e}")
+
+    elif "mercadolivre.com" in host or "mercadolibre.com" in host:
+        eh_sec = "/sec/" in path.lower()
+        eh_prod = bool(re.search(r'(MLB[U]?[-]?\d+)', url, re.IGNORECASE))
+        if not (eh_sec or eh_prod):
+            return False, "link Mercado Livre sem ID de produto ou /sec/"
+
+    elif "shopee.com.br" in host:
+        eh_curto = host == "s.shopee.com.br" and len(path.strip("/")) >= 5
+        if not eh_curto:
+            return False, "link Shopee não é shortLink de afiliado (s.shopee.com.br)"
+
+    elif "aliexpress.com" in host:
+        eh_curto = "s.click.aliexpress.com" in host
+        eh_item = bool(re.search(r'/item/\d+\.html', path, re.IGNORECASE))
+        if not (eh_curto or eh_item):
+            return False, "link AliExpress inválido"
+
+    else:
+        return False, f"domínio não suportado ({host})"
+
+    return True, "ok"
+
+def gerar_link_bot(url_produto, pagina_ativa=None, ja_eh_nosso_afiliado=False):
     """
     Gera instantaneamente o link de afiliado para Shopee, Amazon, Mercado Livre, Magalu ou AliExpress.
+    Retorna None para URLs quebradas, genéricas ou de lojas não afiliadas.
     """
+    if not url_produto or not isinstance(url_produto, str):
+        return None
+
     url_limpa = url_produto.strip()
     env = ler_env_local()
-    
+    url_lower = url_limpa.lower()
+
+    # Resolve encurtadores conhecidos antes de identificar a loja
+    if any(dom in url_lower for dom in ("amzn.to/", "a.co/", "magalu.com/", "divulgador.magalu.com/", "mercadolivre.com/sec/")):
+        url_limpa = _resolver_redirecionamento(url_limpa)
+        url_lower = url_limpa.lower()
+
     # 1. MERCADO LIVRE
-    if "mercadolivre.com" in url_limpa or "mercadolibre.com" in url_limpa:
+    if "mercadolivre.com" in url_lower or "mercadolibre.com" in url_lower:
+        # Bloqueia páginas não-produto (perfis sociais, listagens, ofertas genéricas, login/verificação)
+        bloqueados_ml = ("/social/", "/gz/account-verification", "/login", "/captcha", "lista.mercadolivre", "myaccount.", "/ofertas")
+        if any(b in url_lower for b in bloqueados_ml):
+            print(f"🚫 [ML Afiliado] Ignorando URL não-produto do Mercado Livre: {url_limpa[:80]}")
+            return None
+
         # Remove parâmetros de afiliados de terceiros (como Promobit matt_tool_id=76706625)
-        url_limpa = url_limpa.split("?")[0].split("#")[0]
+        url_sem_query = url_limpa.split("?")[0].split("#")[0]
+        if not re.search(r'(MLB[U]?[-]?\d+)', url_sem_query, re.IGNORECASE):
+            print(f"🚫 [ML Afiliado] URL do Mercado Livre sem ID de produto (MLB/MLBU): {url_sem_query[:80]}")
+            return None
+
         affiliate_id = env.get("ML_AFFILIATE_ID", "joarlyssonrodrigues")
-        
+
         # Tenta gerar o link curto oficial /sec/ via API do Linkbuilder
-        link_sec = _converter_link_ml_api(url_limpa, affiliate_id)
-        if link_sec:
+        link_sec = _converter_link_ml_api(url_sem_query, affiliate_id)
+        if link_sec and link_sec.startswith("http"):
             return link_sec
-            
+
         # Fallback com parâmetros de campanha limpa
-        link_afiliado = f"{url_limpa}?matt_word={affiliate_id}&affiliate={affiliate_id}"
+        link_afiliado = f"{url_sem_query}?matt_word={affiliate_id}&affiliate={affiliate_id}"
         print(f"✅ Link Mercado Livre convertido (fallback): {link_afiliado}")
         return link_afiliado
-        
+
     # 2. AMAZON
-    elif "amazon.com" in url_limpa:
+    elif "amazon.com" in url_lower:
         decoded_link = urllib.parse.unquote(url_limpa)
-        asin_match = re.search(r'/(?:dp|gp/product)/([A-Z0-9]{10})', decoded_link, re.IGNORECASE)
+        asin_match = re.search(r'/(?:dp|gp/product|gp/aw/d|exec/obidos/ASIN)/([A-Z0-9]{10})\b', decoded_link, re.IGNORECASE)
         affiliate_tag = env.get("AMAZON_AFFILIATE_TAG", "jrodrigues07-20")
-        
-        if asin_match:
-            asin = asin_match.group(1)
-            link_afiliado = f"https://www.amazon.com.br/dp/{asin}?tag={affiliate_tag}"
-        else:
-            url_limpa = url_limpa.split("?")[0].split("#")[0]
-            link_afiliado = f"{url_limpa}?tag={affiliate_tag}"
-            
+
+        if not asin_match:
+            print(f"🚫 [Amazon Afiliado] URL da Amazon sem ASIN de produto válido (página genérica/busca): {url_limpa[:80]}")
+            return None
+
+        asin = asin_match.group(1).upper()
+        link_afiliado = f"https://www.amazon.com.br/dp/{asin}?tag={affiliate_tag}"
         print(f"✅ Link Amazon convertido instantaneamente: {link_afiliado}")
         return link_afiliado
-        
+
     # 3. MAGAZINE LUIZA
-    elif "magazineluiza.com.br" in url_limpa or "magazinevoce.com.br" in url_limpa:
+    elif "magazineluiza.com.br" in url_lower or "magazinevoce.com.br" in url_lower:
         store_name = obter_store_name()
-        # Corrige links intermediários do Promobit (/divulgador/oferta/ -> /p/) que geram erro 404 na Magazine Você
-        url_limpa = url_limpa.replace("/divulgador/oferta/", "/p/")
-        if "magazinevoce.com.br" in url_limpa:
-            # Garante que usa o store_name correto no link de divulgador
-            url_convertida = re.sub(r'magazinevoce\.com\.br/[a-zA-Z0-9_-]+', f'magazinevoce.com.br/{store_name}', url_limpa)
-            url_convertida = url_convertida.split("?")[0].split("#")[0]
-            print(f"✅ Link Magalu (Magazine Voce) já é afiliado: {url_convertida}")
-            return url_convertida
-        # Substitui o domínio padrão pelo seu link de divulgador
-        url_convertida = url_limpa.replace("www.magazineluiza.com.br", f"www.magazinevoce.com.br/{store_name}")
-        url_convertida = url_convertida.replace("magazineluiza.com.br", f"www.magazinevoce.com.br/{store_name}")
-        # Remove parâmetros
-        url_convertida = url_convertida.split("?")[0].split("#")[0]
+        parsed = urllib.parse.urlparse(url_limpa)
+        path = parsed.path or ""
+
+        # Corrige links intermediários do Promobit (/divulgador/oferta/ -> /p/)
+        path = path.replace("/divulgador/oferta/", "/p/")
+
+        # Remove prefixo de loja antigo caso venha de magazinevoce.com.br/<outra_loja>/...
+        if "magazinevoce.com.br" in parsed.netloc.lower():
+            path = re.sub(r'^/[a-zA-Z0-9_-]+(?=/|$)', '', path)
+
+        # Garante que é realmente uma página de produto (/p/<codigo>)
+        if not re.search(r'/p/[a-zA-Z0-9]+', path):
+            print(f"🚫 [Magalu Afiliado] URL da Magalu não é página de produto (/p/): {url_limpa[:80]}")
+            return None
+
+        if not path.startswith("/"):
+            path = "/" + path
+
+        url_convertida = f"https://www.magazinevoce.com.br/{store_name}{path}"
         print(f"✅ Link Magalu convertido: {url_convertida}")
         return url_convertida
 
     # 4. SHOPEE
-    elif "shopee.com" in url_limpa:
-        return converter_link_shopee(url_produto)
-        
+    elif "shopee.com" in url_lower or "shp.ee" in url_lower:
+        return converter_link_shopee(url_limpa, ja_eh_nosso_afiliado=ja_eh_nosso_afiliado)
+
     # 5. ALIEXPRESS
-    elif "aliexpress.com" in url_limpa:
-        return gerar_link_afiliado_aliexpress(url_produto)
-        
+    elif "aliexpress.com" in url_lower:
+        return gerar_link_afiliado_aliexpress(url_limpa)
+
     # Lojas não afiliadas retornam None para serem descartadas automaticamente pelo bot
     print(f"🚫 [Filtro Afiliados] Ignorando oferta de loja não afiliada: {url_limpa[:60]}...")
     return None

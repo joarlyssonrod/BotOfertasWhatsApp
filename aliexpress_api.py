@@ -1,8 +1,9 @@
 import os
 import sys
+import re
 import time
-import datetime
 import hashlib
+import hmac
 import requests
 import urllib3
 
@@ -12,8 +13,8 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 # Habilita UTF8 para os prints no Windows
 sys.stdout.reconfigure(encoding='utf-8')
 
-# Endpoint oficial da API do AliExpress (Business Interface)
-URL_ALIEXPRESS_REST = "https://api-sg.aliexpress.com/rest"
+# Endpoint oficial da API do AliExpress (Sync Gateway - suporta aliexpress.affiliate.link.generate)
+URL_ALIEXPRESS_SYNC = "https://api-sg.aliexpress.com/sync"
 
 def ler_env_local():
     """Le o arquivo .env local de forma robusta e sem dependencias externas"""
@@ -31,17 +32,46 @@ def ler_env_local():
             print(f"⚠️ Erro ao ler .env: {e}")
     return env_data
 
-def calcular_assinatura(params, app_secret):
-    """Calcula a assinatura MD5 no formato exigido pela API do AliExpress/Taobao"""
+def calcular_assinatura_sha256(params, app_secret):
+    """Calcula a assinatura HMAC-SHA256 exigida pelo endpoint /sync do AliExpress"""
     sorted_keys = sorted(params.keys())
-    sorted_string = "".join([f"{k}{params[k]}" for k in sorted_keys])
-    string_to_sign = f"{app_secret}{sorted_string}{app_secret}"
-    signature = hashlib.md5(string_to_sign.encode('utf-8')).hexdigest().upper()
-    return signature
+    concat = "".join(f"{k}{params[k]}" for k in sorted_keys)
+    return hmac.new(app_secret.encode("utf-8"), concat.encode("utf-8"), hashlib.sha256).hexdigest().upper()
+
+def normalizar_url_aliexpress(link_bruto):
+    """
+    Resolve links curtos (s.click / a.aliexpress) se necessário e extrai a URL canônica
+    de produto https://www.aliexpress.com/item/<ID>.html. Retorna None se não for produto.
+    """
+    url = (link_bruto or "").strip()
+    if not url:
+        return None
+
+    # Se for link curto/redirecionador, resolve o destino real primeiro
+    if any(dom in url.lower() for dom in ("a.aliexpress.com", "s.click.aliexpress.com")):
+        try:
+            resp = requests.get(
+                url,
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+                allow_redirects=True,
+                timeout=10,
+                verify=False,
+            )
+            if resp.url:
+                url = resp.url
+        except Exception as e:
+            print(f"⚠️ [AliExpress API] Falha ao resolver link curto ({url[:50]}): {e}")
+
+    item_match = re.search(r'/(?:item|i)/(\d+)\.html', url, re.IGNORECASE)
+    if not item_match:
+        print(f"🚫 [AliExpress API] URL não corresponde a uma página de produto válida: {url[:80]}")
+        return None
+
+    return f"https://www.aliexpress.com/item/{item_match.group(1)}.html"
 
 def gerar_link_afiliado_aliexpress(link_bruto):
     """
-    Converte uma URL bruta do AliExpress em um link de afiliado usando a API oficial.
+    Converte uma URL bruta do AliExpress em um link de afiliado usando a API oficial (/sync + HMAC-SHA256).
     """
     env = ler_env_local()
     app_key = env.get("ALIEXPRESS_APP_KEY")
@@ -52,63 +82,62 @@ def gerar_link_afiliado_aliexpress(link_bruto):
         print("⚠️ [AliExpress API] Chaves ALIEXPRESS_APP_KEY ou ALIEXPRESS_APP_SECRET não configuradas no .env")
         return None
 
-    # Limpa link de parâmetros adicionais
-    link_limpo = link_bruto.split("?")[0].split("#")[0]
+    link_limpo = normalizar_url_aliexpress(link_bruto)
+    if not link_limpo:
+        return None
 
-    # Timestamp no formato de Cingapura/Pequim (GMT+8) para evitar desvios no servidor
-    now_gmt8 = datetime.datetime.utcnow() + datetime.timedelta(hours=8)
-    timestamp_str = now_gmt8.strftime("%Y-%m-%d %H:%M:%S")
+    # Timestamp em milissegundos UTC (formato oficial do gateway /sync, imune a fuso horário)
+    timestamp_ms = str(int(time.time() * 1000))
 
-    # Parâmetros de sistema obrigatórios para API Taobao/AliExpress
     params = {
         "app_key": app_key,
         "method": "aliexpress.affiliate.link.generate",
-        "timestamp": timestamp_str,
-        "format": "json",
-        "v": "2.0",
-        "sign_method": "md5",
-        # Parâmetros específicos da chamada
+        "timestamp": timestamp_ms,
+        "sign_method": "sha256",
         "promotion_link_type": "0",
         "source_values": link_limpo,
-        "tracking_id": tracking_id
+        "tracking_id": tracking_id,
     }
 
-    # Calcula e injeta assinatura
-    params["sign"] = calcular_assinatura(params, app_secret)
+    params["sign"] = calcular_assinatura_sha256(params, app_secret)
 
     try:
-        response = requests.post(URL_ALIEXPRESS_REST, data=params, timeout=15, verify=False)
+        response = requests.post(URL_ALIEXPRESS_SYNC, data=params, timeout=15, verify=False)
         if response.status_code == 200:
             dados = response.json()
-            # Trata erros retornados na estrutura da resposta
             error_response = dados.get("error_response")
             if error_response:
                 print(f"❌ [AliExpress API] Erro retornado pela API: {error_response.get('sub_msg') or error_response.get('msg')}")
                 return None
-                
+
             resp_generate = dados.get("aliexpress_affiliate_link_generate_response")
             if resp_generate:
                 resp_result = resp_generate.get("resp_result", {})
                 code = resp_result.get("resp_code")
                 if code == 200 or str(code) == "200":
                     links = resp_result.get("result", {}).get("promotion_links", {}).get("promotion_link", [])
-                    if links:
-                        link_afiliado = links[0].get("promotion_link")
-                        print(f"✅ [AliExpress API] Link convertido com sucesso!")
-                        return link_afiliado
+                    if links and isinstance(links, list):
+                        primeiro = links[0]
+                        link_afiliado = primeiro.get("promotion_link")
+                        if link_afiliado and isinstance(link_afiliado, str) and link_afiliado.startswith("http"):
+                            print(f"✅ [AliExpress API] Link convertido com sucesso: {link_afiliado}")
+                            return link_afiliado
+                        motivo = primeiro.get("message") or "item não elegível para afiliado"
+                        print(f"🚫 [AliExpress API] Item sem link de afiliado: {motivo}")
+                        return None
+                    print("❌ [AliExpress API] Nenhum promotion_link retornado pela API.")
                 else:
                     print(f"❌ [AliExpress API] Código de erro na resposta: {code} - {resp_result.get('resp_msg')}")
             else:
                 print(f"❌ [AliExpress API] Resposta em formato inesperado: {dados}")
         else:
-            print(f"❌ [AliExpress API] Erro HTTP {response.status_code}: {response.text}")
+            print(f"❌ [AliExpress API] Erro HTTP {response.status_code}: {response.text[:300]}")
     except Exception as e:
         print(f"❌ [AliExpress API] Erro de rede ou parse: {e}")
 
     return None
 
 if __name__ == "__main__":
-    # Teste rápido
     print("🧪 Testando conversão de link AliExpress:")
     test_url = "https://www.aliexpress.com/item/1005006208649931.html"
     link = gerar_link_afiliado_aliexpress(test_url)

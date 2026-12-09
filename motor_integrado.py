@@ -12,7 +12,7 @@ from magalu_scraper import buscar_promocoes_magalu, buscar_ofertas_do_dia_magalu
 from shopee_api import buscar_promocoes_shopee, buscar_ofertas_do_dia_shopee
 from promobit_scraper import buscar_ofertas_promobit
 from categorizador import categorizar_produto
-from bot_afiliado import gerar_link_bot
+from bot_afiliado import gerar_link_bot, validar_link_final_oferta
 from whatsapp_sender import WhatsAppSender
 from gerador_vitrine import atualizar_vitrine_html, LINK_GRUPO_WHATSAPP
 
@@ -282,8 +282,8 @@ def obter_id_unico(item_or_url):
             
     # 4. SHOPEE
     elif "shopee.com" in url_limpa:
-        # Padrões comuns: shopee.com.br/product/shopId/itemId ou shopee.com.br/product-i.shopId.itemId ou s.shopee.com.br/hash
-        shopee_match = re.search(r'product/(\d+)/(\d+)', url_limpa)
+        # Padrões comuns: /product/shopId/itemId, /opaanlp/shopId/itemId, -i.shopId.itemId ou s.shopee.com.br/hash
+        shopee_match = re.search(r'/(?:product|opaanlp)/(\d+)/(\d+)', url_limpa)
         if shopee_match:
             return f"SHOPEE_{shopee_match.group(2)}"
         shopee_match2 = re.search(r'-i\.(\d+)\.(\d+)', url_limpa)
@@ -342,55 +342,89 @@ def formatar_mensagem_oferta(titulo, preco_original, preco_atual, desconto, link
     return msg
 
 def baixar_imagem(url, caminho_destino):
-    """Baixa uma imagem de uma URL, converte obrigatoriamente para JPG RGB via PIL e salva localmente"""
-    if not url:
+    """Baixa uma imagem de uma URL (usando curl_cffi com fallback para requests), converte para JPG RGB via PIL e salva localmente."""
+    if not url or not isinstance(url, str) or not url.startswith("http"):
         return False
-    import urllib.request
-    import ssl
     import io
     from PIL import Image
 
+    # Tenta versão em maior resolução na Magalu (800x560) mantendo a original como fallback
+    urls_tentativa = []
+    if "a-static.mlcdn.com.br/280x210/" in url:
+        urls_tentativa.append(url.replace("/280x210/", "/800x560/"))
+    urls_tentativa.append(url)
+
+    # Define Referer compatível com o domínio da imagem para evitar bloqueio 403
+    referer = "https://www.google.com/"
+    u_low = url.lower()
+    if "mlcdn.com.br" in u_low or "magalu" in u_low:
+        referer = "https://www.magazinevoce.com.br/"
+    elif "promobit.com.br" in u_low:
+        referer = "https://www.promobit.com.br/"
+    elif "media-amazon.com" in u_low:
+        referer = "https://www.amazon.com.br/"
+    elif "mlstatic.com" in u_low:
+        referer = "https://www.mercadolivre.com.br/"
+    elif "shopee.com.br" in u_low or "susercontent.com" in u_low:
+        referer = "https://shopee.com.br/"
+
+    # Importante: NÃO pedir image/avif no Accept, pois Pillow padrão nem sempre decodifica AVIF
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "image/webp,image/apng,image/jpeg,image/png,*/*;q=0.8",
+        "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Referer": referer,
+        "Sec-Fetch-Dest": "image",
+        "Sec-Fetch-Mode": "no-cors",
+        "Sec-Fetch-Site": "cross-site",
+    }
+
     try:
-        req = urllib.request.Request(
-            url, 
-            headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36'}
-        )
-        contexto_ssl = ssl._create_unverified_context()
-        with urllib.request.urlopen(req, context=contexto_ssl, timeout=10) as response:
-            image_bytes = response.read()
+        from curl_cffi import requests as cffi_requests
+    except Exception:
+        cffi_requests = None
+    import requests as std_requests
+    import urllib3
+    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-        # Abre a imagem via PIL (suporta WebP, PNG, GIF, JPEG, etc.)
-        img = Image.open(io.BytesIO(image_bytes))
+    ultimo_erro = None
+    for url_atual in urls_tentativa:
+        metodos = []
+        if cffi_requests:
+            metodos.append(("curl_cffi", lambda u=url_atual: cffi_requests.get(u, headers=headers, impersonate="chrome", timeout=12, verify=False)))
+        metodos.append(("requests", lambda u=url_atual: std_requests.get(u, headers=headers, timeout=12, verify=False)))
 
-        # Se possuir canal de transparência (RGBA, LA, P), insere fundo branco
-        if img.mode in ("RGBA", "LA", "P"):
-            bg = Image.new("RGB", img.size, (255, 255, 255))
-            if img.mode == "P":
-                img = img.convert("RGBA")
-            bg.paste(img, mask=img.split()[-1] if "A" in img.mode else None)
-            img = bg
-        else:
-            img = img.convert("RGB")
+        for nome_metodo, fn in metodos:
+            try:
+                resp = fn()
+                if resp.status_code != 200 or not resp.content:
+                    ultimo_erro = f"{nome_metodo} HTTP {resp.status_code}"
+                    continue
 
-        # Salva como formato JPEG padrão (WhatsApp Web reconhece sempre como foto, nunca como figurinha)
-        img.save(caminho_destino, format="JPEG", quality=92)
-        return True
-    except Exception as e:
-        print(f"⚠️ Erro ao baixar/converter imagem da oferta ({url}): {e}")
-        # Fallback de salvamento bruto
-        try:
-            req = urllib.request.Request(
-                url, 
-                headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
-            )
-            contexto_ssl = ssl._create_unverified_context()
-            with urllib.request.urlopen(req, context=contexto_ssl, timeout=10) as response:
-                with open(caminho_destino, 'wb') as out_file:
-                    out_file.write(response.read())
-            return True
-        except Exception as fb_err:
-            print(f"🚨 Falha ao baixar imagem: {fb_err}")
-            return False
+                ctype = (resp.headers.get("content-type") or "").lower()
+                if "text/html" in ctype or "application/json" in ctype:
+                    ultimo_erro = f"{nome_metodo} retornou {ctype}"
+                    continue
+
+                img = Image.open(io.BytesIO(resp.content))
+                if img.mode in ("RGBA", "LA", "P"):
+                    bg = Image.new("RGB", img.size, (255, 255, 255))
+                    if img.mode == "P":
+                        img = img.convert("RGBA")
+                    bg.paste(img, mask=img.split()[-1] if "A" in img.mode else None)
+                    img = bg
+                else:
+                    img = img.convert("RGB")
+
+                img.save(caminho_destino, format="JPEG", quality=92)
+                if os.path.exists(caminho_destino) and os.path.getsize(caminho_destino) > 0:
+                    return True
+            except Exception as e:
+                ultimo_erro = f"{nome_metodo}: {e}"
+                continue
+
+    print(f"🚨 Falha ao baixar/converter imagem ({url}): {ultimo_erro}")
+    return False
 
 def atende_filtro_termos(titulo):
     """Retorna True se o titulo do produto contiver algum dos termos especificos configurados"""
@@ -1060,29 +1094,35 @@ def orquestrar_bot():
     # Filtra e ordena as ofertas encontradas pelo maior desconto
     ofertas_encontradas = sorted(ofertas_encontradas, key=lambda x: x['desconto'], reverse=True)
     
-    # Limita o número de posts desta rodada para não dar spam
-    ofertas_encontradas = ofertas_encontradas[:LIMITE_MENSAGENS_POR_RODADA]
-    
-    print(f"\n📊 Encontradas {len(ofertas_encontradas)} novas ofertas aptas para envio nesta rodada!")
+    print(f"\n📊 Encontradas {len(ofertas_encontradas)} candidatas novas para validação e envio (limite: {LIMITE_MENSAGENS_POR_RODADA})!")
     if not ofertas_encontradas and MODO_DE_BUSCA != "OFERTAS_DO_DIA": # No ofertas_do_dia, rodamos o verificador mesmo se sem novas ofertas
         print("🤷‍♂️ Nenhuma oferta nova para enviar nesta rodada.")
         return
         
-    # 2. FASE DE CONVERSÃO: Converte os links para afiliados instantaneamente (sem navegador)
-    print("\n🔗 [2/3] Iniciando conversão de links brutas para links de afiliado...")
+    # 2. FASE DE CONVERSÃO E VALIDAÇÃO: Converte e valida cada link até atingir o limite da rodada
+    print("\n🔗 [2/3] Iniciando conversão e validação de links de afiliado...")
     ofertas_prontas = []
     
     for item in ofertas_encontradas:
+        if len(ofertas_prontas) >= LIMITE_MENSAGENS_POR_RODADA:
+            break
         print(f"🔄 Convertendo link para: {item['titulo'][:40]}...")
-        link_afiliado = gerar_link_bot(item["link_bruto"])
+        ja_eh_nosso_shopee = (item.get("loja") == "Shopee")
+        link_afiliado = gerar_link_bot(item["link_bruto"], ja_eh_nosso_afiliado=ja_eh_nosso_shopee)
         
-        if link_afiliado:
-            item["link_afiliado"] = link_afiliado
-            ofertas_prontas.append(item)
-        else:
+        if not link_afiliado:
             print(f"❌ Não foi possível gerar link de afiliado para '{item['titulo'][:30]}'")
+            continue
+
+        link_valido, motivo_validacao = validar_link_final_oferta(link_afiliado)
+        if not link_valido:
+            print(f"🚫 [Validação de Link] Oferta descartada ({motivo_validacao}): '{item['titulo'][:35]}' -> {link_afiliado[:80]}")
+            continue
+
+        item["link_afiliado"] = link_afiliado
+        ofertas_prontas.append(item)
         
-    print(f"\n✅ {len(ofertas_prontas)} links convertidos com sucesso!")
+    print(f"\n✅ {len(ofertas_prontas)} links convertidos e validados com sucesso!")
 
     # 3. FASE DE ENVIO WHATSAPP: Abre o WhatsApp e envia as mensagens
     print("\n📱 [3/3] Iniciando conexão com o WhatsApp Web para envio...")
