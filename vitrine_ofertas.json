@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/djje5kh5ae/es/osnr/?seller_id=zattini",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 179.99,
+    "preco_original": 299.99,
+    "desconto": 40,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/djje5kh5ae/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-006-38/fa486d589a252385d66bae7adb4f5c59.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796832815.4580438
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/B0FXRRJ3GH?tag=promobit-d-20",
+    "titulo": "Monitor 21,5 Polegadas Alto-falantes Integrados Full HD 1920x1080 100 Hz 250cdm²,",
+    "preco_atual": 260.1,
+    "preco_original": 357.18,
+    "desconto": 27,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FXRRJ3GH?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/410617954717968307701134205179.jpg",
+    "cupom": "PRIMEELETRO",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796832815.4580333
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-512gb-5g-12gb-ram-12gb-ram-boost-verde-claro-68-cam-tripla-selfie-50mp/p/241957500/te/srmt/?seller_id=magazineluiza",
     "titulo": "Smartphone Motorola Edge 70 Fusion+ 512GB 5G 12GB RAM +12GB RAM Boost Verde Claro 6,8\" Câm. Tripla Selfie 50MP",
     "preco_atual": 2699.1,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1796242321.486406
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/lapromotion/divulgador/oferta/ak88jg6f6k/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Liquidificador Portátil Philips Walita Daily Ri2110 1.5 L Com Jarra De Plástico Preto 127v",
-    "preco_atual": 56.0,
-    "preco_original": 114.9,
-    "desconto": 51,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/lapromotion/p/ak88jg6f6k/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/348696239217962171523440732277.png",
-    "cupom": "cupomdialiqui",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796242321.486344
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/magalu/divulgador/oferta/239225200/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Smartphone Samsung Galaxy A57 128GB Cinza - 5G + Smartband Samsung Galaxy Fit3 Prata",
-    "preco_atual": 1643.0,
-    "preco_original": 4098.0,
-    "desconto": 59,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/magalu/p/239225200/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/809666338317961783037530878625.jpg",
-    "cupom": "MAGALU200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796235280.04925
   }
 ]
