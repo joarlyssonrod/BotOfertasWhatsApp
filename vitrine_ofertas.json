@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-512gb-5g-12gb-ram-12gb-ram-boost-verde-claro-68-cam-tripla-selfie-50mp/p/241957500/te/srmt/?seller_id=magazineluiza",
+    "titulo": "Smartphone Motorola Edge 70 Fusion+ 512GB 5G 12GB RAM +12GB RAM Boost Verde Claro 6,8\" Câm. Tripla Selfie 50MP",
+    "preco_atual": 2699.1,
+    "preco_original": 4199.0,
+    "desconto": 35,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-motorola-edge-70-fusion-512gb-5g-12gb-ram-12gb-ram-boost-verde-claro-68-cam-tripla-selfie-50mp/p/241957500/te/srmt/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-motorola-edge-70-fusion-512gb-5g-12gb-ram-12gb-ram-boost-verde-claro-68-cam-tripla-selfie-50mp/magazineluiza/241957500/bb1135c17d1ea5707c63792fd22fc081.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796825519.0444832
+  },
+  {
     "id": "https://www.magazineluiza.com.br/magalu/divulgador/oferta/241502900/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
     "preco_atual": 2823.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796235280.04925
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/564780452/55450760237?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAwnv2Kh4RQ1VGNF3fX2XswW3JCWMTG12VSyi3ay74iOqkQxrIIAmSSw8V4JMSxpbQO7JOy7FSGnm55KcsaK3PYe8BkGzIUq1G-FUurJsi35YfxTMPiJuNykLkLVvml3Hp7BpUWBH3EKSMuLf36MP-5YaOMp0Yef1K91z8IclKTHTLOkMayuWYot_wMyJn1VZZhjiQw&mmp_pid=an_18140170000&uls_trackid=5796a13800fl&utm_campaign=id_fb51ec53ca009e66&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fxtcq7txv8hd",
-    "titulo": "Monitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C",
-    "preco_atual": 1300.13,
-    "preco_original": 2828.3,
-    "desconto": 54,
-    "link_afiliado": "https://s.shopee.com.br/60Td7uFi7T?lp=aff",
-    "link_imagem": "https://i.promobit.com.br/500/459939694317962335765535947760.jpg",
-    "cupom": "TECHTUDO10PB",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796235280.04924
   }
 ]
