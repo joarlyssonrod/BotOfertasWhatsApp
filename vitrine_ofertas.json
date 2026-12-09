@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.amazon.com.br/Protetor-Solar-Sundown%C2%AE-FPS60-100ml/dp/B0FPP1FTKY?tag=promobit-d-20",
+    "titulo": "Protetor Solar Corporal em Loção Sundown Kids, FPS 60, 100ml",
+    "preco_atual": 29.0,
+    "preco_original": 48.99,
+    "desconto": 40,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FPP1FTKY?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/142018162517967733328161671144.jpg",
+    "cupom": "CARINHO20",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1796775114.0165882
+  },
+  {
     "id": "https://www.magazineluiza.com.br/controle-sem-fio-sony-dualsense-adamantium-de-marvel-s-wolverine-edicao-limitada-1000056823/divulgador/oferta/cb5e636b9e/pb/ofer/?promoter_id=50441&partner_id=3440",
     "titulo": "Controle Sem Fio Sony DualSense Wolverine",
     "preco_atual": 408.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796213884.9177656
-  },
-  {
-    "id": "https://s.shopee.com.br/3VmHkoMj6u",
-    "titulo": "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab",
-    "preco_atual": 19.9,
-    "preco_original": 39.8,
-    "desconto": 50,
-    "link_afiliado": "https://s.shopee.com.br/3VmHkoMj6u",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mtgx7f7kk0le5a",
-    "cupom": "",
-    "vendas": 1385,
-    "loja": "Shopee",
-    "timestamp": 1796213884.9177551
   }
 ]
