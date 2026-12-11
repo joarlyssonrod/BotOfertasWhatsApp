@@ -59878,5 +59878,61 @@
         "vendas": 0,
         "timestamp": 1797012714.941782,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_CKJ0E5B5JK",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-thunderlight-2-masculino/p/ckj0e5b5jk/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-thunderlight-2-masculino/p/ckj0e5b5jk/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-gel-thunderlight-2-masculino/netshoes/sg4-02l7-004-43/1e87483079eca3ba04f515b9f64d72b5.jpeg",
+        "titulo": "Tênis Asics Gel-Thunderlight 2 Masculino",
+        "preco": 199.49,
+        "preco_original": 459.99,
+        "desconto": 56,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797020020.7900333,
+        "expirado": false
+    },
+    {
+        "id": "ML_MLB78838496",
+        "link_bruto": "https://www.mercadolivre.com.br/notebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200/p/MLB78838496?matt_event_ts=1797019585907&matt_d2id=7e475a97-ddc9-4145-83e1-b03fb3e1430a&matt_tracing_id=e653187e-7a1e-46ca-a70e-c34f65d627fe#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=6a98c4b4-901f-4155-85a0-f0852649cbd1&tracking_id=0abe8e8d-64fb-41bf-b121-fdb5ebf93a0b&c_id=/home/card-featured/element&c_uid=9ee53b70-bbf6-4452-804c-272e879eddbb",
+        "link_afiliado": "https://www.mercadolivre.com.br/notebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200/p/MLB78838496?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/795556083217970182164850920775.png",
+        "titulo": "Notebook Acer Aspire Go 15 Ag15-51p-59sm Intel Core I5 120u 8gb Ram 256gb Ssd Linux 15.3\" Ips Wuxga 1920 X 1200",
+        "preco": 2929.0,
+        "preco_original": 6099.0,
+        "desconto": 52.0,
+        "cupom": "MELHORESPRECOS",
+        "vendas": 0,
+        "timestamp": 1797020046.9118097,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0CZJLZKDZ",
+        "link_bruto": "https://www.amazon.com.br/ATTACK-SHARK-X85-Mec%C3%A2nico-Troc%C3%A1vel/dp/B0CZJLZKDZ?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0CZJLZKDZ?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/578679658817969269385315922179.jpg",
+        "titulo": "Teclado Mecânico ATTACK SHARK X85 Sem Fio 75% RGB Switch Linear Branco Jade",
+        "preco": 345.84,
+        "preco_original": 479.0,
+        "desconto": 27.8,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797020065.2152023,
+        "expirado": false
+    },
+    {
+        "id": "ALIEXPRESS_1005010260639712",
+        "link_bruto": "https://pt.aliexpress.com/item/1005010260639712.html?af=3405666&cn=44914&cv=1&dp=wuBjaD0yAek-wjJGqKDgLjrsgRtaacoAdQ&aff_fcid=0db35f4b67834636a48c413142c34153-1797019445994-04443-cZl1mOz2&aff_fsk=cZl1mOz2&aff_platform=promotion&sk=cZl1mOz2&aff_trace_key=0db35f4b67834636a48c413142c34153-1797019445994-04443-cZl1mOz2&terminal_id=e8ee050ce9594422930bd61bcd4f32f5&afSmartRedirect=y&gatewayAdapt=glo2bra",
+        "link_afiliado": "https://s.click.aliexpress.com/e/_c3w7ahX3",
+        "link_imagem": "https://i.promobit.com.br/500/914630887217970112919144547220.png",
+        "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
+        "preco": 4038.9,
+        "preco_original": 4999.0,
+        "desconto": 19.2,
+        "cupom": "TDP9",
+        "vendas": 0,
+        "timestamp": 1797020091.631649,
+        "expirado": false
     }
 ]
