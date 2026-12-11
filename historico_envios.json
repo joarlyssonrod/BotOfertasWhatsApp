@@ -59626,5 +59626,47 @@
         "vendas": 0,
         "timestamp": 1796947822.4090877,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_DG77JF97B2",
+        "link_bruto": "https://www.magazineluiza.com.br/maquina-de-gelo-12-kg-por-dia-suggar-prata-ice-maker-110v/divulgador/oferta/dg77jf97b2/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/maquina-de-gelo-12-kg-por-dia-suggar-prata-ice-maker-110v/p/dg77jf97b2/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/656887586917968661552402164203.png",
+        "titulo": "Máquina De Gelo 12 Kg Por Dia Suggar Prata Ice Maker 110V",
+        "preco": 629.0,
+        "preco_original": 1189.0,
+        "desconto": 47.1,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1796991115.6577022,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58250067538",
+        "link_bruto": "https://shopee.com.br/Apple-Mac-Mini-M6-256GB-e-515gb-16GB-Novo-Lacrado-na-caixa-12x-sem-juros-i.560537952.58250067538?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTE0QAAAAzdQQMFHEf02QDh748xRQNkGKRmktoTqDrTg_IQQHdrkc_d4gpz0FljKWYvT3r_jkOxoQjEtfMrDVycvT4r_9qvZS4kMN8ebO9aeaj45sm4uORMvuGhePGWYfHjcTL2p6fnoQZ58M76JLczk8b-vZp6MhG8vx5Bpn_zYoEU_wkmgyyyLR3GLnQ_eIGRBP336LhMAaBoTo8-hiFTzimYpI8eL5Ma1bcJ8aQgepTtxcSza_iiPErq9PDZNq2ZlY4EIcO1oN6ah86z_4FCYYgq&mmp_pid=an_18140170000&uls_trackid=57becmkk00gl&utm_campaign=id_694b965da77218ce&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzcjzeqrac2s",
+        "link_afiliado": "https://s.shopee.com.br/8AYLf1ZXEz",
+        "link_imagem": "https://i.promobit.com.br/500/924135817217969899398055571803.jpg",
+        "titulo": "Apple Mac Mini M6 256GB e 515gb 16GB",
+        "preco": 6799.0,
+        "preco_original": 9599.0,
+        "desconto": 29.2,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1796991129.090218,
+        "expirado": false
+    },
+    {
+        "id": "ML_MLBU5885670117",
+        "link_bruto": "https://www.mercadolivre.com.br/nintendo-switch-oled-mario-wonder-3-meses-online/up/MLBU5885670117?pdp_filters=item_id%3AMLB5568738517&matt_event_ts=1796990762185&matt_d2id=c3916283-ca6f-46d8-b727-7e6c348e5a04&matt_tracing_id=9a71ae06-7bab-42b7-8ff4-d8e5a58c0f81#polycard_client=recommendations_home_affiliate-profile&wid=MLB5568738517&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=acb41afd-5cad-4839-83c0-6c8ee822d554&tracking_id=a5ac7afa-a00e-4b0e-b65d-74f23a9be3ee&c_id=/home/card-featured/element&c_uid=1b6e4a4d-d870-4f04-b2a3-428e3cf6d293",
+        "link_afiliado": "https://www.mercadolivre.com.br/nintendo-switch-oled-mario-wonder-3-meses-online/up/MLBU5885670117?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/205363159317969900016883896458.png",
+        "titulo": "Nintendo Switch Oled + Mario Wonder + 3 Meses Online",
+        "preco": 1673.0,
+        "preco_original": 1999.0,
+        "desconto": 16.3,
+        "cupom": "APROVEITAHJ",
+        "vendas": 0,
+        "timestamp": 1796991149.5172849,
+        "expirado": false
     }
 ]

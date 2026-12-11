@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_DG77JF97B2",
+    "titulo": "Máquina De Gelo 12 Kg Por Dia Suggar Prata Ice Maker 110V",
+    "preco_atual": 629.0,
+    "preco_original": 1189.0,
+    "desconto": 47,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/maquina-de-gelo-12-kg-por-dia-suggar-prata-ice-maker-110v/p/dg77jf97b2/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/656887586917968661552402164203.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796991150.0642025
+  },
+  {
+    "id": "SHOPEE_58250067538",
+    "titulo": "Apple Mac Mini M6 256GB e 515gb 16GB",
+    "preco_atual": 6799.0,
+    "preco_original": 9599.0,
+    "desconto": 29,
+    "link_afiliado": "https://s.shopee.com.br/8AYLf1ZXEz",
+    "link_imagem": "https://i.promobit.com.br/500/924135817217969899398055571803.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1796991150.0641942
+  },
+  {
+    "id": "ML_MLBU5885670117",
+    "titulo": "Nintendo Switch Oled + Mario Wonder + 3 Meses Online",
+    "preco_atual": 1673.0,
+    "preco_original": 1999.0,
+    "desconto": 16,
+    "link_afiliado": "https://www.mercadolivre.com.br/nintendo-switch-oled-mario-wonder-3-meses-online/up/MLBU5885670117?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/205363159317969900016883896458.png",
+    "cupom": "APROVEITAHJ",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796991150.0641847
+  },
+  {
     "id": "ALIEXPRESS_1005013169344037",
     "titulo": "Monitor Gamer TCL 25\" QD Mini LED FHD 300hz 2 HDMI - 25G64",
     "preco_atual": 914.76,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796652826.661466
-  },
-  {
-    "id": "https://www.magazineluiza.com.br/smart-tv-hq-qled-65-polegadas-4k-dolby-audio-wi-fi-bluetooth-3-hdmi-2-usb-rj45-netflix-hq-qled65sm/divulgador/oferta/aejj8a3kb8/pb/ofer/?promoter_id=50441&partner_id=3440",
-    "titulo": "Smart TV HQ QLED 65 Polegadas 4K Dolby Audio Wi-Fi Bluetooth 3 HDMI",
-    "preco_atual": 2999.0,
-    "preco_original": 4165.43,
-    "desconto": 28,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-hq-qled-65-polegadas-4k-dolby-audio-wi-fi-bluetooth-3-hdmi-2-usb-rj45-netflix-hq-qled65sm/p/aejj8a3kb8/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/396772950117966514933962024623.png",
-    "cupom": "INFLU200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796652826.6614566
-  },
-  {
-    "id": "https://www.amazon.com.br/LEGO-Venusaur-Charizard-Blastoise-Conjunto/dp/B0G2SYW75X",
-    "titulo": "LEGO Pokémon Venusaur, Charizard e Blastoise, Conjunto 72153 (6.838 Peças)",
-    "preco_atual": 3675.83,
-    "preco_original": 5499.99,
-    "desconto": 33,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0G2SYW75X?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/81L7LfsaikL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796645432.442664
-  },
-  {
-    "id": "https://www.amazon.com.br/clp/B0FDX5NC1G?lv=shuf&social_share=cm_sw_r_apan_dp_4ZCMNAE9QY7EJ4FYJ5MR&channelId=704&tag=promobit-d-20",
-    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT Galaxy AI - Grafite",
-    "preco_atual": 799.11,
-    "preco_original": 2399.0,
-    "desconto": 66,
-    "link_afiliado": "https://www.amazon.com.br/clp/B0FDX5NC1G?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/834435209817965953733482903925.jpg",
-    "cupom": "WATCHES 100",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796602441.6358793
   }
 ]
