@@ -1,5 +1,44 @@
 [
   {
+    "id": "ALIEXPRESS_1005013169344037",
+    "titulo": "Monitor Gamer TCL 25\" QD Mini LED FHD 300hz 2 HDMI - 25G64",
+    "preco_atual": 914.76,
+    "preco_original": 1699.0,
+    "desconto": 46,
+    "link_afiliado": "https://s.click.aliexpress.com/e/_c2xNyFfL",
+    "link_imagem": "https://i.promobit.com.br/500/796139830117968213971688780816.png",
+    "cupom": "TDP4",
+    "vendas": 0,
+    "loja": "AliExpress",
+    "timestamp": 1796947822.7753325
+  },
+  {
+    "id": "ML_MLB73442164",
+    "titulo": "Monitor Portátil AOC 15.6\" FHD IPS USB-C Capa Magnética Alto-falantes 16T20E2 Preto",
+    "preco_atual": 461.81,
+    "preco_original": 739.0,
+    "desconto": 37,
+    "link_afiliado": "https://www.mercadolivre.com.br/monitor-portatil-aoc-156-fhd-ips-usb-c-capa-magnetica-alto-falantes-16t20e2-preto/p/MLB73442164?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/730905942717969464998787128361.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1796947822.7753234
+  },
+  {
+    "id": "MAGALU_CG0A918E4K",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 399.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/cg0a918e4k/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-112-43/5e839a86433a0a1bbb1aa29cb7ccd64a.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1796947822.775313
+  },
+  {
     "id": "SHOPEE_20598457470",
     "titulo": "Massageador Elétrico Alta Frequência Profissional Muscular Massagem",
     "preco_atual": 33.99,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1796602441.6358793
-  },
-  {
-    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/jh6c813b1c/es/osnr/?seller_id=netshoes",
-    "titulo": "Tênis Adidas X PLR Path Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 399.99,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/jh6c813b1c/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-x-plr-path-masculino/netshoes/fb9-3772-006-39/648913994d12734476630aa5c734372d.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796602441.635873
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-split-hw-inverter-agratto-zen-12k-r32-fr-220/up/MLBU3947452046?pdp_filters=item_id%3AMLB6716034836&matt_event_ts=1796601913385&matt_d2id=e0bafb38-cd55-44e7-9c45-afb2a9d5f8ae&matt_tracing_id=5fadb90e-cb2e-4c5d-a79f-2a34c9608568#polycard_client=recommendations_home_affiliate-profile&wid=MLB6716034836&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3c1da309-43ca-4a0c-ab01-17f376dd7923&tracking_id=f72b422c-8aec-427a-ab85-2888073c6c9b&c_id=/home/card-featured/element&c_uid=c7bb38d3-f0dc-4cc8-8755-681c1f8f9bd5",
-    "titulo": "Ar-condicionado Split Hw Inverter Agratto Zen 12k R32 Fr 220 Branco 220v",
-    "preco_atual": 1619.0,
-    "preco_original": 1999.0,
-    "desconto": 19,
-    "link_afiliado": "https://www.mercadolivre.com.br/ar-condicionado-split-hw-inverter-agratto-zen-12k-r32-fr-220/up/MLBU3947452046?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/611369882717965606999935621058.png",
-    "cupom": "PROMOTECH",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796602441.6358657
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/B0HKYBZRN1?tag=promobit-d-20",
-    "titulo": "Bundle Nintendo Switch 2 + EA Sports FC 27",
-    "preco_atual": 3922.41,
-    "preco_original": 4353.8751,
-    "desconto": 10,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0HKYBZRN1?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/850473842417966007081276511924.jpg",
-    "cupom": "GAMES15OFF",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796602441.635856
   }
 ]

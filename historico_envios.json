@@ -59584,5 +59584,47 @@
         "vendas": 0,
         "timestamp": 1796940763.948552,
         "expirado": false
+    },
+    {
+        "id": "ALIEXPRESS_1005013169344037",
+        "link_bruto": "https://pt.aliexpress.com/item/1005013169344037.html?af=3405666&cn=44914&cv=1&dp=wuBjaD0yAek-pTzxLH8ViUclaMP0v32Saw&aff_fcid=4e3505c3d52a486689d22a5b1dfead07-1796947423410-01333-cZl1mOz2&aff_fsk=cZl1mOz2&aff_platform=promotion&sk=cZl1mOz2&aff_trace_key=4e3505c3d52a486689d22a5b1dfead07-1796947423410-01333-cZl1mOz2&terminal_id=fd7d74292a5c46a2bc544782e197ccd8&afSmartRedirect=y&gatewayAdapt=glo2bra",
+        "link_afiliado": "https://s.click.aliexpress.com/e/_c2xNyFfL",
+        "link_imagem": "https://i.promobit.com.br/500/796139830117968213971688780816.png",
+        "titulo": "Monitor Gamer TCL 25\" QD Mini LED FHD 300hz 2 HDMI - 25G64",
+        "preco": 914.76,
+        "preco_original": 1699.0,
+        "desconto": 46.2,
+        "cupom": "TDP4",
+        "vendas": 0,
+        "timestamp": 1796947788.3399985,
+        "expirado": false
+    },
+    {
+        "id": "ML_MLB73442164",
+        "link_bruto": "https://www.mercadolivre.com.br/monitor-portatil-aoc-156-fhd-ips-usb-c-capa-magnetica-alto-falantes-16t20e2-preto/p/MLB73442164?matt_event_ts=1796947343918&matt_d2id=b5f984a8-90fa-47d6-9ef6-86554e167088&matt_tracing_id=28008fe7-1677-44d2-8399-6b7fa3385159#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=004aee5d-d757-46b4-a4d6-25925f6c5cd4&tracking_id=9d24347b-b145-4bb4-b7e0-30ad81697cdc&c_id=/home/card-featured/element&c_uid=b65bf954-d931-4bc6-8953-f9574732bd7f",
+        "link_afiliado": "https://www.mercadolivre.com.br/monitor-portatil-aoc-156-fhd-ips-usb-c-capa-magnetica-alto-falantes-16t20e2-preto/p/MLB73442164?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/730905942717969464998787128361.png",
+        "titulo": "Monitor Portátil AOC 15.6\" FHD IPS USB-C Capa Magnética Alto-falantes 16T20E2 Preto",
+        "preco": 461.81,
+        "preco_original": 739.0,
+        "desconto": 37.5,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1796947808.2256322,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_CG0A918E4K",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/cg0a918e4k/es/oedc/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/cg0a918e4k/es/oedc/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-112-43/5e839a86433a0a1bbb1aa29cb7ccd64a.jpeg",
+        "titulo": "Tênis Adidas Response Runner 2 Masculino",
+        "preco": 249.99,
+        "preco_original": 399.99,
+        "desconto": 37,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1796947822.4090877,
+        "expirado": false
     }
 ]
