@@ -1,5 +1,18 @@
 [
   {
+    "id": "ML_MLB68202122",
+    "titulo": "Celular Samsung Galaxy A37 5g 128gb 6gb Ram Câmera 50mp Lavanda.",
+    "preco_atual": 1394.0,
+    "preco_original": 3499.0,
+    "desconto": 60,
+    "link_afiliado": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a37-5g-128gb-6gb-ram-camera-50mp-lavanda/p/MLB68202122?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/454544336017971123377070414410.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797113161.3858645
+  },
+  {
     "id": "MAGALU_HJ140E05DD",
     "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial Vermelho/Inox 2000W AFON12LRI",
     "preco_atual": 404.72,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1796861408.9633403
-  },
-  {
-    "id": "ML_MLBU3787538351",
-    "titulo": "Kit 2 Chinelos Antiderrapantes Polo Wear Original",
-    "preco_atual": 44.99,
-    "preco_original": 119.99,
-    "desconto": 62,
-    "link_afiliado": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/MLBU3787538351?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/283595305817968595581942653790.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796861408.9633336
   }
 ]
