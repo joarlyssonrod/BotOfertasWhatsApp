@@ -1,5 +1,44 @@
 [
   {
+    "id": "SHOPEE_23394371294",
+    "titulo": "Monitor Gamer Samsung Odyssey Curvo 165hz 1ms",
+    "preco_atual": 868.48,
+    "preco_original": 2323.26,
+    "desconto": 62,
+    "link_afiliado": "https://s.shopee.com.br/AAJS1yFxAy",
+    "link_imagem": "https://i.promobit.com.br/500/795324342617970979036964343300.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797098866.7900434
+  },
+  {
+    "id": "ALIEXPRESS_1005007871648778",
+    "titulo": "Cusu ram ddr4 8gb 16gb de memória 3200mhz 3600mhz ddr5 5600mhz 6400mhz desktop ram 288pin udimm para placa-mãe intel a",
+    "preco_atual": 320.96,
+    "preco_original": 786.34,
+    "desconto": 59,
+    "link_afiliado": "https://s.click.aliexpress.com/e/_c3StPyyV",
+    "link_imagem": "https://i.promobit.com.br/500/780055460517970982012545198545.png",
+    "cupom": "CUSURAM1 + TDP2",
+    "vendas": 0,
+    "loja": "AliExpress",
+    "timestamp": 1797098866.7900372
+  },
+  {
+    "id": "SHOPEE_58269935748",
+    "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
+    "preco_atual": 4185.0,
+    "preco_original": 5223.6,
+    "desconto": 19,
+    "link_afiliado": "https://s.shopee.com.br/8KrnqbVjTO",
+    "link_imagem": "https://i.promobit.com.br/500/602779824517970912231898350831.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797098866.7900243
+  },
+  {
     "id": "AMAZON_B0D519XS9K",
     "titulo": "Mamypoko Fralda-calça Superproteção Xxg 22 Unidades",
     "preco_atual": 24.75,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796861408.963306
-  },
-  {
-    "id": "SHOPEE_58218504717",
-    "titulo": "Pré Treino 300g Sabor Tangerina  Beta-Alanina Cafeína Taurina L-Arginina",
-    "preco_atual": 33.9,
-    "preco_original": 147.3913043478261,
-    "desconto": 77,
-    "link_afiliado": "https://s.shopee.com.br/8pnzvNJZhG",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mtbjwsf406bl12",
-    "cupom": "",
-    "vendas": 138,
-    "loja": "Shopee",
-    "timestamp": 1796854525.9755287
-  },
-  {
-    "id": "https://s.shopee.com.br/8pnzvNJZhG",
-    "titulo": "Pré Treino 300g Sabor Tangerina  Beta-Alanina Cafeína Taurina L-Arginina",
-    "preco_atual": 33.9,
-    "preco_original": 147.3913043478261,
-    "desconto": 77,
-    "link_afiliado": "https://s.shopee.com.br/8pnzvNJZhG",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mtbjwsf406bl12",
-    "cupom": "",
-    "vendas": 138,
-    "loja": "Shopee",
-    "timestamp": 1796854260.5292606
-  },
-  {
-    "id": "SHOPEE_22594180088",
-    "titulo": "Suporte giratório para tablet e telefone em liga de alumínio, elegante, totalmente...",
-    "preco_atual": 21.9,
-    "preco_original": 49.77272727272727,
-    "desconto": 56,
-    "link_afiliado": "https://s.shopee.com.br/907Q7gIwMH",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj5chprtklqa75",
-    "cupom": "",
-    "vendas": 574,
-    "loja": "Shopee",
-    "timestamp": 1796854260.5292518
   }
 ]

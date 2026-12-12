@@ -60186,5 +60186,47 @@
         "vendas": 0,
         "timestamp": 1797091682.4205565,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_23394371294",
+        "link_bruto": "https://shopee.com.br/opaanlp/285615675/23394371294?__mobile__=1&d_id=ebeb5&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAzaO8HMePLHXTTGbPu7ywX21o9K3NpvopTIYjhKkRbVj_gzJrysCLp7nBdi3g5aYag-747hNWl2klw-h8R-iL6vi-rVJ26DqizZeDqbgpdfo_GYLdfUMNvh1MTsNTQdjdnNI5a7gSX4Y-8wBpGC2gNXCU7-h1zz6Bht7olB92vQXTQajDWJtsYFLXQTZv6Po7UmtSM&mmp_pid=an_18140170000&uls_trackid=57bol77h01gl&utm_campaign=id_3572ac1454c4dd5c&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzjzttqv8d8t",
+        "link_afiliado": "https://s.shopee.com.br/AAJS1yFxAy",
+        "link_imagem": "https://i.promobit.com.br/500/795324342617970979036964343300.jpg",
+        "titulo": "Monitor Gamer Samsung Odyssey Curvo 165hz 1ms",
+        "preco": 868.48,
+        "preco_original": 2323.26,
+        "desconto": 62.6,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797098821.346014,
+        "expirado": false
+    },
+    {
+        "id": "ALIEXPRESS_1005007871648778",
+        "link_bruto": "https://pt.aliexpress.com/item/1005007871648778.html?af=3405666&cn=44914&cv=1&dp=wuBjaD0yAek-tw_FGGSXCtA_ztdUkqu6zw&aff_fcid=f02ca3449f8e4e35890716abc5566fbb-1797098528026-04926-cZl1mOz2&aff_fsk=cZl1mOz2&aff_platform=promotion&sk=cZl1mOz2&aff_trace_key=f02ca3449f8e4e35890716abc5566fbb-1797098528026-04926-cZl1mOz2&terminal_id=584a345d926d43499c281408ceb81f76&afSmartRedirect=y&gatewayAdapt=glo2bra",
+        "link_afiliado": "https://s.click.aliexpress.com/e/_c3StPyyV",
+        "link_imagem": "https://i.promobit.com.br/500/780055460517970982012545198545.png",
+        "titulo": "Cusu ram ddr4 8gb 16gb de memória 3200mhz 3600mhz ddr5 5600mhz 6400mhz desktop ram 288pin udimm para placa-mãe intel a",
+        "preco": 320.96,
+        "preco_original": 786.34,
+        "desconto": 59.2,
+        "cupom": "CUSURAM1 + TDP2",
+        "vendas": 0,
+        "timestamp": 1797098843.1985269,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58269935748",
+        "link_bruto": "https://shopee.com.br/opaanlp/1929663743/58269935748?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAzfrYYlXvQKqDYsxNWZe7iwGk1fyYC6PBYCZMqQhSwKbpa24Vrd1AJ3VR2iRHsR0P0CLlIEVSYS8p9eBRrvZVic9w_vASyR560VdaYEsO3eRkhSDQI-KZYwtHzAiOQa3RFyPrSn3HgWC_S9004oGdO_SxnkgEk32I-giqIaBmLOvQY3pXVg71v6p_v7c2VxxwjIKOKUZw&mmp_pid=an_18140170000&uls_trackid=57bolbdt01f2&utm_campaign=id_5aa90794dcf8da25&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzjzx9h36v6s",
+        "link_afiliado": "https://s.shopee.com.br/8KrnqbVjTO",
+        "link_imagem": "https://i.promobit.com.br/500/602779824517970912231898350831.jpg",
+        "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
+        "preco": 4185.0,
+        "preco_original": 5223.6,
+        "desconto": 19.9,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797098866.2986517,
+        "expirado": false
     }
 ]
