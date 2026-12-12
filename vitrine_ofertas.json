@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_HJ140E05DD",
+    "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial Vermelho/Inox 2000W AFON12LRI",
+    "preco_atual": 404.72,
+    "preco_original": 799.0,
+    "desconto": 49,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-forno-oven-12l-mondial-vermelho-inox-2000w-afon12lri/p/hj140e05dd/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-forno-oven-12l-mondial-vermelho-inox-2000w-afon12lri/mercadofacilstore/5753-03/b3379f8d8eeff6464daf22e4855c573c.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797106061.7022314
+  },
+  {
+    "id": "SHOPEE_58275028909",
+    "titulo": "Smart TV 50\" Philco QLED 4K UHD Roku P50CRA",
+    "preco_atual": 1490.0,
+    "preco_original": 2097.44,
+    "desconto": 29,
+    "link_afiliado": "https://s.shopee.com.br/7pvXNvl8Tn",
+    "link_imagem": "https://i.promobit.com.br/500/645932973017971043057287481539.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797106061.702223
+  },
+  {
+    "id": "ML_MLB2065426638",
+    "titulo": "Processador Amd Ryzen 7 5700x 4.6ghz 8core Am4 100000926box",
+    "preco_atual": 547.45,
+    "preco_original": 607.6695000000001,
+    "desconto": 10,
+    "link_afiliado": "https://www.mercadolivre.com.br/processador-amd-ryzen-7-5700x-46ghz-8core-am4-100000926box/p/MLB2065426638?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/266389795717971032807896997954.png",
+    "cupom": "MELHORESOFERTAS",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797106061.7022128
+  },
+  {
     "id": "SHOPEE_23394371294",
     "titulo": "Monitor Gamer Samsung Odyssey Curvo 165hz 1ms",
     "preco_atual": 868.48,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1796861408.9633336
-  },
-  {
-    "id": "MAGALU_DKHAF92CKB",
-    "titulo": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
-    "preco_atual": 2039.15,
-    "preco_original": 4999.0,
-    "desconto": 59,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/dkhaf92ckb/in/nass/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/asus/90nb0uj7-m01ze0/d6e35e4e9b2d3a945dc3338756cdfe49.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796861408.963327
-  },
-  {
-    "id": "MAGALU_GKD48KAE3C",
-    "titulo": "Notebook ASUS Vivobook 15 M1502YA AMD Ryzen 7 5825U 16GB RAM 512GB SSD Linux KeepOS 15.6 FHD Cool Silver NJ612",
-    "preco_atual": 3354.0,
-    "preco_original": 7699.0,
-    "desconto": 56,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/lapromotion/p/gkd48kae3c/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/988377051117967641541384041410.png",
-    "cupom": "300PAYDAY",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796861408.9633186
-  },
-  {
-    "id": "MAGALU_HEEC3BH14A",
-    "titulo": "Smart Tv 43 Philco Led Roku Tv Dolby Audio Ptv43va4regb",
-    "preco_atual": 1599.0,
-    "preco_original": 2990.0,
-    "desconto": 46,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/p/heec3bh14a/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-philco-led-roku-tv-dolby-audio-ptv43va4regb/eletrosid/ph167/64617ea06ea665b7f9c1fade14d262c5.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796861408.963306
   }
 ]
