@@ -1,5 +1,31 @@
 [
   {
+    "id": "AMAZON_B0D519XS9K",
+    "titulo": "Mamypoko Fralda-calça Superproteção Xxg 22 Unidades",
+    "preco_atual": 24.75,
+    "preco_original": 46.9,
+    "desconto": 47,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0D519XS9K?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/743932984617970898478431431246.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797091682.7916536
+  },
+  {
+    "id": "ML_MLBU5455337496",
+    "titulo": "Valor Mortis PS5",
+    "preco_atual": 190.97,
+    "preco_original": 329.08,
+    "desconto": 42,
+    "link_afiliado": "https://www.mercadolivre.com.br/valor-mortis-ps5-midia-fisica/up/MLBU5455337496?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/245814004817970903739041301159.png",
+    "cupom": "GARANTENOML",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797091682.7916431
+  },
+  {
     "id": "MAGALU_241762900",
     "titulo": "Smart TV 43\" LG 4K Ultra HD Nano LED AI NU850 43NU850BPSA WebOS 26 2026",
     "preco_atual": 1995.0,
@@ -1012,31 +1038,5 @@
     "vendas": 574,
     "loja": "Shopee",
     "timestamp": 1796854260.5292518
-  },
-  {
-    "id": "SHOPEE_58266189100",
-    "titulo": "Pistola de Pintura Elétrica 500W Profissional Amarela com Reservatório Kit - 110V ou...",
-    "preco_atual": 146.0,
-    "preco_original": 317.3913043478261,
-    "desconto": 54,
-    "link_afiliado": "https://s.shopee.com.br/AUwDuRDEJQ",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvh7eueaof0h61",
-    "cupom": "",
-    "vendas": 15,
-    "loja": "Shopee",
-    "timestamp": 1796854260.5292418
-  },
-  {
-    "id": "MAGALU_241502900",
-    "titulo": "Smart Tv 65 TCL QLED 4K P7L Lançamento 2026",
-    "preco_atual": 2843.7,
-    "preco_original": 5899.0,
-    "desconto": 51,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-65-tcl-4k-uhd-qled-65p7l-google-tv-2026/p/241502900/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/419158652217968282515083236398.png",
-    "cupom": "INFLUDEZ300",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796854260.5286314
   }
 ]

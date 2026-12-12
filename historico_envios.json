@@ -60158,5 +60158,33 @@
         "vendas": 0,
         "timestamp": 1797084340.5657976,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0D519XS9K",
+        "link_bruto": "https://www.amazon.com.br/dp/B0D519XS9K?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0D519XS9K?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/743932984617970898478431431246.jpg",
+        "titulo": "Mamypoko Fralda-calça Superproteção Xxg 22 Unidades",
+        "preco": 24.75,
+        "preco_original": 46.9,
+        "desconto": 47.2,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797091662.62294,
+        "expirado": false
+    },
+    {
+        "id": "ML_MLBU5455337496",
+        "link_bruto": "https://www.mercadolivre.com.br/valor-mortis-ps5-midia-fisica/up/MLBU5455337496?pdp_filters=item_id%3AMLB7777016898&matt_event_ts=1797091241487&matt_d2id=3b97df23-74a6-4dbe-ac49-49e89094d48b&matt_tracing_id=a1cf6386-fd27-44b0-a62e-b05b28423a4d#polycard_client=recommendations_home_affiliate-profile&wid=MLB7777016898&sid=recommendations-landings-me&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=9d135344-e1e0-44ec-8d2b-db50e904ce6c&tracking_id=05114cec-4757-4ecc-a3be-df7c45f3658e&c_id=/home/card-featured/element&c_uid=caf2fa5b-bad7-455b-9228-b55201289baf",
+        "link_afiliado": "https://www.mercadolivre.com.br/valor-mortis-ps5-midia-fisica/up/MLBU5455337496?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/245814004817970903739041301159.png",
+        "titulo": "Valor Mortis PS5",
+        "preco": 190.97,
+        "preco_original": 329.08,
+        "desconto": 42.0,
+        "cupom": "GARANTENOML",
+        "vendas": 0,
+        "timestamp": 1797091682.4205565,
+        "expirado": false
     }
 ]
