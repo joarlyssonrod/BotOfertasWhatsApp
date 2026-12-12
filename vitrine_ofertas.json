@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_241762900",
+    "titulo": "Smart TV 43\" LG 4K Ultra HD Nano LED AI NU850 43NU850BPSA WebOS 26 2026",
+    "preco_atual": 1995.0,
+    "preco_original": 2500.0,
+    "desconto": 20,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-lg-4k-ultra-hd-nano-led-ai-nu850-43nu850bpsa-webos-26-2026/p/241762900/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-lg-4k-ultra-hd-nano-led-ai-nu850-43nu850bpsa-webos-26-2026/magazineluiza/241762900/6d3e36431c930b8abf35d246182e1fcd.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797084340.9479063
+  },
+  {
     "id": "ML_MLB69621594",
     "titulo": "Fralda Pampers Pants Ajuste Total G 90 Unidades",
     "preco_atual": 70.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796854260.5286314
-  },
-  {
-    "id": "SHOPEE_52768536168",
-    "titulo": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
-    "preco_atual": 129.9,
-    "preco_original": 245.0943396226415,
-    "desconto": 47,
-    "link_afiliado": "https://s.shopee.com.br/7pvSjXNNie",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
-    "cupom": "",
-    "vendas": 5489,
-    "loja": "Shopee",
-    "timestamp": 1796854260.5286157
   }
 ]
