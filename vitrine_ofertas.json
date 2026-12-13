@@ -1,5 +1,57 @@
 [
   {
+    "id": "SHOPEE_22298965715",
+    "titulo": "Bomba de Ar Digital Mini Calibrador Compressor de Pneus Carro Moto Bike Com Lanterna...",
+    "preco_atual": 62.98,
+    "preco_original": 157.45,
+    "desconto": 60,
+    "link_afiliado": "https://s.shopee.com.br/7AfrevW5iU",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf6uhma4kbnr5a",
+    "cupom": "",
+    "vendas": 166,
+    "loja": "Shopee",
+    "timestamp": 1797199776.3423204
+  },
+  {
+    "id": "AMAZON_B0H5YXBM2J",
+    "titulo": "Tênis Mizuno Wave Legend 5 Arenito",
+    "preco_atual": 369.9,
+    "preco_original": 599.99,
+    "desconto": 38,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0H5YXBM2J?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/216007143517971988537667932825.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797199776.342315
+  },
+  {
+    "id": "AMAZON_B0FDH2PX2P",
+    "titulo": "Casio Pro Trek Série PRW-B1000 | Relógio digital masculino | Preto | Solar resistente | 100 m WR | Hora Mundial | Temp",
+    "preco_atual": 4309.37,
+    "preco_original": 6422.2,
+    "desconto": 32,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FDH2PX2P?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/839674447117971988008725475107.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797199776.3423085
+  },
+  {
+    "id": "AMAZON_B01LWRFFLP",
+    "titulo": "Refrigerante Guaraná Antarctica Lata 350ml Pack com 12 unidades",
+    "preco_atual": 30.89,
+    "preco_original": 41.88,
+    "desconto": 26,
+    "link_afiliado": "https://www.amazon.com.br/dp/B01LWRFFLP?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/268235368717971983733925314614.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797199776.3422985
+  },
+  {
     "id": "AMAZON_B0CFS3GZFL",
     "titulo": "Dixit: Disney Edition Jogo de Tabuleiro para 3 a 6 Jogadores",
     "preco_atual": 130.56,
@@ -986,57 +1038,5 @@
     "vendas": 70,
     "loja": "Shopee",
     "timestamp": 1796940764.5220044
-  },
-  {
-    "id": "ALIEXPRESS_1005012262596177",
-    "titulo": "GameSir Nova 2 Lite Edição Iron Man Controle Sem Fio para PC Compatível com Windows iOS Android Mobile Steam e",
-    "preco_atual": 202.65,
-    "preco_original": 443.59,
-    "desconto": 54,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c36ayM3f",
-    "link_imagem": "https://i.promobit.com.br/500/745765039317969391358579205488.png",
-    "cupom": "TDP1",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1796940764.521999
-  },
-  {
-    "id": "AMAZON_B09XJL4B9H",
-    "titulo": "Pote Hermético Electrolux 12 Unidades Cinza",
-    "preco_atual": 59.32,
-    "preco_original": 129.9,
-    "desconto": 54,
-    "link_afiliado": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/149580221417969391357460133562.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796940764.5219886
-  },
-  {
-    "id": "ALIEXPRESS_1005012702137728",
-    "titulo": "Smart TV 55\" TCL 4K UHD QLED 55T6C Google TV 2026",
-    "preco_atual": 2434.26,
-    "preco_original": 6198.0,
-    "desconto": 60,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c3A3YeHL",
-    "link_imagem": "https://i.promobit.com.br/500/500593402917967827028985257861.png",
-    "cupom": "TDP6",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1796933421.1938426
-  },
-  {
-    "id": "AMAZON_B0FQHYCMSY",
-    "titulo": "Apple Watch Ultra 3 GPS + Cellular 49mm",
-    "preco_atual": 4799.0,
-    "preco_original": 11799.0,
-    "desconto": 59,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FQHYCMSY?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/120317292817968376741154965247.jpg",
-    "cupom": "CASANATAL40",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1796933421.1938348
   }
 ]
