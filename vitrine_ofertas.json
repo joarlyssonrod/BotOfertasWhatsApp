@@ -1,5 +1,57 @@
 [
   {
+    "id": "ML_MLB19742575",
+    "titulo": "Mouse Sem Fio Compacto Targus W841 Usb Preto",
+    "preco_atual": 9.69,
+    "preco_original": 33.41,
+    "desconto": 71,
+    "link_afiliado": "https://www.mercadolivre.com.br/mouse-sem-fio-compacto-mtg-by-targus-w841-usb-preto/p/MLB19742575?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/114217703717971814049410197829.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797185503.935572
+  },
+  {
+    "id": "SHOPEE_25849553887",
+    "titulo": "Smart TV Philips LED 4K UHD 75 Google TV Dolby Vision",
+    "preco_atual": 3613.67,
+    "preco_original": 6196.77,
+    "desconto": 41,
+    "link_afiliado": "https://s.shopee.com.br/2LacIimTsO",
+    "link_imagem": "https://i.promobit.com.br/500/536846134617971809741581414222.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797185503.9355643
+  },
+  {
+    "id": "AMAZON_B07LFDHL8H",
+    "titulo": "Clear Sports Men - Shampoo Anticaspa Limpeza Profunda 400ml",
+    "preco_atual": 24.96,
+    "preco_original": 31.99,
+    "desconto": 22,
+    "link_afiliado": "https://www.amazon.com.br/dp/B07LFDHL8H?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/993491602717971839763156213443.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797185503.9355583
+  },
+  {
+    "id": "SHOPEE_58265668146",
+    "titulo": "Memória RAM DDR4 16GB  8GB 3200MHz  2666MHz Desktop PC 288PIN 1.2V CeaMere",
+    "preco_atual": 293.0,
+    "preco_original": 325.23,
+    "desconto": 10,
+    "link_afiliado": "https://s.shopee.com.br/6AnKrlcDc3",
+    "link_imagem": "https://i.promobit.com.br/500/626967403017971794373563556130.jpg",
+    "cupom": "70OFFN01212",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797185503.9355483
+  },
+  {
     "id": "SHOPEE_19697976821",
     "titulo": "JBL PartyBox 320",
     "preco_atual": 2057.03,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1796926259.1777542
-  },
-  {
-    "id": "SHOPEE_49121578808",
-    "titulo": "Apple iPhone 18 Pro Max 256GB Bordô",
-    "preco_atual": 9747.31,
-    "preco_original": 15278.43,
-    "desconto": 36,
-    "link_afiliado": "https://s.shopee.com.br/3LT4hnF3EC",
-    "link_imagem": "https://i.promobit.com.br/500/845169388017969010801999836115.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796926259.1777246
-  },
-  {
-    "id": "ALIEXPRESS_1005010455333629",
-    "titulo": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
-    "preco_atual": 819.64,
-    "preco_original": 1199.0,
-    "desconto": 31,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c3aFxy9F",
-    "link_imagem": "https://i.promobit.com.br/500/622458471917968949513922360353.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1796926259.1777158
-  },
-  {
-    "id": "SHOPEE_47872372199",
-    "titulo": "Smart Tv Hisense 75\" 4k Hi-qled Aipq Dolby Vision e Atmos 75q6qv Bivolt",
-    "preco_atual": 3777.0,
-    "preco_original": 7509.7,
-    "desconto": 49,
-    "link_afiliado": "https://s.shopee.com.br/1qeGmr12W1",
-    "link_imagem": "https://i.promobit.com.br/500/785120549717969079162373390446.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796919088.5529692
-  },
-  {
-    "id": "ML_MLB68938678",
-    "titulo": "Smartphone JOVI T1 5G 256GB 8GB RAM",
-    "preco_atual": 1563.15,
-    "preco_original": 2799.0,
-    "desconto": 44,
-    "link_afiliado": "https://www.mercadolivre.com.br/smartphone-jovi-t1-5g-256gb-8gb-8gb-ram-expansivel-bateria-6500mah-camera-50mp-4k-preto-titanio/p/MLB68938678?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/505830894017969174684437988975.png",
-    "cupom": "OFFHOJE",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796919088.5529513
   }
 ]
