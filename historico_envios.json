@@ -60382,5 +60382,33 @@
         "vendas": 0,
         "timestamp": 1797163947.0436525,
         "expirado": false
+    },
+    {
+        "id": "ML_MLB7898237028",
+        "link_bruto": "https://produto.mercadolivre.com.br/MLB-7898237028-tnis-vans-knu-skool-navy-true-white-_JM?searchVariation=208168989895&matt_event_ts=1797170578186&matt_d2id=90bfa18e-8927-413f-a1d9-76f1d640ace2&matt_tracing_id=a5219455-4d43-4a47-8b88-aebd11232e93#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=a25992e2-c8cf-47ac-85c9-08979b774eaf&tracking_id=739058cc-8bf8-41fb-8324-522303346d6b&c_id=/home/card-featured/element&c_uid=df1de0dc-1de0-40e6-a3c5-94c74012f8f4",
+        "link_afiliado": "https://produto.mercadolivre.com.br/MLB-7898237028-tnis-vans-knu-skool-navy-true-white-_JM?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/987121243317971646087129203850.png",
+        "titulo": "Tênis Vans Knu Skool Navy True White",
+        "preco": 99.9,
+        "preco_original": 449.9,
+        "desconto": 77.8,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797170979.6470444,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58261403881",
+        "link_bruto": "https://shopee.com.br/opaanlp/1360571160/58261403881?__mobile__=1&d_id=329c6&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAxSI_lZWCdJVsULbyaB75TI1SSYyo6_7wjQ_NJRwX6Q5SXrWiUPcJi-eOrE2wBgdY_PA65w9S4KLcOFtgJs0xsQ5XTUVBQ_fWouVnIl6F870jCZ--9Tmjk9i1GDJtB7c7TlnhWY_Ri2JkWX4whQUyXiQ0gQIyjWKrIwGkVovFEIC-315N2gWaCB4HuYVECPq8MNoct2bg&mmp_pid=an_18140170000&uls_trackid=57bvhkto04f3&utm_campaign=id_53e6a4d84b437c5d&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzpzgt5n87pj",
+        "link_afiliado": "https://s.shopee.com.br/2Lac2AnMFY",
+        "link_imagem": "https://i.promobit.com.br/500/479252706917971373724948803249.jpg",
+        "titulo": "Microsoft Xbox Series X Digital 1TB Edição Especial Branca Original",
+        "preco": 4387.48,
+        "preco_original": 7869.35,
+        "desconto": 44.2,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797170991.798493,
+        "expirado": false
     }
 ]

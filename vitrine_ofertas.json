@@ -1,5 +1,31 @@
 [
   {
+    "id": "ML_MLB7898237028",
+    "titulo": "Tênis Vans Knu Skool Navy True White",
+    "preco_atual": 99.9,
+    "preco_original": 449.9,
+    "desconto": 77,
+    "link_afiliado": "https://produto.mercadolivre.com.br/MLB-7898237028-tnis-vans-knu-skool-navy-true-white-_JM?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/987121243317971646087129203850.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797170992.138604
+  },
+  {
+    "id": "SHOPEE_58261403881",
+    "titulo": "Microsoft Xbox Series X Digital 1TB Edição Especial Branca Original",
+    "preco_atual": 4387.48,
+    "preco_original": 7869.35,
+    "desconto": 44,
+    "link_afiliado": "https://s.shopee.com.br/2Lac2AnMFY",
+    "link_imagem": "https://i.promobit.com.br/500/479252706917971373724948803249.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797170992.138592
+  },
+  {
     "id": "AMAZON_B08FD2YL1G",
     "titulo": "Downy Amaciante Concentrado Lírios Do Campo 3L Rende 12L",
     "preco_atual": 29.37,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1796911759.6778011
-  },
-  {
-    "id": "SHOPEE_22194468461",
-    "titulo": "jogo de 15 potes herméticos acrílico 4GRANDES 8MÉDIOS e 3PEQUENOS",
-    "preco_atual": 160.93,
-    "preco_original": 229.90000000000003,
-    "desconto": 30,
-    "link_afiliado": "https://s.shopee.com.br/6q2wbf2Wjw",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf5mmi1k1n9g03",
-    "cupom": "",
-    "vendas": 528,
-    "loja": "Shopee",
-    "timestamp": 1796911759.6777954
-  },
-  {
-    "id": "MAGALU_BHG3D3AJEJ",
-    "titulo": "Fritadeira Air Fryer Britânia BFR36A 4,2 Litros Preto 1500W 127V",
-    "preco_atual": 232.75,
-    "preco_original": 319.0,
-    "desconto": 27,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/p/bhg3d3ajej/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-britania-bfr36a-42-litros-preto-1500w-127v/negociunoficial/12723/c35dd943ee4025e8dc84ac7b91f078c7.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796911759.6777897
   }
 ]
