@@ -1,5 +1,31 @@
 [
   {
+    "id": "SHOPEE_58275252194",
+    "titulo": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+    "preco_atual": 532.68,
+    "preco_original": 820.55,
+    "desconto": 35,
+    "link_afiliado": "https://s.shopee.com.br/6AnJfKsDBL",
+    "link_imagem": "https://i.promobit.com.br/500/653184540117971188313905741562.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797120436.5484898
+  },
+  {
+    "id": "AMAZON_B0HPR9J2RD",
+    "titulo": "Acer Notebook Gamer Nitro V16 Core 7 240H RTX 5060 16GB SSD 512GB | Tela 16 pol WUXGA I",
+    "preco_atual": 7999.0,
+    "preco_original": 10999.0,
+    "desconto": 27,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/626466925517971191114558000804.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797120436.5484807
+  },
+  {
     "id": "ML_MLB68202122",
     "titulo": "Celular Samsung Galaxy A37 5g 128gb 6gb Ram Câmera 50mp Lavanda.",
     "preco_atual": 1394.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1796904622.3518379
-  },
-  {
-    "id": "SHOPEE_40184906452",
-    "titulo": "Smart TV Semp 50 Full HD Google TV HDR10",
-    "preco_atual": 1694.55,
-    "preco_original": 2735.07,
-    "desconto": 38,
-    "link_afiliado": "https://s.shopee.com.br/AAJORcN36l",
-    "link_imagem": "https://i.promobit.com.br/500/562967629217969031856857344065.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1796904622.3518257
-  },
-  {
-    "id": "ML_MLB39261656",
-    "titulo": "Estação de Musculação WCT Fitness Premium Completa para Treino em Casa 223x220x218cm 204kg",
-    "preco_atual": 5563.0,
-    "preco_original": 15150.9,
-    "desconto": 63,
-    "link_afiliado": "https://www.mercadolivre.com.br/estacao-de-musculacao-wct-fitness-premium-completa-para-treino-em-casa-223x220x218cm-204kg/p/MLB39261656?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/382337493917967719736582045136.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796861408.9633403
   }
 ]
