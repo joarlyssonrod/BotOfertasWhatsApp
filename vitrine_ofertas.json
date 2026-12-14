@@ -1,5 +1,31 @@
 [
   {
+    "id": "AMAZON_B099H1RFQR",
+    "titulo": "Ghost of Tsushima Versão Do Diretor - PlayStation 5",
+    "preco_atual": 125.74,
+    "preco_original": 257.91,
+    "desconto": 51,
+    "link_afiliado": "https://www.amazon.com.br/dp/B099H1RFQR?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/295957170817972053316056647421.jpg",
+    "cupom": "SONYGAMES20",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797206970.055093
+  },
+  {
+    "id": "SHOPEE_41628363733",
+    "titulo": "Morango Chips Liofilizado Crocante - P&P",
+    "preco_atual": 13.17,
+    "preco_original": 26.0,
+    "desconto": 49,
+    "link_afiliado": "https://s.shopee.com.br/qlouaZj2K",
+    "link_imagem": "https://i.promobit.com.br/500/677752004217972017351755295153.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797206970.0550828
+  },
+  {
     "id": "SHOPEE_22298965715",
     "titulo": "Bomba de Ar Digital Mini Calibrador Compressor de Pneus Carro Moto Bike Com Lanterna...",
     "preco_atual": 62.98,
@@ -1012,31 +1038,5 @@
     "vendas": 34,
     "loja": "Shopee",
     "timestamp": 1796940764.5220165
-  },
-  {
-    "id": "ML_MLB62892112",
-    "titulo": "Samsung Galaxy Watch8 Smartwatch 44mm",
-    "preco_atual": 901.5,
-    "preco_original": 3199.0,
-    "desconto": 71,
-    "link_afiliado": "https://www.mercadolivre.com.br/relogio-inteligente-samsung-galaxy-watch8-bluetooth-44-mm-preto-grafite-preto-milanes-preto-preto/p/MLB62892112?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/645648491617969026244795675867.png",
-    "cupom": "15OFFWATCH",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796940764.5220113
-  },
-  {
-    "id": "SHOPEE_58250870635",
-    "titulo": "Massageador Portátil Recarregável com 4 Cabeças Relaxante Corporal",
-    "preco_atual": 41.99,
-    "preco_original": 119.97142857142859,
-    "desconto": 65,
-    "link_afiliado": "https://s.shopee.com.br/8po1WWmkSo",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-8227v-mhcm1w6nohze98",
-    "cupom": "",
-    "vendas": 70,
-    "loja": "Shopee",
-    "timestamp": 1796940764.5220044
   }
 ]
