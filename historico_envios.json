@@ -60830,5 +60830,61 @@
         "vendas": 0,
         "timestamp": 1797257373.9089696,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22294507960",
+        "link_bruto": "https://shopee.com.br/opaanlp/1602856616/22294507960?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAyDbCMaQ5ynIzDyzHonFbNii8Jj1h1bXjdetJyMeB_U0UkwMk2Q0ZsrmufyQJNsJKZqItGM44czKlxxMaiIU-ZIPwcOls7kVOjTxCpkIV3ngIKMEHjOyzHFy6q2YTgo9uCOFVBet7oVoeZxc1uJ9YhRHfXf65v7HLWcI1N0ujFI0ISyEBOtcZS44aYmXNnAabmNKPHDEQ&mmp_pid=an_18140170000&uls_trackid=57c8ep7m00hs&utm_campaign=id_07739b6342a09ea6&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzwfwzc8hu11",
+        "link_afiliado": "https://s.shopee.com.br/4Vf8LIAmhg",
+        "link_imagem": "https://i.promobit.com.br/500/226231112217972457864217904899.jpg",
+        "titulo": "Smartphone Motorola Moto G86 5G 256GB 8GB RAM Câmera Traseira 50 MP + 08 MP Selfie 32 MP Tela 6.7\" Vermelho",
+        "preco": 1599.88,
+        "preco_original": 3997.83,
+        "desconto": 60.0,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797264588.797079,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0F1CLCF3T",
+        "link_bruto": "https://www.amazon.com.br/dp/B0F1CLCF3T?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0F1CLCF3T?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/491950955017972501702172176578.png",
+        "titulo": "Perfume Masculino Boss Bottled Beyond Eau De Parfum, 50ml",
+        "preco": 331.82,
+        "preco_original": 761.72,
+        "desconto": 56.4,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797264613.311965,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58264215203",
+        "link_bruto": "https://shopee.com.br/opaanlp/1082747237/58264215203?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMzZC-zlMnF1G3yvTnTp3cnDS_MXljoZgyA2T5efCM0ALQNgim11I3i8RGE2Jnwub31eI9GyZ4hQAO0NFYqmNpcGhlcnRleHTEmQAAAAwczPIkBksPhSQg5LQuPi1IAaWarAH-NnXcp6BRvbHoZ8i4LIl0r91EntMw2gYN9UdJWzrKQ4KWtxeacI6KJLdjbWqCMGl70iNPAlrLi_phgkM3e01VFWmZ8w4Q-KQySgR4F223PgVW8ETRZq4QDscO_fWfMosHjLptpkInsd05xVsT6tDo7CzBpmceZfhztDkJCfcpvQ&mmp_pid=an_18140170000&uls_trackid=57c8f26000uv&utm_campaign=id_0babc23a6bedc48e&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzwg5b3fqafy",
+        "link_afiliado": "https://s.shopee.com.br/20xnMhKImR",
+        "link_imagem": "https://i.promobit.com.br/500/939752540717972127149990650103.jpg",
+        "titulo": "Bicicleta Elétrica VEI100 Bike 7 Autopropelida 1000W Elemovi",
+        "preco": 4277.9,
+        "preco_original": 6168.69,
+        "desconto": 30.7,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797264625.2176757,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0GH2BTS86",
+        "link_bruto": "https://www.amazon.com.br/HEPTA-WORLD-Ventilador-Resfriamento-Silencioso/dp/B0GH2BTS86",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61+pPXwEKGL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+        "preco": 83.99,
+        "preco_original": 109.99,
+        "desconto": 23.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797264651.416535,
+        "expirado": false
     }
 ]

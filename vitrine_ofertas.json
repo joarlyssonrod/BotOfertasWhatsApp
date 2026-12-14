@@ -1,5 +1,57 @@
 [
   {
+    "id": "SHOPEE_22294507960",
+    "titulo": "Smartphone Motorola Moto G86 5G 256GB 8GB RAM Câmera Traseira 50 MP + 08 MP Selfie 32 MP Tela 6.7\" Vermelho",
+    "preco_atual": 1599.88,
+    "preco_original": 3997.83,
+    "desconto": 60,
+    "link_afiliado": "https://s.shopee.com.br/4Vf8LIAmhg",
+    "link_imagem": "https://i.promobit.com.br/500/226231112217972457864217904899.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797264651.9775794
+  },
+  {
+    "id": "AMAZON_B0F1CLCF3T",
+    "titulo": "Perfume Masculino Boss Bottled Beyond Eau De Parfum, 50ml",
+    "preco_atual": 331.82,
+    "preco_original": 761.72,
+    "desconto": 56,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0F1CLCF3T?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/491950955017972501702172176578.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797264651.9775734
+  },
+  {
+    "id": "SHOPEE_58264215203",
+    "titulo": "Bicicleta Elétrica VEI100 Bike 7 Autopropelida 1000W Elemovi",
+    "preco_atual": 4277.9,
+    "preco_original": 6168.69,
+    "desconto": 30,
+    "link_afiliado": "https://s.shopee.com.br/20xnMhKImR",
+    "link_imagem": "https://i.promobit.com.br/500/939752540717972127149990650103.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797264651.9775665
+  },
+  {
+    "id": "AMAZON_B0GH2BTS86",
+    "titulo": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+    "preco_atual": 83.99,
+    "preco_original": 109.99,
+    "desconto": 23,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61+pPXwEKGL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797264651.977557
+  },
+  {
     "id": "AMAZON_B0DJRTNJKP",
     "titulo": "Fechadura Digital Inteligente de Embutir MFV 3000 Preta Intelbras",
     "preco_atual": 479.0,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797005491.0861669
-  },
-  {
-    "id": "ML_MLB46476929",
-    "titulo": "Notebook Vaio Ryzen 7 Linux 8GB RAM 512GB SSD",
-    "preco_atual": 3639.0,
-    "preco_original": 5099.0,
-    "desconto": 28,
-    "link_afiliado": "https://www.mercadolivre.com.br/notebook-vaio-fe16-amd-ryzen-7-5825u-linux-8gb-ram-512gb-ssd-wi-fi-6-tela-16-ips-wuxga-antirreflexo-cinza-grafite-vjfe69f11xb0321h-permite-upgrade-de-memoria-ram-e-ssd/p/MLB46476929?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/609858995017969722321572739447.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797005491.08616
-  },
-  {
-    "id": "ALIEXPRESS_1005010292810671",
-    "titulo": "Console PlayStation 5 Slim com leitor",
-    "preco_atual": 4478.9,
-    "preco_original": 5399.9,
-    "desconto": 17,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c3ThWHIt",
-    "link_imagem": "https://i.promobit.com.br/500/959188968717969987115826863215.png",
-    "cupom": "NOVO1",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1797005491.0861478
-  },
-  {
-    "id": "ML_MLBU5132186427",
-    "titulo": "Sofá De Canto 5 Lugares Sued Qatar Flash Estofados",
-    "preco_atual": 794.61,
-    "preco_original": 1376.33,
-    "desconto": 42,
-    "link_afiliado": "https://www.mercadolivre.com.br/sofa-de-canto-5-lugares-sued-qatar-flash-estofados/up/MLBU5132186427?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/942657898717968269773083520856.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1796998279.3082275
-  },
-  {
-    "id": "MAGALU_JH6C813B1C",
-    "titulo": "Tênis Adidas X PLR Path Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 399.99,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-x-plr-path-masculino/p/jh6c813b1c/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-x-plr-path-masculino/netshoes/fb9-3772-006-39/648913994d12734476630aa5c734372d.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1796998279.3082204
   }
 ]
