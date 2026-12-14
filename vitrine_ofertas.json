@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_242951600",
+    "titulo": "Nintendo Switch 2 2026 256GB 2 Controles Joy-Con Preto Bundle Nintendo Switch Sports Resort",
+    "preco_atual": 3699.0,
+    "preco_original": 4799.0,
+    "desconto": 22,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/p/242951600/pb/ofer/",
+    "link_imagem": "https://i.promobit.com.br/500/954332905217972820217999332402.png",
+    "cupom": "MAGALU300",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797286173.6696455
+  },
+  {
+    "id": "SHOPEE_58212667518",
+    "titulo": "Xiaomi Poco X8 Pro 512GB 256GB 5g Nfc Versão Global Original Envio Imediato",
+    "preco_atual": 2575.0,
+    "preco_original": 3257.3,
+    "desconto": 20,
+    "link_afiliado": "https://s.shopee.com.br/5AupXBspZY",
+    "link_imagem": "https://i.promobit.com.br/500/562678731517970454006667162909.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797286173.669636
+  },
+  {
+    "id": "AMAZON_B0CKG2TCX9",
+    "titulo": "Ar-condicionado Split Hw Inverter Springer Midea Xtreme Save Connect 9.000 Btus R-32 Só Frio 220v",
+    "preco_atual": 1399.0,
+    "preco_original": 1552.89,
+    "desconto": 10,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0CKG2TCX9?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/377612034217972826269479998853.jpg",
+    "cupom": "ELO20PRIME",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797286173.669624
+  },
+  {
     "id": "AMAZON_B09VN2FCDF",
     "titulo": "Azzaro The Most Wanted Parfum, Perfume Masculino Fougère Ambarado Especiado, Fragrância Intensa e Magnética",
     "preco_atual": 365.49,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797027217.8165634
-  },
-  {
-    "id": "AMAZON_B0F6NGCZG2",
-    "titulo": "Gigabyte Placa gráfica GeForce Rtx 5060 Eagle Oc 8G 8GB Gddr7 128 bits Pci-E 5.0 255",
-    "preco_atual": 2549.0,
-    "preco_original": 3199.0,
-    "desconto": 20,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0F6NGCZG2?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/382355593717970213119795950481.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797027217.816555
-  },
-  {
-    "id": "MAGALU_CKJ0E5B5JK",
-    "titulo": "Tênis Asics Gel-Thunderlight 2 Masculino",
-    "preco_atual": 199.49,
-    "preco_original": 459.99,
-    "desconto": 56,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-asics-gel-thunderlight-2-masculino/p/ckj0e5b5jk/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-asics-gel-thunderlight-2-masculino/netshoes/sg4-02l7-004-43/1e87483079eca3ba04f515b9f64d72b5.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797020092.138229
-  },
-  {
-    "id": "ML_MLB78838496",
-    "titulo": "Notebook Acer Aspire Go 15 Ag15-51p-59sm Intel Core I5 120u 8gb Ram 256gb Ssd Linux 15.3\" Ips Wuxga 1920 X 1200",
-    "preco_atual": 2929.0,
-    "preco_original": 6099.0,
-    "desconto": 52,
-    "link_afiliado": "https://www.mercadolivre.com.br/notebook-acer-aspire-go-15-ag15-51p-59sm-intel-core-i5-120u-8gb-ram-256gb-ssd-linux-153-ips-wuxga-1920-x-1200/p/MLB78838496?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/795556083217970182164850920775.png",
-    "cupom": "MELHORESPRECOS",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797020092.1382215
   }
 ]

@@ -61026,5 +61026,47 @@
         "vendas": 0,
         "timestamp": 1797279074.7154016,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_242951600",
+        "link_bruto": "https://www.magazineluiza.com.br/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/divulgador/oferta/242951600/pb/ofer/?promoter_id=50441&partner_id=3440",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/p/242951600/pb/ofer/",
+        "link_imagem": "https://i.promobit.com.br/500/954332905217972820217999332402.png",
+        "titulo": "Nintendo Switch 2 2026 256GB 2 Controles Joy-Con Preto Bundle Nintendo Switch Sports Resort",
+        "preco": 3699.0,
+        "preco_original": 4799.0,
+        "desconto": 22.9,
+        "cupom": "MAGALU300",
+        "vendas": 0,
+        "timestamp": 1797286144.0616596,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58212667518",
+        "link_bruto": "https://shopee.com.br/Xiaomi-Poco-X8-Pro-512GB-256GB-5g-Nfc-Vers%C3%A3o-Global-Original-Envio-Imediato-i.1427325462.58212667518?extraParams=%7B%22display_model_id%22%3A179420810085%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTE1wAAAAzHW60ILxnkjJFAhsmlIJ8CThGAgL2G4PvucOO6lMbe3LqsSH3oSN2ZUSYTGBeQeelQ5z-BWO3g5_NLXAMtT5cVEgjvsG0OUXhdlgf9MX1ejpMTP29XGBCpjcJMnjy44f34cQnvluJQV9FgIJpkkR3ZnRba1NrtzYqBdUb3tBnJvzSHuGeDiJhEFM_H9eJBxwOFwOEhFQrxJV9hqdVVX3BSKsek4ZUSnljNBjHOLNfSl2rxj9IKr_MGFyWRF4IHM11ruVtv5VCP9iKsEL9w1qx1qgKc&image_ids=br-11134207-820lp-mu7qygo90oarc6&mmp_pid=an_18140170000&uls_trackid=57caglkp00fk&utm_campaign=id_637db635aa5d5062&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzxxn3q24zr3",
+        "link_afiliado": "https://s.shopee.com.br/5AupXBspZY",
+        "link_imagem": "https://i.promobit.com.br/500/562678731517970454006667162909.jpg",
+        "titulo": "Xiaomi Poco X8 Pro 512GB 256GB 5g Nfc Versão Global Original Envio Imediato",
+        "preco": 2575.0,
+        "preco_original": 3257.3,
+        "desconto": 20.9,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797286159.23878,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0CKG2TCX9",
+        "link_bruto": "https://www.amazon.com.br/Ar-Condicionado-Inverter-Springer-Midea-Connect/dp/B0CKG2TCX9/ref=sr_1_5?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0CKG2TCX9?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/377612034217972826269479998853.jpg",
+        "titulo": "Ar-condicionado Split Hw Inverter Springer Midea Xtreme Save Connect 9.000 Btus R-32 Só Frio 220v",
+        "preco": 1399.0,
+        "preco_original": 1552.89,
+        "desconto": 10.0,
+        "cupom": "ELO20PRIME",
+        "vendas": 0,
+        "timestamp": 1797286173.2115471,
+        "expirado": false
     }
 ]
