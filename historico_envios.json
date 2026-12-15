@@ -61068,5 +61068,61 @@
         "vendas": 0,
         "timestamp": 1797286173.2115471,
         "expirado": false
+    },
+    {
+        "id": "ML_MLB41647823",
+        "link_bruto": "https://www.mercadolivre.com.br/cooktop-de-inducao-2-boca-preto-com-trava-de-seguranca-painel-touch-screen/p/MLB41647823?matt_event_ts=1797292958916&matt_d2id=142ba400-6251-4fcf-a93d-7ec3443bdb7a&matt_tracing_id=296d3c88-583a-49c8-b7ec-c1d0ab4a649f#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=76706625&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=9e21ef56-811c-4777-a9fd-945118bafd85&tracking_id=e49df142-ab24-4d94-a195-3c1279952468&c_id=/home/card-featured/element&c_uid=c4fd01e1-6a35-403c-99ea-2d446e85277e",
+        "link_afiliado": "https://www.mercadolivre.com.br/cooktop-de-inducao-2-boca-preto-com-trava-de-seguranca-painel-touch-screen/p/MLB41647823?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+        "link_imagem": "https://i.promobit.com.br/500/546828700217972755448589619530.png",
+        "titulo": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
+        "preco": 312.25,
+        "preco_original": 749.9,
+        "desconto": 58.4,
+        "cupom": "",
+        "vendas": 0,
+        "timestamp": 1797293360.408056,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B01N5IB20Q",
+        "link_bruto": "https://www.amazon.com.br/dp/B01N5IB20Q?tag=promobit-d-20",
+        "link_afiliado": "https://www.amazon.com.br/dp/B01N5IB20Q?tag=joarlysson0d-20",
+        "link_imagem": "https://i.promobit.com.br/500/599586437117972672569034129527.jpg",
+        "titulo": "SSD A400 Kingston SA400S37240G Preto",
+        "preco": 313.48,
+        "preco_original": 600.77,
+        "desconto": 47.8,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797293382.4158885,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_KKEC9DE690",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/kkec9de690/es/oedc/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/kkec9de690/es/oedc/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-43/068d0db9bf0a94b967e157418ed9abb9.jpeg",
+        "titulo": "Tênis Adidas Response Runner 2 Masculino",
+        "preco": 279.99,
+        "preco_original": 399.99,
+        "desconto": 30,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797293407.4279048,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_58275086578",
+        "link_bruto": "https://shopee.com.br/opaanlp/822103155/58275086578?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAzl4tFQ82XK29LY58KUZAsy5dPxWX89nDseEUCQNkmfJj5mmI46jBrRnqXNTfJBuWKWUIv-xD6bb9VKXXJ4tWGVa5S1wk55shPSYJjzyYBLolD4Afyuo_ifu7duLIQvFOQ5CXW-M_nMsU3V2tDzaROkjV73-XLrozzxEWfCXLgYuRTSNBO-hHEQn4xVccDvayPKAPc&mmp_pid=an_18140170000&uls_trackid=57cb6mlm00fk&utm_campaign=id_368ce01711080197&utm_content=----&utm_medium=affiliates&utm_source=an_18140170000&utm_term=fzyfkmdkpz5d",
+        "link_afiliado": "https://s.shopee.com.br/8po82BitUH",
+        "link_imagem": "https://i.promobit.com.br/500/724713209217972444003343522144.jpg",
+        "titulo": "Monitor Gamer LG 25\" 25G523B-B IPS 200Hz FHD Preto Bivolt",
+        "preco": 639.4,
+        "preco_original": 893.26,
+        "desconto": 28.4,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797293430.6007993,
+        "expirado": false
     }
 ]

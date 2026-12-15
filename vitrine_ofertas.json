@@ -1,5 +1,57 @@
 [
   {
+    "id": "ML_MLB41647823",
+    "titulo": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
+    "preco_atual": 312.25,
+    "preco_original": 749.9,
+    "desconto": 58,
+    "link_afiliado": "https://www.mercadolivre.com.br/cooktop-de-inducao-2-boca-preto-com-trava-de-seguranca-painel-touch-screen/p/MLB41647823?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
+    "link_imagem": "https://i.promobit.com.br/500/546828700217972755448589619530.png",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Mercado Livre",
+    "timestamp": 1797293431.0532477
+  },
+  {
+    "id": "AMAZON_B01N5IB20Q",
+    "titulo": "SSD A400 Kingston SA400S37240G Preto",
+    "preco_atual": 313.48,
+    "preco_original": 600.77,
+    "desconto": 47,
+    "link_afiliado": "https://www.amazon.com.br/dp/B01N5IB20Q?tag=joarlysson0d-20",
+    "link_imagem": "https://i.promobit.com.br/500/599586437117972672569034129527.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797293431.0532408
+  },
+  {
+    "id": "MAGALU_KKEC9DE690",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 279.99,
+    "preco_original": 399.99,
+    "desconto": 30,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/kkec9de690/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-43/068d0db9bf0a94b967e157418ed9abb9.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797293431.0532339
+  },
+  {
+    "id": "SHOPEE_58275086578",
+    "titulo": "Monitor Gamer LG 25\" 25G523B-B IPS 200Hz FHD Preto Bivolt",
+    "preco_atual": 639.4,
+    "preco_original": 893.26,
+    "desconto": 28,
+    "link_afiliado": "https://s.shopee.com.br/8po82BitUH",
+    "link_imagem": "https://i.promobit.com.br/500/724713209217972444003343522144.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1797293431.0532196
+  },
+  {
     "id": "MAGALU_242951600",
     "titulo": "Nintendo Switch 2 2026 256GB 2 Controles Joy-Con Preto Bundle Nintendo Switch Sports Resort",
     "preco_atual": 3699.0,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797034235.8471801
-  },
-  {
-    "id": "AMAZON_B0CTSB9LMD",
-    "titulo": "Caixa De Som Bluetooth Portátil Lg Xboom À Prova D'água (ip67) E 24 Horas De Bateria - Xg9s",
-    "preco_atual": 778.0,
-    "preco_original": 2099.0,
-    "desconto": 62,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0CTSB9LMD?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/803531040817970031985998155506.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797027217.8165822
-  },
-  {
-    "id": "AMAZON_B0FY6RY66N",
-    "titulo": "Ar Condicionado Split Hw Lg Ai Smart Inverter Voice 12000 Btus Frio 220v S3-q12ja31e",
-    "preco_atual": 1954.15,
-    "preco_original": 3367.49,
-    "desconto": 42,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FY6RY66N?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/594995984917970236649286248039.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797027217.816577
-  },
-  {
-    "id": "ALIEXPRESS_1005009562445760",
-    "titulo": "LIBRETX Ryzen 5 5500X3D  9600X Processador CPU AM5  Placa-mãe B550M",
-    "preco_atual": 1282.0,
-    "preco_original": 2105.95,
-    "desconto": 39,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c3N9kxah",
-    "link_imagem": "https://i.promobit.com.br/500/949453525817969237084267202651.png",
-    "cupom": "LIBRETX55X3D",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1797027217.8165715
-  },
-  {
-    "id": "SHOPEE_47670050902",
-    "titulo": "Smart TV LG 55\" LED 4K UHD 55UN85CBPSA HDR10",
-    "preco_atual": 2293.9,
-    "preco_original": 3584.22,
-    "desconto": 36,
-    "link_afiliado": "https://s.shopee.com.br/gSLOSPS6D",
-    "link_imagem": "https://i.promobit.com.br/500/442410664817969835711771038609.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797027217.8165634
   }
 ]
