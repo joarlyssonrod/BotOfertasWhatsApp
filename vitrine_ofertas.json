@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_EA31C4GKJ3",
+    "titulo": "Tênis Adidas Racer Tr23 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 499.99,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ea31c4gkj3/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-010-42/b01ef5f15978fedaea0d9f55b6781583.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797365091.6467974
+  },
+  {
+    "id": "MAGALU_KH5HG97323",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/kh5hg97323/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-172-38/0a4ad473620ada267fbf0379e28932de.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797365091.6467884
+  },
+  {
     "id": "AMAZON_B0FR6N4WWH",
     "titulo": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
     "preco_atual": 1599.0,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797034235.84721
-  },
-  {
-    "id": "AMAZON_B0FTG9XN48",
-    "titulo": "Smartphone OPPO Reno 14F 5G 256GB RAM Azul",
-    "preco_atual": 1700.0,
-    "preco_original": 3498.83,
-    "desconto": 51,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FTG9XN48?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/640816070017970080725386562850.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797034235.8472035
-  },
-  {
-    "id": "SHOPEE_47921292258",
-    "titulo": "The Legend of Zelda: Ocarina of Time - Nintendo Switch",
-    "preco_atual": 359.01,
-    "preco_original": 641.77,
-    "desconto": 44,
-    "link_afiliado": "https://s.shopee.com.br/4fyUHqGBne",
-    "link_imagem": "https://i.promobit.com.br/500/630059099817968620187368248364.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797034235.847198
   }
 ]

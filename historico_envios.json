@@ -61152,5 +61152,33 @@
         "vendas": 0,
         "timestamp": 1797350690.951032,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_EA31C4GKJ3",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ea31c4gkj3/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ea31c4gkj3/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-010-42/b01ef5f15978fedaea0d9f55b6781583.jpeg",
+        "titulo": "Tênis Adidas Racer Tr23 Masculino",
+        "preco": 249.99,
+        "preco_original": 499.99,
+        "desconto": 50,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797365074.4075043,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_KH5HG97323",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/kh5hg97323/es/osnr/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/kh5hg97323/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-172-38/0a4ad473620ada267fbf0379e28932de.jpeg",
+        "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797365091.333931,
+        "expirado": false
     }
 ]
