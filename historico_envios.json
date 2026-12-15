@@ -61124,5 +61124,33 @@
         "vendas": 0,
         "timestamp": 1797293430.6007993,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FR6N4WWH",
+        "link_bruto": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Wonder-Assinatura/dp/B0FR6N4WWH",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+        "preco": 1599.0,
+        "preco_original": 2299.0,
+        "desconto": 30.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797350674.5269232,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_GFHD6K89E5",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-cinza-tela-67-pol-camera-tripla-50mp/p/gfhd6k89e5/te/ga17/?seller_id=negociunoficial",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-cinza-tela-67-pol-camera-tripla-50mp/p/gfhd6k89e5/te/ga17/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-cinza-tela-67-pol-camera-tripla-50mp/negociunoficial/14380/0eac6db2e91e031288875208aaf5507e.jpg",
+        "titulo": "Smartphone Samsung Galaxy A17 5G 256GB 8GB RAM Cinza Tela 6,7 pol. Câmera Tripla 50MP",
+        "preco": 1459.17,
+        "preco_original": 1979.0,
+        "desconto": 26,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797350690.951032,
+        "expirado": false
     }
 ]
