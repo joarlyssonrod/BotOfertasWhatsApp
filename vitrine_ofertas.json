@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_CEJFBA54KJ",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 279.99,
+    "preco_original": 399.99,
+    "desconto": 30,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/cejfba54kj/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-026-40/7673838e317b35737cd8e51920d244e3.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797422666.1320784
+  },
+  {
     "id": "MAGALU_JC1C63D20A",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 209.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797077518.7880177
-  },
-  {
-    "id": "AMAZON_B08536419Y",
-    "titulo": "Cadeira Gamer DT3 Rhino Fabric ergonomica e confortável em Tecido DT3 TechSoft espuma injetada estrutura reforça",
-    "preco_atual": 2849.9,
-    "preco_original": 3599.9,
-    "desconto": 20,
-    "link_afiliado": "https://www.amazon.com.br/dp/B08536419Y?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/363150352617970761571157114640.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797077518.788007
   }
 ]
