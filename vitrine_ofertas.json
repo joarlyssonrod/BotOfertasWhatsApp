@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_JC1C63D20A",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 209.99,
+    "preco_original": 349.99,
+    "desconto": 40,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/jc1c63d20a/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-43/fabf172f810a164befe812a4ec037741.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797379458.0475986
+  },
+  {
     "id": "MAGALU_EA31C4GKJ3",
     "titulo": "Tênis Adidas Racer Tr23 Masculino",
     "preco_atual": 249.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797077518.788007
-  },
-  {
-    "id": "MAGALU_JE33C7DHA4",
-    "titulo": "Smartphone Samsung Galaxy S26 Ultra 512GB Preto + Smartwatch Galaxy Watch Ultra 2 47mm LTE Titânio Preto",
-    "preco_atual": 7698.0,
-    "preco_original": 18598.0,
-    "desconto": 58,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/lapromotion/p/je33c7dha4/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/215822258817970324271358441919.png",
-    "cupom": "TOMA500",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797034235.84721
   }
 ]
