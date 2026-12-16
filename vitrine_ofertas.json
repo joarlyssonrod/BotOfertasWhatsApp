@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_BJ709J94G3",
+    "titulo": "Tênis Adidas Lite Racer Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/bj709j94g3/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-42/ac6329689a4631d5fc78891b51e86109.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797451484.5214965
+  },
+  {
     "id": "MAGALU_FAKFCC13GB",
     "titulo": "Smart Tv 50'' Philco Ptv50va4regb Roku Tv Led Dolby Audio",
     "preco_atual": 1901.25,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797077518.7880332
-  },
-  {
-    "id": "ML_MLB65503990",
-    "titulo": "Celular Samsung Galaxy S26 Ultra 5G 256GB 12GB RAM Câmera Quádrupla Tela Grande de 6.9\" Violeta",
-    "preco_atual": 6299.1,
-    "preco_original": 11999.0,
-    "desconto": 47,
-    "link_afiliado": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-ultra-5g-256gb-12gb-ram-camera-quadrupla-tela-grande-de-69-violeta/p/MLB65503990?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/998695307517970755695236844022.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797077518.7880259
   }
 ]
