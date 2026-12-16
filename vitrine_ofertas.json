@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_FAKFCC13GB",
+    "titulo": "Smart Tv 50'' Philco Ptv50va4regb Roku Tv Led Dolby Audio",
+    "preco_atual": 1901.25,
+    "preco_original": 3046.02,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/p/fakfcc13gb/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/123comprou/m-12406/7fa82f04b39ef9d968ea15417d333ac7.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797429879.7424786
+  },
+  {
     "id": "MAGALU_CEJFBA54KJ",
     "titulo": "Tênis Adidas Response Runner 2 Masculino",
     "preco_atual": 279.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797077518.7880259
-  },
-  {
-    "id": "SHOPEE_58202318903",
-    "titulo": "Caixa de Som Philips Party Speaker 1500W Bluetooth Karaokê USB AUX Função TWS Cartão SD Bivolt",
-    "preco_atual": 643.91,
-    "preco_original": 1193.88,
-    "desconto": 46,
-    "link_afiliado": "https://s.shopee.com.br/3B9hIdutKB",
-    "link_imagem": "https://i.promobit.com.br/500/130246579717970337381348308101.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797077518.7880177
   }
 ]
