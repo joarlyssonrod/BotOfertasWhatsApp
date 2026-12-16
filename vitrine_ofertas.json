@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_EG3B8BD5G5",
+    "titulo": "Tênis Mizuno Hawk 5 Masculino",
+    "preco_atual": 219.99,
+    "preco_original": 359.99,
+    "desconto": 38,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/eg3b8bd5g5/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-012-44/4ba7ae7aa5d6bbbc4e62858c9f15be18.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797458686.2163832
+  },
+  {
     "id": "MAGALU_BJ709J94G3",
     "titulo": "Tênis Adidas Lite Racer Masculino",
     "preco_atual": 189.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797077518.7880394
-  },
-  {
-    "id": "ML_MLBU3952331111",
-    "titulo": "Fralda Pampers Confort Sec G 92 unidades",
-    "preco_atual": 68.41,
-    "preco_original": 140.32,
-    "desconto": 51,
-    "link_afiliado": "https://www.mercadolivre.com.br/fralda-pampers-confort-sec-tamanho-g-92-unidades/up/MLBU3952331111?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/816576140517970762834405973742.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797077518.7880332
   }
 ]
