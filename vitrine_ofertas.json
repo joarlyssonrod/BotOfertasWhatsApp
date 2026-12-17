@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_AJAJFJAE91",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 199.99,
+    "preco_original": 349.99,
+    "desconto": 42,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/ajajfjae91/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-44/fabf172f810a164befe812a4ec037741.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797465902.2380702
+  },
+  {
+    "id": "MAGALU_DG2CBDG0E0",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/dg2cbdg0e0/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-304-41/e3dddd23860fc0c0a0b3746cc4deb6e3.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797465902.2380607
+  },
+  {
     "id": "MAGALU_EG3B8BD5G5",
     "titulo": "Tênis Mizuno Hawk 5 Masculino",
     "preco_atual": 219.99,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797091682.7916431
-  },
-  {
-    "id": "MAGALU_241762900",
-    "titulo": "Smart TV 43\" LG 4K Ultra HD Nano LED AI NU850 43NU850BPSA WebOS 26 2026",
-    "preco_atual": 1995.0,
-    "preco_original": 2500.0,
-    "desconto": 20,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-lg-4k-ultra-hd-nano-led-ai-nu850-43nu850bpsa-webos-26-2026/p/241762900/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-lg-4k-ultra-hd-nano-led-ai-nu850-43nu850bpsa-webos-26-2026/magazineluiza/241762900/6d3e36431c930b8abf35d246182e1fcd.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797084340.9479063
-  },
-  {
-    "id": "ML_MLB69621594",
-    "titulo": "Fralda Pampers Pants Ajuste Total G 90 Unidades",
-    "preco_atual": 70.0,
-    "preco_original": 144.7,
-    "desconto": 51,
-    "link_afiliado": "https://www.mercadolivre.com.br/fralda-pants-ajuste-total-tamanho-g-90-unidades-pampers/p/MLB69621594?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/987172974517970762865791179227.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797077518.7880394
   }
 ]

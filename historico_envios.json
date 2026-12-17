@@ -61250,5 +61250,33 @@
         "vendas": 0,
         "timestamp": 1797458685.823182,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_AJAJFJAE91",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/ajajfjae91/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/ajajfjae91/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-44/fabf172f810a164befe812a4ec037741.jpeg",
+        "titulo": "Tênis Fila Progress Lite 2 Masculino",
+        "preco": 199.99,
+        "preco_original": 349.99,
+        "desconto": 42,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797465885.421608,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_DG2CBDG0E0",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/dg2cbdg0e0/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/dg2cbdg0e0/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-304-41/e3dddd23860fc0c0a0b3746cc4deb6e3.jpeg",
+        "titulo": "Tenis Fila Prize Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797465901.8063772,
+        "expirado": false
     }
 ]
