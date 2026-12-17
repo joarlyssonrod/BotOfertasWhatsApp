@@ -1,5 +1,44 @@
 [
   {
+    "id": "SHOPEE_20999202881",
+    "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
+    "preco_atual": 407.9,
+    "preco_original": 703.2758620689654,
+    "desconto": 42,
+    "link_afiliado": "https://s.shopee.com.br/3VmffJ5a8z",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+    "cupom": "",
+    "vendas": 1474,
+    "loja": "Shopee",
+    "timestamp": 1797509134.107601
+  },
+  {
+    "id": "MAGALU_JBF3A28H46",
+    "titulo": "Fritadeira Elétrica Air Fryer WAP Barbecue Flame Digital 10 Litros 1700W com Painel Touch e Função Barbecue",
+    "preco_atual": 1037.7,
+    "preco_original": 1673.88,
+    "desconto": 38,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-wap-barbecue-flame-digital-10-litros-1700w-com-painel-touch-e-funcao-barbecue/p/jbf3a28h46/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-eletrica-air-fryer-wap-barbecue-flame-digital-10-litros-1700w-com-painel-touch-e-funcao-barbecue/infostore045/mkpo0047/62280e685bc5d5aa64718f171fad7148.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797509134.1075952
+  },
+  {
+    "id": "AMAZON_B098JNR2PD",
+    "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, Kit 5 Unidades 120g | Kit 5un 120g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+    "preco_atual": 171.0,
+    "preco_original": 270.0,
+    "desconto": 36,
+    "link_afiliado": "https://www.amazon.com.br/dp/B098JNR2PD?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61I1g04-sKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797509134.107584
+  },
+  {
     "id": "MAGALU_AJAJFJAE91",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 199.99,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "AliExpress",
     "timestamp": 1797098866.7900372
-  },
-  {
-    "id": "SHOPEE_58269935748",
-    "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
-    "preco_atual": 4185.0,
-    "preco_original": 5223.6,
-    "desconto": 19,
-    "link_afiliado": "https://s.shopee.com.br/8KrnqbVjTO",
-    "link_imagem": "https://i.promobit.com.br/500/602779824517970912231898350831.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797098866.7900243
-  },
-  {
-    "id": "AMAZON_B0D519XS9K",
-    "titulo": "Mamypoko Fralda-calça Superproteção Xxg 22 Unidades",
-    "preco_atual": 24.75,
-    "preco_original": 46.9,
-    "desconto": 47,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0D519XS9K?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/743932984617970898478431431246.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797091682.7916536
-  },
-  {
-    "id": "ML_MLBU5455337496",
-    "titulo": "Valor Mortis PS5",
-    "preco_atual": 190.97,
-    "preco_original": 329.08,
-    "desconto": 42,
-    "link_afiliado": "https://www.mercadolivre.com.br/valor-mortis-ps5-midia-fisica/up/MLBU5455337496?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/245814004817970903739041301159.png",
-    "cupom": "GARANTENOML",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797091682.7916431
   }
 ]

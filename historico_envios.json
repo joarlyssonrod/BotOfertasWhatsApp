@@ -61278,5 +61278,47 @@
         "vendas": 0,
         "timestamp": 1797465901.8063772,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_20999202881",
+        "link_bruto": "https://s.shopee.com.br/3VmffJ5a8z",
+        "link_afiliado": "https://s.shopee.com.br/3VmffJ5a8z",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
+        "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
+        "preco": 407.9,
+        "preco_original": 703.2758620689654,
+        "desconto": 42,
+        "cupom": null,
+        "vendas": 1474,
+        "timestamp": 1797509096.3368187,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_JBF3A28H46",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-wap-barbecue-flame-digital-10-litros-1700w-com-painel-touch-e-funcao-barbecue/p/jbf3a28h46/ep/efso/?seller_id=infostore045",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-wap-barbecue-flame-digital-10-litros-1700w-com-painel-touch-e-funcao-barbecue/p/jbf3a28h46/ep/efso/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-eletrica-air-fryer-wap-barbecue-flame-digital-10-litros-1700w-com-painel-touch-e-funcao-barbecue/infostore045/mkpo0047/62280e685bc5d5aa64718f171fad7148.jpg",
+        "titulo": "Fritadeira Elétrica Air Fryer WAP Barbecue Flame Digital 10 Litros 1700W com Painel Touch e Função Barbecue",
+        "preco": 1037.7,
+        "preco_original": 1673.88,
+        "desconto": 38,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797509109.3445406,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B098JNR2PD",
+        "link_bruto": "https://www.amazon.com.br/Pr%C3%B3-Vitamina-Hipoalerg%C3%AAnico-Dermatologicamente-protetora-fragr%C3%A2ncias/dp/B098JNR2PD",
+        "link_afiliado": "https://www.amazon.com.br/dp/B098JNR2PD?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61I1g04-sKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, Kit 5 Unidades 120g | Kit 5un 120g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+        "preco": 171.0,
+        "preco_original": 270.0,
+        "desconto": 36.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797509133.6186416,
+        "expirado": false
     }
 ]
