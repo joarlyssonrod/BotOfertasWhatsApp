@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_DD2FA13EFB",
+    "titulo": "Tenis Fila Inclusion Masculino",
+    "preco_atual": 169.99,
+    "preco_original": 399.99,
+    "desconto": 57,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-inclusion-masculino/p/dd2fa13efb/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-inclusion-masculino/netshoes/sfk-0177-150-44/681ebb10cfd58391feb57dd9e523fe2d.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797602718.522541
+  },
+  {
+    "id": "MAGALU_CJ87HFAB66",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/cj87hfab66/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-42/dbe858a08b7b736f2a53ad33086ba174.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797602718.522534
+  },
+  {
+    "id": "MAGALU_BJ53DHHBCD",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 279.99,
+    "preco_original": 399.99,
+    "desconto": 30,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/bj53dhhbcd/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-026-34/7673838e317b35737cd8e51920d244e3.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797602718.5225239
+  },
+  {
     "id": "SHOPEE_58215688247",
     "titulo": "Camisa Polo Camiseta Masculina Blusa Paris Camisa Premium Camiseta Social Classic...",
     "preco_atual": 58.09,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797120436.5484898
-  },
-  {
-    "id": "AMAZON_B0HPR9J2RD",
-    "titulo": "Acer Notebook Gamer Nitro V16 Core 7 240H RTX 5060 16GB SSD 512GB | Tela 16 pol WUXGA I",
-    "preco_atual": 7999.0,
-    "preco_original": 10999.0,
-    "desconto": 27,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/626466925517971191114558000804.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797120436.5484807
-  },
-  {
-    "id": "ML_MLB68202122",
-    "titulo": "Celular Samsung Galaxy A37 5g 128gb 6gb Ram Câmera 50mp Lavanda.",
-    "preco_atual": 1394.0,
-    "preco_original": 3499.0,
-    "desconto": 60,
-    "link_afiliado": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a37-5g-128gb-6gb-ram-camera-50mp-lavanda/p/MLB68202122?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/454544336017971123377070414410.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797113161.3858645
-  },
-  {
-    "id": "MAGALU_HJ140E05DD",
-    "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial Vermelho/Inox 2000W AFON12LRI",
-    "preco_atual": 404.72,
-    "preco_original": 799.0,
-    "desconto": 49,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-forno-oven-12l-mondial-vermelho-inox-2000w-afon12lri/p/hj140e05dd/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-forno-oven-12l-mondial-vermelho-inox-2000w-afon12lri/mercadofacilstore/5753-03/b3379f8d8eeff6464daf22e4855c573c.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797106061.7022314
   }
 ]

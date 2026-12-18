@@ -61376,5 +61376,47 @@
         "vendas": 1233,
         "timestamp": 1797595492.7963412,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_DD2FA13EFB",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-inclusion-masculino/p/dd2fa13efb/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-inclusion-masculino/p/dd2fa13efb/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-inclusion-masculino/netshoes/sfk-0177-150-44/681ebb10cfd58391feb57dd9e523fe2d.jpeg",
+        "titulo": "Tenis Fila Inclusion Masculino",
+        "preco": 169.99,
+        "preco_original": 399.99,
+        "desconto": 57,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797602684.1338923,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_CJ87HFAB66",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/cj87hfab66/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/cj87hfab66/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-42/dbe858a08b7b736f2a53ad33086ba174.jpeg",
+        "titulo": "Tenis Fila Prize Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797602703.799718,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_BJ53DHHBCD",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/bj53dhhbcd/es/oedc/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/bj53dhhbcd/es/oedc/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-026-34/7673838e317b35737cd8e51920d244e3.jpeg",
+        "titulo": "Tênis Adidas Response Runner 2 Masculino",
+        "preco": 279.99,
+        "preco_original": 399.99,
+        "desconto": 30,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797602718.018883,
+        "expirado": false
     }
 ]
