@@ -61320,5 +61320,47 @@
         "vendas": 0,
         "timestamp": 1797509133.6186416,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_GH61E07KDA",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/gh61e07kda/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/gh61e07kda/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-006-37/09bc86a5ba3d4790d83628553fb571de.jpeg",
+        "titulo": "Tênis Adidas Racer Tr23 Masculino",
+        "preco": 249.99,
+        "preco_original": 499.99,
+        "desconto": 50,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797552296.1279197,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_242480600",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a08-128gb-4gb-ram-verde-67-cam-dupla-selfie-8mp/p/242480600/te/galx/?seller_id=magazineluiza",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a08-128gb-4gb-ram-verde-67-cam-dupla-selfie-8mp/p/242480600/te/galx/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a08-128gb-4gb-ram-verde-67-cam-dupla-selfie-8mp/magazineluiza/242480600/37d648fa146f4e3c813327951dd34a99.jpg",
+        "titulo": "Smartphone Samsung Galaxy A08 128GB 4GB RAM Verde 6,7\" Câm. Dupla Selfie 8MP",
+        "preco": 989.1,
+        "preco_original": 1499.0,
+        "desconto": 34,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797552309.2034695,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_240424200",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-tcl-full-hd-qled-43s5k-google-tv-2-hdmi/p/240424200/et/tves/?seller_id=magazineluiza",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-tcl-full-hd-qled-43s5k-google-tv-2-hdmi/p/240424200/et/tves/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-tcl-full-hd-qled-43s5k-google-tv-2-hdmi/magazineluiza/240424200/146a5942680d8e1dc657b4e4b7c7d6b3.jpg",
+        "titulo": "Smart TV 43\" TCL Full HD QLED 43S5K Google TV 2 HDMI",
+        "preco": 1709.1,
+        "preco_original": 2599.0,
+        "desconto": 34,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797552336.010319,
+        "expirado": false
     }
 ]

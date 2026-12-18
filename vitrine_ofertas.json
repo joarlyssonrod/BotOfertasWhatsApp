@@ -1,5 +1,44 @@
 [
   {
+    "id": "MAGALU_GH61E07KDA",
+    "titulo": "Tênis Adidas Racer Tr23 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 499.99,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/gh61e07kda/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-006-37/09bc86a5ba3d4790d83628553fb571de.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797552336.418962
+  },
+  {
+    "id": "MAGALU_242480600",
+    "titulo": "Smartphone Samsung Galaxy A08 128GB 4GB RAM Verde 6,7\" Câm. Dupla Selfie 8MP",
+    "preco_atual": 989.1,
+    "preco_original": 1499.0,
+    "desconto": 34,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a08-128gb-4gb-ram-verde-67-cam-dupla-selfie-8mp/p/242480600/te/galx/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a08-128gb-4gb-ram-verde-67-cam-dupla-selfie-8mp/magazineluiza/242480600/37d648fa146f4e3c813327951dd34a99.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797552336.4189546
+  },
+  {
+    "id": "MAGALU_240424200",
+    "titulo": "Smart TV 43\" TCL Full HD QLED 43S5K Google TV 2 HDMI",
+    "preco_atual": 1709.1,
+    "preco_original": 2599.0,
+    "desconto": 34,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-43-tcl-full-hd-qled-43s5k-google-tv-2-hdmi/p/240424200/et/tves/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-43-tcl-full-hd-qled-43s5k-google-tv-2-hdmi/magazineluiza/240424200/146a5942680d8e1dc657b4e4b7c7d6b3.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797552336.418944
+  },
+  {
     "id": "SHOPEE_20999202881",
     "titulo": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha...",
     "preco_atual": 407.9,
@@ -999,44 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797106061.702223
-  },
-  {
-    "id": "ML_MLB2065426638",
-    "titulo": "Processador Amd Ryzen 7 5700x 4.6ghz 8core Am4 100000926box",
-    "preco_atual": 547.45,
-    "preco_original": 607.6695000000001,
-    "desconto": 10,
-    "link_afiliado": "https://www.mercadolivre.com.br/processador-amd-ryzen-7-5700x-46ghz-8core-am4-100000926box/p/MLB2065426638?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/266389795717971032807896997954.png",
-    "cupom": "MELHORESOFERTAS",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797106061.7022128
-  },
-  {
-    "id": "SHOPEE_23394371294",
-    "titulo": "Monitor Gamer Samsung Odyssey Curvo 165hz 1ms",
-    "preco_atual": 868.48,
-    "preco_original": 2323.26,
-    "desconto": 62,
-    "link_afiliado": "https://s.shopee.com.br/AAJS1yFxAy",
-    "link_imagem": "https://i.promobit.com.br/500/795324342617970979036964343300.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797098866.7900434
-  },
-  {
-    "id": "ALIEXPRESS_1005007871648778",
-    "titulo": "Cusu ram ddr4 8gb 16gb de memória 3200mhz 3600mhz ddr5 5600mhz 6400mhz desktop ram 288pin udimm para placa-mãe intel a",
-    "preco_atual": 320.96,
-    "preco_original": 786.34,
-    "desconto": 59,
-    "link_afiliado": "https://s.click.aliexpress.com/e/_c3StPyyV",
-    "link_imagem": "https://i.promobit.com.br/500/780055460517970982012545198545.png",
-    "cupom": "CUSURAM1 + TDP2",
-    "vendas": 0,
-    "loja": "AliExpress",
-    "timestamp": 1797098866.7900372
   }
 ]
