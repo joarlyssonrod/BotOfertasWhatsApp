@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_EFE20CJF01",
+    "titulo": "Tênis Olympikus Marte Masculino",
+    "preco_atual": 142.49,
+    "preco_original": 199.99,
+    "desconto": 28,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-marte-masculino/p/efe20cjf01/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-marte-masculino/netshoes/2i2-6761-192-39/5c15fb02b2e236b232c32163860fb67f.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797617074.356646
+  },
+  {
     "id": "MAGALU_FF2EKDH66F",
     "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
     "preco_atual": 188.91,
@@ -1025,18 +1038,5 @@
     "vendas": 1545,
     "loja": "Shopee",
     "timestamp": 1797163947.6489298
-  },
-  {
-    "id": "ML_MLB1054107096",
-    "titulo": "iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
-    "preco_atual": 5699.05,
-    "preco_original": 10499.0,
-    "desconto": 45,
-    "link_afiliado": "https://www.mercadolivre.com.br/iphone-air-256gb-dourado-claro-somente-esim-distribuidor-autorizado/p/MLB1054107096?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/932318935817971629838613535449.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797163947.6489208
   }
 ]
