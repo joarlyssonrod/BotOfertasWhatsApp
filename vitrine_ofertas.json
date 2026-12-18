@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_FF2EKDH66F",
+    "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
+    "preco_atual": 188.91,
+    "preco_original": 309.9,
+    "desconto": 39,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/air-fryer-britania-42l-dura-mais-1500w-bfr38/p/ff2ekdh66f/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/air-fryer-britania-42l-dura-mais-1500w-bfr38/britaniaoficial/22503/337ee5a08183e8d6a5e0641330e75748.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797609867.1248524
+  },
+  {
     "id": "MAGALU_DD2FA13EFB",
     "titulo": "Tenis Fila Inclusion Masculino",
     "preco_atual": 169.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797163947.6489208
-  },
-  {
-    "id": "SHOPEE_58275252194",
-    "titulo": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
-    "preco_atual": 532.68,
-    "preco_original": 820.55,
-    "desconto": 35,
-    "link_afiliado": "https://s.shopee.com.br/6AnJfKsDBL",
-    "link_imagem": "https://i.promobit.com.br/500/653184540117971188313905741562.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797120436.5484898
   }
 ]
