@@ -61362,5 +61362,19 @@
         "vendas": 0,
         "timestamp": 1797552336.010319,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_58215688247",
+        "link_bruto": "https://s.shopee.com.br/1W1csWMQwj",
+        "link_afiliado": "https://s.shopee.com.br/1W1csWMQwj",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrjmioxvr7yf78",
+        "titulo": "Camisa Polo Camiseta Masculina Blusa Paris Camisa Premium Camiseta Social Classic...",
+        "preco": 58.09,
+        "preco_original": 101.91228070175438,
+        "desconto": 43,
+        "cupom": null,
+        "vendas": 1233,
+        "timestamp": 1797595492.7963412,
+        "expirado": false
     }
 ]

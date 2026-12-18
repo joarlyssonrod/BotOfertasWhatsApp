@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_58215688247",
+    "titulo": "Camisa Polo Camiseta Masculina Blusa Paris Camisa Premium Camiseta Social Classic...",
+    "preco_atual": 58.09,
+    "preco_original": 101.91228070175438,
+    "desconto": 43,
+    "link_afiliado": "https://s.shopee.com.br/1W1csWMQwj",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrjmioxvr7yf78",
+    "cupom": "",
+    "vendas": 1233,
+    "loja": "Shopee",
+    "timestamp": 1797595493.1405249
+  },
+  {
     "id": "MAGALU_GH61E07KDA",
     "titulo": "Tênis Adidas Racer Tr23 Masculino",
     "preco_atual": 249.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797106061.7022314
-  },
-  {
-    "id": "SHOPEE_58275028909",
-    "titulo": "Smart TV 50\" Philco QLED 4K UHD Roku P50CRA",
-    "preco_atual": 1490.0,
-    "preco_original": 2097.44,
-    "desconto": 29,
-    "link_afiliado": "https://s.shopee.com.br/7pvXNvl8Tn",
-    "link_imagem": "https://i.promobit.com.br/500/645932973017971043057287481539.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797106061.702223
   }
 ]
