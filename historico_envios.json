@@ -61446,5 +61446,33 @@
         "vendas": 0,
         "timestamp": 1797617073.9152231,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22897731023",
+        "link_bruto": "https://s.shopee.com.br/2gDanckLHW",
+        "link_afiliado": "https://s.shopee.com.br/2gDanckLHW",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m11srmk2gls4ff",
+        "titulo": "Massageador Elétrico  Com Sensor Alta Frequência  Profissional Muscular Massagem...",
+        "preco": 34.99,
+        "preco_original": 79.52272727272728,
+        "desconto": 56,
+        "cupom": null,
+        "vendas": 77,
+        "timestamp": 1797624289.2156174,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_242045900",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/p/242045900/et/elit/?seller_id=magazineluiza",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/p/242045900/et/elit/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/magazineluiza/242045900/a58f7918a54e439b3f16578f555f7956.jpg",
+        "titulo": "Smart TV 50\" Samsung 4K UHD Mini LED M75H One UI Tizen UN50M75HAGXZD 2027",
+        "preco": 2709.0,
+        "preco_original": 3799.0,
+        "desconto": 28,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797624314.1295276,
+        "expirado": false
     }
 ]

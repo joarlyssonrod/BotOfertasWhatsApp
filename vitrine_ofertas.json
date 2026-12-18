@@ -1,5 +1,31 @@
 [
   {
+    "id": "SHOPEE_22897731023",
+    "titulo": "Massageador Elétrico  Com Sensor Alta Frequência  Profissional Muscular Massagem...",
+    "preco_atual": 34.99,
+    "preco_original": 79.52272727272728,
+    "desconto": 56,
+    "link_afiliado": "https://s.shopee.com.br/2gDanckLHW",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m11srmk2gls4ff",
+    "cupom": "",
+    "vendas": 77,
+    "loja": "Shopee",
+    "timestamp": 1797624314.650957
+  },
+  {
+    "id": "MAGALU_242045900",
+    "titulo": "Smart TV 50\" Samsung 4K UHD Mini LED M75H One UI Tizen UN50M75HAGXZD 2027",
+    "preco_atual": 2709.0,
+    "preco_original": 3799.0,
+    "desconto": 28,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/p/242045900/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/magazineluiza/242045900/a58f7918a54e439b3f16578f555f7956.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797624314.6509488
+  },
+  {
     "id": "MAGALU_EFE20CJF01",
     "titulo": "Tênis Olympikus Marte Masculino",
     "preco_atual": 142.49,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797163947.6489408
-  },
-  {
-    "id": "SHOPEE_45359401333",
-    "titulo": "Pré Treino Diabo Verde Diploko Booom Ftw 300g 30 Sticks Sabor Salada De Frutas...",
-    "preco_atual": 89.9,
-    "preco_original": 199.7777777777778,
-    "desconto": 55,
-    "link_afiliado": "https://s.shopee.com.br/80EyeSSv1l",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mne9cpr1vn5t42",
-    "cupom": "",
-    "vendas": 558,
-    "loja": "Shopee",
-    "timestamp": 1797163947.648935
-  },
-  {
-    "id": "SHOPEE_26734497572",
-    "titulo": "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab",
-    "preco_atual": 19.9,
-    "preco_original": 39.8,
-    "desconto": 50,
-    "link_afiliado": "https://s.shopee.com.br/1BOeVtsvtn",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mtgx7f7kk0le5a",
-    "cupom": "",
-    "vendas": 1545,
-    "loja": "Shopee",
-    "timestamp": 1797163947.6489298
   }
 ]
