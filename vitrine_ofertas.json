@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_GHFJJ7H417",
+    "titulo": "Tênis Mizuno Hawk 5 Masculino",
+    "preco_atual": 219.99,
+    "preco_original": 359.99,
+    "desconto": 38,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/ghfjj7h417/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-006-40/311045eb0b432eb31e49a6b1c4145cc5.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797638689.708082
+  },
+  {
     "id": "SHOPEE_22897731023",
     "titulo": "Massageador Elétrico  Com Sensor Alta Frequência  Profissional Muscular Massagem...",
     "preco_atual": 34.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797163947.648947
-  },
-  {
-    "id": "SHOPEE_58254037369",
-    "titulo": "BR- Mini Câmera 1080P HD Câmera Esportiva Infravermelha Visão Noturna Gravador De Vídeo Digital Pequena Filmadora",
-    "preco_atual": 94.05,
-    "preco_original": 219.98,
-    "desconto": 57,
-    "link_afiliado": "https://s.shopee.com.br/1W1UuVrjV8",
-    "link_imagem": "https://i.promobit.com.br/500/638420689217971627534293095151.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797163947.6489408
   }
 ]

@@ -61474,5 +61474,19 @@
         "vendas": 0,
         "timestamp": 1797624314.1295276,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_GHFJJ7H417",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/ghfjj7h417/es/oedc/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/ghfjj7h417/es/oedc/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-006-40/311045eb0b432eb31e49a6b1c4145cc5.jpeg",
+        "titulo": "Tênis Mizuno Hawk 5 Masculino",
+        "preco": 219.99,
+        "preco_original": 359.99,
+        "desconto": 38,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797638689.3238287,
+        "expirado": false
     }
 ]
