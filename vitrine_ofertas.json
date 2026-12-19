@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_KH6G7HJJ0G",
+    "titulo": "Tênis Adidas Racer Tr23 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 499.99,
+    "desconto": 50,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/kh6g7hjj0g/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-010-38/b01ef5f15978fedaea0d9f55b6781583.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797696319.6318283
+  },
+  {
+    "id": "MAGALU_CAFBH65E98",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/cafbh65e98/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-39/dbe858a08b7b736f2a53ad33086ba174.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797696319.631818
+  },
+  {
     "id": "MAGALU_GHFJJ7H417",
     "titulo": "Tênis Mizuno Hawk 5 Masculino",
     "preco_atual": 219.99,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797170992.138604
-  },
-  {
-    "id": "SHOPEE_58261403881",
-    "titulo": "Microsoft Xbox Series X Digital 1TB Edição Especial Branca Original",
-    "preco_atual": 4387.48,
-    "preco_original": 7869.35,
-    "desconto": 44,
-    "link_afiliado": "https://s.shopee.com.br/2Lac2AnMFY",
-    "link_imagem": "https://i.promobit.com.br/500/479252706917971373724948803249.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797170992.138592
-  },
-  {
-    "id": "AMAZON_B08FD2YL1G",
-    "titulo": "Downy Amaciante Concentrado Lírios Do Campo 3L Rende 12L",
-    "preco_atual": 29.37,
-    "preco_original": 75.61,
-    "desconto": 61,
-    "link_afiliado": "https://www.amazon.com.br/dp/B08FD2YL1G?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/981284905317971626917981981223.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797163947.648947
   }
 ]
