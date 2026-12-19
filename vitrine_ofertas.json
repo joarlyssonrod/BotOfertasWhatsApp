@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_242480900",
+    "titulo": "Smartphone Samsung Galaxy A08 128GB 4GB RAM Azul Escuro 6,7\" Câm. Dupla Selfie 8MP",
+    "preco_atual": 989.1,
+    "preco_original": 1499.0,
+    "desconto": 34,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a08-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/p/242480900/te/galx/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a08-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/magazineluiza/242480900/c3f98b3241d4d6996ddf395420cedce0.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797710656.0963292
+  },
+  {
     "id": "MAGALU_KH6G7HJJ0G",
     "titulo": "Tênis Adidas Racer Tr23 Masculino",
     "preco_atual": 249.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797178285.5964265
-  },
-  {
-    "id": "ML_MLB7898237028",
-    "titulo": "Tênis Vans Knu Skool Navy True White",
-    "preco_atual": 99.9,
-    "preco_original": 449.9,
-    "desconto": 77,
-    "link_afiliado": "https://produto.mercadolivre.com.br/MLB-7898237028-tnis-vans-knu-skool-navy-true-white-_JM?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/987121243317971646087129203850.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797170992.138604
   }
 ]
