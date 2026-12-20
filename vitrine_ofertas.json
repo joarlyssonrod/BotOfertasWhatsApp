@@ -1,5 +1,31 @@
 [
   {
+    "id": "SHOPEE_18575458854",
+    "titulo": "Pipoqueira Britânia Pop Time",
+    "preco_atual": 119.0,
+    "preco_original": 258.69565217391306,
+    "desconto": 54,
+    "link_afiliado": "https://s.shopee.com.br/8Ks0bY80ux",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-muw81hbcv18j52",
+    "cupom": "",
+    "vendas": 886,
+    "loja": "Shopee",
+    "timestamp": 1797789888.823376
+  },
+  {
+    "id": "MAGALU_GEJJ7J5KHF",
+    "titulo": "Tênis Mizuno Hawk 5 Masculino",
+    "preco_atual": 219.99,
+    "preco_original": 359.99,
+    "desconto": 38,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/gejj7j5khf/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-072-38/816fb7f470a4a4f2b6523713a0685e3e.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797789888.8233683
+  },
+  {
     "id": "SHOPEE_22993396049",
     "titulo": "Máquina De Sorvete Vegano Caseiro 110/220v Sorveteira Cremoso Sorvete Natural Da...",
     "preco_atual": 199.99,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797192739.3615613
-  },
-  {
-    "id": "ML_MLB19742575",
-    "titulo": "Mouse Sem Fio Compacto Targus W841 Usb Preto",
-    "preco_atual": 9.69,
-    "preco_original": 33.41,
-    "desconto": 71,
-    "link_afiliado": "https://www.mercadolivre.com.br/mouse-sem-fio-compacto-mtg-by-targus-w841-usb-preto/p/MLB19742575?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/114217703717971814049410197829.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797185503.935572
-  },
-  {
-    "id": "SHOPEE_25849553887",
-    "titulo": "Smart TV Philips LED 4K UHD 75 Google TV Dolby Vision",
-    "preco_atual": 3613.67,
-    "preco_original": 6196.77,
-    "desconto": 41,
-    "link_afiliado": "https://s.shopee.com.br/2LacIimTsO",
-    "link_imagem": "https://i.promobit.com.br/500/536846134617971809741581414222.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797185503.9355643
   }
 ]
