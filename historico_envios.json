@@ -61670,5 +61670,19 @@
         "vendas": 0,
         "timestamp": 1797797077.8218083,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_58267345364",
+        "link_bruto": "https://s.shopee.com.br/6fjmUG0SFp",
+        "link_afiliado": "https://s.shopee.com.br/6fjmUG0SFp",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mtgubmwhj8qq2d",
+        "titulo": "Churrasqueira Eletrica Para Bancada com pe Grill Sem fumaça Para Apartamento...",
+        "preco": 114.9,
+        "preco_original": 310.5405405405406,
+        "desconto": 63,
+        "cupom": null,
+        "vendas": 1753,
+        "timestamp": 1797804281.306837,
+        "expirado": false
     }
 ]

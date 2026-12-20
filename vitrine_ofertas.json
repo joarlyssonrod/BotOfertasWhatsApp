@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_58267345364",
+    "titulo": "Churrasqueira Eletrica Para Bancada com pe Grill Sem fumaça Para Apartamento...",
+    "preco_atual": 114.9,
+    "preco_original": 310.5405405405406,
+    "desconto": 63,
+    "link_afiliado": "https://s.shopee.com.br/6fjmUG0SFp",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mtgubmwhj8qq2d",
+    "cupom": "",
+    "vendas": 1753,
+    "loja": "Shopee",
+    "timestamp": 1797804281.7709212
+  },
+  {
     "id": "MAGALU_EK783GH681",
     "titulo": "Tenis Fila Prize Masculino",
     "preco_atual": 189.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797192739.3615787
-  },
-  {
-    "id": "AMAZON_B0D4363KSD",
-    "titulo": "MamyPoko Fralda-Calca Superprotecao G 28 Unidades",
-    "preco_atual": 25.0,
-    "preco_original": 42.9,
-    "desconto": 41,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0D4363KSD?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/659016111217971853721653806406.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797192739.3615723
   }
 ]
