@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_CHF4JD8031",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/chf4jd8031/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-793-35/e2e7c43d1874b99396ea7d0145d6f096.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797768286.7400906
+  },
+  {
     "id": "MAGALU_242480900",
     "titulo": "Smartphone Samsung Galaxy A08 128GB 4GB RAM Azul Escuro 6,7\" Câm. Dupla Selfie 8MP",
     "preco_atual": 989.1,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797178285.5964348
-  },
-  {
-    "id": "MAGALU_DJCH9H41KD",
-    "titulo": "Tênis Adidas Lite Racer Masculino",
-    "preco_atual": 179.99,
-    "preco_original": 299.99,
-    "desconto": 40,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/djch9h41kd/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-38/ac6329689a4631d5fc78891b51e86109.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797178285.5964265
   }
 ]

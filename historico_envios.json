@@ -61530,5 +61530,19 @@
         "vendas": 0,
         "timestamp": 1797710655.7007976,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_CHF4JD8031",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/chf4jd8031/es/osnr/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/chf4jd8031/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-793-35/e2e7c43d1874b99396ea7d0145d6f096.jpeg",
+        "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797768286.109954,
+        "expirado": false
     }
 ]
