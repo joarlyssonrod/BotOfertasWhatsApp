@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_EK783GH681",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/ek783gh681/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-088-42/2908b4feedcc917df2992395d90fa730.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797797078.216419
+  },
+  {
     "id": "SHOPEE_18575458854",
     "titulo": "Pipoqueira Britânia Pop Time",
     "preco_atual": 119.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797192739.3615723
-  },
-  {
-    "id": "MAGALU_GGHF849HJ5",
-    "titulo": "Fritadeira Elétrica Air Fryer Oven 12L Gallant GFE12 Super Family 127V",
-    "preco_atual": 434.11,
-    "preco_original": 611.0,
-    "desconto": 28,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-oven-12l-gallant-gfe12-super-family-127v/p/gghf849hj5/ep/efso/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-eletrica-air-fryer-oven-12l-gallant-gfe12-super-family-127v/continentalcenter/301360320141000111/2f963e12a2175fedc0d893490422343b.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797192739.3615613
   }
 ]
