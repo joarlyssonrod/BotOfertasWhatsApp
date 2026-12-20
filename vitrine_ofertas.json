@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_22993396049",
+    "titulo": "Máquina De Sorvete Vegano Caseiro 110/220v Sorveteira Cremoso Sorvete Natural Da...",
+    "preco_atual": 199.99,
+    "preco_original": 270.2567567567568,
+    "desconto": 26,
+    "link_afiliado": "https://s.shopee.com.br/1gL6X4JUPP",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ylx2zv9gpj4b",
+    "cupom": "",
+    "vendas": 429,
+    "loja": "Shopee",
+    "timestamp": 1797782670.1950116
+  },
+  {
     "id": "SHOPEE_44082166202",
     "titulo": "Cafeteira Prensa Francesa 600ml Premium Filtro Inox Reutilizável Café Chá Espumador...",
     "preco_atual": 29.9,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797185503.9355643
-  },
-  {
-    "id": "AMAZON_B07LFDHL8H",
-    "titulo": "Clear Sports Men - Shampoo Anticaspa Limpeza Profunda 400ml",
-    "preco_atual": 24.96,
-    "preco_original": 31.99,
-    "desconto": 22,
-    "link_afiliado": "https://www.amazon.com.br/dp/B07LFDHL8H?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/993491602717971839763156213443.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797185503.9355583
   }
 ]

@@ -61614,5 +61614,19 @@
         "vendas": 3033,
         "timestamp": 1797775552.3105206,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22993396049",
+        "link_bruto": "https://s.shopee.com.br/1gL6X4JUPP",
+        "link_afiliado": "https://s.shopee.com.br/1gL6X4JUPP",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ylx2zv9gpj4b",
+        "titulo": "Máquina De Sorvete Vegano Caseiro 110/220v Sorveteira Cremoso Sorvete Natural Da...",
+        "preco": 199.99,
+        "preco_original": 270.2567567567568,
+        "desconto": 26,
+        "cupom": null,
+        "vendas": 429,
+        "timestamp": 1797782669.8275669,
+        "expirado": false
     }
 ]
