@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_HDGBK58BBA",
+    "titulo": "Tênis Adidas Response Runner 2 Masculino",
+    "preco_atual": 249.99,
+    "preco_original": 399.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/hdgbk58bba/es/oedc/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-112-40/5e839a86433a0a1bbb1aa29cb7ccd64a.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797854720.7804856
+  },
+  {
+    "id": "MAGALU_HD997CJFEG",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/hd997cjfeg/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-006-40/f982d671b265f5e429071c5b1080c117.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797854720.7804759
+  },
+  {
     "id": "SHOPEE_58267345364",
     "titulo": "Churrasqueira Eletrica Para Bancada com pe Grill Sem fumaça Para Apartamento...",
     "preco_atual": 114.9,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797192739.3615904
-  },
-  {
-    "id": "AMAZON_B098TVZ6TS",
-    "titulo": "Camera Externa Wi-Fi Tapo C320WS 2K",
-    "preco_atual": 245.04,
-    "preco_original": 529.9,
-    "desconto": 53,
-    "link_afiliado": "https://www.amazon.com.br/dp/B098TVZ6TS?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/513521323817971911927694800657.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797192739.3615844
-  },
-  {
-    "id": "AMAZON_B0DHW55K37",
-    "titulo": "Pista Dinossauro Carrinhos com Looping Radical Túnel Brinquedo Luz e Som 92 Peças (92)",
-    "preco_atual": 44.9,
-    "preco_original": 89.99,
-    "desconto": 50,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0DHW55K37?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/663236700517971917182702607429.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797192739.3615787
   }
 ]
