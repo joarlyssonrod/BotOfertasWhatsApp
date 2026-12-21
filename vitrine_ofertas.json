@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_22113737355",
+    "titulo": "Massageador Elétrico Alta Frequência Profissional Muscular Massagem",
+    "preco_atual": 30.99,
+    "preco_original": 206.59999999999997,
+    "desconto": 85,
+    "link_afiliado": "https://s.shopee.com.br/1Cu0fCAC6",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134201-22120-gea18zahpflv67",
+    "cupom": "",
+    "vendas": 180,
+    "loja": "Shopee",
+    "timestamp": 1797861877.349181
+  },
+  {
     "id": "MAGALU_HDGBK58BBA",
     "titulo": "Tênis Adidas Response Runner 2 Masculino",
     "preco_atual": 249.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797199776.3422985
-  },
-  {
-    "id": "AMAZON_B0CFS3GZFL",
-    "titulo": "Dixit: Disney Edition Jogo de Tabuleiro para 3 a 6 Jogadores",
-    "preco_atual": 130.56,
-    "preco_original": 329.99,
-    "desconto": 60,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0CFS3GZFL?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/375000318217971913112079981911.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797192739.3615904
   }
 ]

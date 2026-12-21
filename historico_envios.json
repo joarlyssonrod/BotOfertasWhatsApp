@@ -61712,5 +61712,19 @@
         "vendas": 0,
         "timestamp": 1797854720.4015393,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22113737355",
+        "link_bruto": "https://s.shopee.com.br/1Cu0fCAC6",
+        "link_afiliado": "https://s.shopee.com.br/1Cu0fCAC6",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134201-22120-gea18zahpflv67",
+        "titulo": "Massageador Elétrico Alta Frequência Profissional Muscular Massagem",
+        "preco": 30.99,
+        "preco_original": 206.59999999999997,
+        "desconto": 85,
+        "cupom": null,
+        "vendas": 180,
+        "timestamp": 1797861877.005513,
+        "expirado": false
     }
 ]
