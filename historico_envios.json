@@ -61726,5 +61726,19 @@
         "vendas": 180,
         "timestamp": 1797861877.005513,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_CC4A818379",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/cc4a818379/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/cc4a818379/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/netshoes/fb9-8530-054-39/6dead4adf2b06d50000bf4597162f314.jpeg",
+        "titulo": "Tênis Adidas Lite Racer 4 0 Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797869087.9207911,
+        "expirado": false
     }
 ]

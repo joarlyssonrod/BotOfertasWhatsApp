@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_CC4A818379",
+    "titulo": "Tênis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/cc4a818379/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/netshoes/fb9-8530-054-39/6dead4adf2b06d50000bf4597162f314.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797869088.357273
+  },
+  {
     "id": "SHOPEE_22113737355",
     "titulo": "Massageador Elétrico Alta Frequência Profissional Muscular Massagem",
     "preco_atual": 30.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797199776.3423085
-  },
-  {
-    "id": "AMAZON_B01LWRFFLP",
-    "titulo": "Refrigerante Guaraná Antarctica Lata 350ml Pack com 12 unidades",
-    "preco_atual": 30.89,
-    "preco_original": 41.88,
-    "desconto": 26,
-    "link_afiliado": "https://www.amazon.com.br/dp/B01LWRFFLP?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/268235368717971983733925314614.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797199776.3422985
   }
 ]
