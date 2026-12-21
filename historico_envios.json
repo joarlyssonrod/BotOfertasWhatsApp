@@ -61740,5 +61740,47 @@
         "vendas": 0,
         "timestamp": 1797869087.9207911,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_40352641942",
+        "link_bruto": "https://s.shopee.com.br/5Av0YtSnhh",
+        "link_afiliado": "https://s.shopee.com.br/5Av0YtSnhh",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-7raui-madobxpgphld9b",
+        "titulo": "Alimentador Pet Gato Cão Automático WiFi Smart Dispensador de Ração...",
+        "preco": 209.98,
+        "preco_original": 477.22727272727275,
+        "desconto": 56,
+        "cupom": null,
+        "vendas": 295,
+        "timestamp": 1797883489.4999652,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0F7J35H7W",
+        "link_bruto": "https://www.amazon.com.br/Smartphone-Motorola-Edge-PRO-ultrarresistencia/dp/B0F7J35H7W",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0F7J35H7W?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/610ZS136aKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Smartphone Motorola Edge 60 PRO 5G - 256GB 12GB RAM+12GB Ram Boost Tela Quad-Curve moto AI 50MP Sony Camera ultrarresistencia militar IP68 + IP69 - Azul Marinho",
+        "preco": 2698.0,
+        "preco_original": 4299.0,
+        "desconto": 37.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797883517.0229676,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_21299179885",
+        "link_bruto": "https://s.shopee.com.br/3B9wBDaPlF",
+        "link_afiliado": "https://s.shopee.com.br/3B9wBDaPlF",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
+        "titulo": "Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3...",
+        "preco": 575.0,
+        "preco_original": 898.4375,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 512,
+        "timestamp": 1797883533.6139154,
+        "expirado": false
     }
 ]
