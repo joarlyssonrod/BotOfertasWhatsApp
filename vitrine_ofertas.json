@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_GC367CED31",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 199.99,
+    "preco_original": 349.99,
+    "desconto": 42,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/gc367ced31/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-40/fabf172f810a164befe812a4ec037741.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797941124.249701
+  },
+  {
+    "id": "MAGALU_HK73J9J4H7",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 180.49,
+    "preco_original": 299.99,
+    "desconto": 39,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/hk73j9j4h7/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-142-39/e727a18aa9536411944a2d836965f4c2.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797941124.2496927
+  },
+  {
     "id": "SHOPEE_40352641942",
     "titulo": "Alimentador Pet Gato Cão Automático WiFi Smart Dispensador de Ração...",
     "preco_atual": 209.98,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797250241.1561673
-  },
-  {
-    "id": "AMAZON_B099H1RFQR",
-    "titulo": "Ghost of Tsushima Versão Do Diretor - PlayStation 5",
-    "preco_atual": 125.74,
-    "preco_original": 257.91,
-    "desconto": 51,
-    "link_afiliado": "https://www.amazon.com.br/dp/B099H1RFQR?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/295957170817972053316056647421.jpg",
-    "cupom": "SONYGAMES20",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797206970.055093
-  },
-  {
-    "id": "SHOPEE_41628363733",
-    "titulo": "Morango Chips Liofilizado Crocante - P&P",
-    "preco_atual": 13.17,
-    "preco_original": 26.0,
-    "desconto": 49,
-    "link_afiliado": "https://s.shopee.com.br/qlouaZj2K",
-    "link_imagem": "https://i.promobit.com.br/500/677752004217972017351755295153.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797206970.0550828
   }
 ]
