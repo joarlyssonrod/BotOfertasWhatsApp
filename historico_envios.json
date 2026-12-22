@@ -61810,5 +61810,19 @@
         "vendas": 0,
         "timestamp": 1797941123.918444,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0DGJ8P2MG",
+        "link_bruto": "https://www.amazon.com.br/Galaxy-S10-Cinza-C%C3%A2mera-Frontal/dp/B0DGJ8P2MG",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0DGJ8P2MG?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61qtEBsh2KL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
+        "preco": 5099.0,
+        "preco_original": 8999.0,
+        "desconto": 43.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797955492.8953195,
+        "expirado": false
     }
 ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0DGJ8P2MG",
+    "titulo": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
+    "preco_atual": 5099.0,
+    "preco_original": 8999.0,
+    "desconto": 43,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0DGJ8P2MG?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61qtEBsh2KL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797955493.2349408
+  },
+  {
     "id": "MAGALU_GC367CED31",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 199.99,
@@ -1025,18 +1038,5 @@
     "vendas": 2276,
     "loja": "Shopee",
     "timestamp": 1797250241.1561766
-  },
-  {
-    "id": "AMAZON_B0FMLBQ136",
-    "titulo": "Creme Crocante KitKat 330g",
-    "preco_atual": 18.0,
-    "preco_original": 27.99,
-    "desconto": 35,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0FMLBQ136?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/931359568417972488338302142019.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797250241.1561673
   }
 ]
