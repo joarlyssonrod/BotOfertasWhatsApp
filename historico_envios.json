@@ -61838,5 +61838,19 @@
         "vendas": 295,
         "timestamp": 1797969864.2406251,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_AK14BABBCJ",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/ak14babbcj/es/osnr/?seller_id=zattini",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/ak14babbcj/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-39/ac6329689a4631d5fc78891b51e86109.jpeg",
+        "titulo": "Tênis Adidas Lite Racer Masculino",
+        "preco": 189.99,
+        "preco_original": 299.99,
+        "desconto": 36,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797977089.6086771,
+        "expirado": false
     }
 ]

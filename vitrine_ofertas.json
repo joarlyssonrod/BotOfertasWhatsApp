@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_AK14BABBCJ",
+    "titulo": "Tênis Adidas Lite Racer Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/ak14babbcj/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-39/ac6329689a4631d5fc78891b51e86109.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1797977090.4434102
+  },
+  {
     "id": "SHOPEE_19399865378",
     "titulo": "Bomba Manual de Água Portátil para Galão 5L 10L 20L Fácil de Usar Para Uso Domestico...",
     "preco_atual": 19.9,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797250241.1561894
-  },
-  {
-    "id": "SHOPEE_46161884063",
-    "titulo": "Smart TV Hisense 43 Polegadas Full HD DLED",
-    "preco_atual": 470.0,
-    "preco_original": 1044.83,
-    "desconto": 55,
-    "link_afiliado": "https://s.shopee.com.br/2Vu3h5VadU",
-    "link_imagem": "https://i.promobit.com.br/500/369517942817972198178854847233.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797250241.156183
   }
 ]
