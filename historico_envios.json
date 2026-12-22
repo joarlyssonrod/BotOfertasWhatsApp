@@ -61824,5 +61824,19 @@
         "vendas": 0,
         "timestamp": 1797955492.8953195,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_19399865378",
+        "link_bruto": "https://s.shopee.com.br/5VXsYMbiQi",
+        "link_afiliado": "https://s.shopee.com.br/5VXsYMbiQi",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1so3pssdmq19",
+        "titulo": "Bomba Manual de Água Portátil para Galão 5L 10L 20L Fácil de Usar Para Uso Domestico...",
+        "preco": 19.9,
+        "preco_original": 90.45454545454545,
+        "desconto": 78,
+        "cupom": null,
+        "vendas": 295,
+        "timestamp": 1797969864.2406251,
+        "expirado": false
     }
 ]

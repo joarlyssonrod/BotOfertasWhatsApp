@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_19399865378",
+    "titulo": "Bomba Manual de Água Portátil para Galão 5L 10L 20L Fácil de Usar Para Uso Domestico...",
+    "preco_atual": 19.9,
+    "preco_original": 90.45454545454545,
+    "desconto": 78,
+    "link_afiliado": "https://s.shopee.com.br/5VXsYMbiQi",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me1so3pssdmq19",
+    "cupom": "",
+    "vendas": 295,
+    "loja": "Shopee",
+    "timestamp": 1797969864.6249607
+  },
+  {
     "id": "AMAZON_B0DGJ8P2MG",
     "titulo": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
     "preco_atual": 5099.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797250241.156183
-  },
-  {
-    "id": "SHOPEE_58202923812",
-    "titulo": "Creme Super Clareador De Virilha e Axila Manchas Escuras YouShine 60g Niacinamida e...",
-    "preco_atual": 32.84,
-    "preco_original": 59.70909090909091,
-    "desconto": 45,
-    "link_afiliado": "https://s.shopee.com.br/1qeMtrUD2q",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825zk-mj7xtgo7l15297",
-    "cupom": "",
-    "vendas": 2276,
-    "loja": "Shopee",
-    "timestamp": 1797250241.1561766
   }
 ]
