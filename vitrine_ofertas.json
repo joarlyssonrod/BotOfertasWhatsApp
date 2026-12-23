@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B07HHSYDH5",
+    "titulo": "Ar Condicionado Portátil Haier 12000 BTUs Frio 110V R32 HMPF-12FC1NBP | HMPF-12FC1NBP",
+    "preco_atual": 1846.54,
+    "preco_original": 2777.0,
+    "desconto": 33,
+    "link_afiliado": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/310SHfNHMcL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798027474.2278209
+  },
+  {
     "id": "AMAZON_B0FHGDL31P",
     "titulo": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
     "preco_atual": 18.9,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797257374.3789465
-  },
-  {
-    "id": "SHOPEE_58269777872",
-    "titulo": "Notebook Lenovo Slim 3 Ryzen 7 15.3\" 512GB SSD 8GB Linux + 20 Livros",
-    "preco_atual": 3062.68,
-    "preco_original": 20170.59,
-    "desconto": 84,
-    "link_afiliado": "https://s.shopee.com.br/8fUh2Q875l",
-    "link_imagem": "https://i.promobit.com.br/500/163295713517972466737913553046.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797250241.1561942
   }
 ]

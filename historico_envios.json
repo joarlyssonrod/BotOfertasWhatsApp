@@ -61866,5 +61866,19 @@
         "vendas": 0,
         "timestamp": 1797984289.4958901,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B07HHSYDH5",
+        "link_bruto": "https://www.amazon.com.br/Condicionado-Port%C3%A1til-Haier-12000-HMPF-12FC1NBP/dp/B07HHSYDH5",
+        "link_afiliado": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/310SHfNHMcL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar Condicionado Portátil Haier 12000 BTUs Frio 110V R32 HMPF-12FC1NBP | HMPF-12FC1NBP",
+        "preco": 1846.54,
+        "preco_original": 2777.0,
+        "desconto": 33.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798027473.8191423,
+        "expirado": false
     }
 ]
