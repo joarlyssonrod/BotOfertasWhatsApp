@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_EA8K8C4JEK",
+    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/ea8k8c4jek/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-006-44/f982d671b265f5e429071c5b1080c117.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798041901.5329707
+  },
+  {
     "id": "MAGALU_FA0HH97AE9",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 199.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797257374.3789659
-  },
-  {
-    "id": "AMAZON_B0HB77TFGY",
-    "titulo": "Monitor LG UltraGear - Tela VA FHD 32 144Hz nativo 1ms (MBR) AMD FreeSync HDR10 s",
-    "preco_atual": 938.0,
-    "preco_original": 1199.0,
-    "desconto": 21,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0HB77TFGY?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/356136217317972560457183944330.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797257374.3789573
   }
 ]
