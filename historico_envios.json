@@ -61880,5 +61880,19 @@
         "vendas": 0,
         "timestamp": 1798027473.8191423,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_FA0HH97AE9",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/fa0hh97ae9/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/fa0hh97ae9/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-41/fabf172f810a164befe812a4ec037741.jpeg",
+        "titulo": "Tênis Fila Progress Lite 2 Masculino",
+        "preco": 199.99,
+        "preco_original": 349.99,
+        "desconto": 42,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798034705.2032828,
+        "expirado": false
     }
 ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_FA0HH97AE9",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 199.99,
+    "preco_original": 349.99,
+    "desconto": 42,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/fa0hh97ae9/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-41/fabf172f810a164befe812a4ec037741.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798034706.0241795
+  },
+  {
     "id": "AMAZON_B07HHSYDH5",
     "titulo": "Ar Condicionado Portátil Haier 12000 BTUs Frio 110V R32 HMPF-12FC1NBP | HMPF-12FC1NBP",
     "preco_atual": 1846.54,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797257374.3789573
-  },
-  {
-    "id": "MAGALU_240113300",
-    "titulo": "GeladeiraRefrigerador Midea Frost Free Duplex Branca 491L MD-RT650EVK013 Inverter",
-    "preco_atual": 2799.0,
-    "preco_original": 3224.73,
-    "desconto": 13,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/geladeira-refrigerador-midea-frost-free-duplex-branca-491l-md-rt650evk013-inverter/p/240113300/pb/ofer/",
-    "link_imagem": "https://i.promobit.com.br/500/888740000217972502207087212786.png",
-    "cupom": "MAGALU200",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797257374.3789465
   }
 ]
