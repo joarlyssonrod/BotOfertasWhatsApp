@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0FHGDL31P",
+    "titulo": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
+    "preco_atual": 18.9,
+    "preco_original": 32.49,
+    "desconto": 41,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FHGDL31P?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61iC47nPfOL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1797984290.0955122
+  },
+  {
     "id": "MAGALU_AK14BABBCJ",
     "titulo": "Tênis Adidas Lite Racer Masculino",
     "preco_atual": 189.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797250241.1561942
-  },
-  {
-    "id": "AMAZON_B0CH3YNWVK",
-    "titulo": "WAP Extratora Spot Cleaner W3 Portátil, 3 em 1, Borrifa, Esfrega e Extrai, com Sistema de Autolimpeza, 1450W 220V",
-    "preco_atual": 368.0,
-    "preco_original": 849.9,
-    "desconto": 56,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0CH3YNWVK?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/176529523917972134355364550981.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797250241.1561894
   }
 ]

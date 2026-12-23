@@ -61852,5 +61852,19 @@
         "vendas": 0,
         "timestamp": 1797977089.6086771,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FHGDL31P",
+        "link_bruto": "https://www.amazon.com.br/Papel-Higi%C3%AAnico-Neve-Toque-Tripla/dp/B0FHGDL31P",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FHGDL31P?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61iC47nPfOL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
+        "preco": 18.9,
+        "preco_original": 32.49,
+        "desconto": 41.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1797984289.4958901,
+        "expirado": false
     }
 ]
