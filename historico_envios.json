@@ -61978,5 +61978,19 @@
         "vendas": 0,
         "timestamp": 1798056290.729845,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_KG2JDH2G7B",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/kg2jdh2g7b/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/kg2jdh2g7b/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-40/dbe858a08b7b736f2a53ad33086ba174.jpeg",
+        "titulo": "Tenis Fila Prize Masculino",
+        "preco": 208.99,
+        "preco_original": 299.99,
+        "desconto": 30,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798063473.8351283,
+        "expirado": false
     }
 ]

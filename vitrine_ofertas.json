@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_KG2JDH2G7B",
+    "titulo": "Tenis Fila Prize Masculino",
+    "preco_atual": 208.99,
+    "preco_original": 299.99,
+    "desconto": 30,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/kg2jdh2g7b/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-40/dbe858a08b7b736f2a53ad33086ba174.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798063474.1443853
+  },
+  {
     "id": "AMAZON_B0GWCCBDRR",
     "titulo": "Marvel's Wolverine - PlayStation 5",
     "preco_atual": 176.35,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797264651.9775794
-  },
-  {
-    "id": "AMAZON_B0F1CLCF3T",
-    "titulo": "Perfume Masculino Boss Bottled Beyond Eau De Parfum, 50ml",
-    "preco_atual": 331.82,
-    "preco_original": 761.72,
-    "desconto": 56,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0F1CLCF3T?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/491950955017972501702172176578.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797264651.9775734
   }
 ]
