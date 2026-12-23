@@ -1,5 +1,57 @@
 [
   {
+    "id": "SHOPEE_23491366075",
+    "titulo": "2 em 1 Mini Aspirador Portátil Automotivo Potente Recarregável de sopro e sucção...",
+    "preco_atual": 185.95,
+    "preco_original": 404.2391304347826,
+    "desconto": 54,
+    "link_afiliado": "https://s.shopee.com.br/7Ag806dIJq",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbld-lp6b0rrkwxiddf",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Shopee",
+    "timestamp": 1798049154.0462701
+  },
+  {
+    "id": "SHOPEE_50703332118",
+    "titulo": "Pulseira Magnética De Silicone Compatível Com Apple Watch Series 11 46mm 42mm Ultra...",
+    "preco_atual": 48.0,
+    "preco_original": 100.0,
+    "desconto": 52,
+    "link_afiliado": "https://s.shopee.com.br/7KzYCPceyn",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvt-mifqxa8sk7pgeb",
+    "cupom": "",
+    "vendas": 15,
+    "loja": "Shopee",
+    "timestamp": 1798049154.046265
+  },
+  {
+    "id": "MAGALU_242406600",
+    "titulo": "Smart TV 55\" Samsung 4K UHD Crystal UHD UN55U8000HGXZD One UI Tizen 2026",
+    "preco_atual": 2754.91,
+    "preco_original": 4299.0,
+    "desconto": 35,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-55-samsung-4k-uhd-crystal-uhd-un55u8000hgxzd-one-ui-tizen-2026/p/242406600/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-55-samsung-4k-uhd-crystal-uhd-un55u8000hgxzd-one-ui-tizen-2026/magazineluiza/242406600/c972c951b2a1c7305e7374c16df66fa3.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798049154.046239
+  },
+  {
+    "id": "MAGALU_242046700",
+    "titulo": "Smart TV 55\" Samsung 4K UHD Mini LED M75H One UI Tizen UN55M75HAGXZD 2027",
+    "preco_atual": 2931.65,
+    "preco_original": 4299.0,
+    "desconto": 31,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-55-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un55m75hagxzd-2027/p/242046700/et/elit/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-55-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un55m75hagxzd-2027/magazineluiza/242046700/f3581f89f80f8674fefa4b7d077ea574.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798049154.0462286
+  },
+  {
     "id": "MAGALU_EA8K8C4JEK",
     "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
     "preco_atual": 189.99,
@@ -986,57 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797264651.9775665
-  },
-  {
-    "id": "AMAZON_B0GH2BTS86",
-    "titulo": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
-    "preco_atual": 83.99,
-    "preco_original": 109.99,
-    "desconto": 23,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/61+pPXwEKGL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797264651.977557
-  },
-  {
-    "id": "AMAZON_B0DJRTNJKP",
-    "titulo": "Fechadura Digital Inteligente de Embutir MFV 3000 Preta Intelbras",
-    "preco_atual": 479.0,
-    "preco_original": 1235.9,
-    "desconto": 61,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0DJRTNJKP?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/51Ifv-tQ1oL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797257374.3789785
-  },
-  {
-    "id": "ML_MLB76166063",
-    "titulo": "Samsung TV OLED 55 120 Hz",
-    "preco_atual": 5358.2,
-    "preco_original": 7899.0,
-    "desconto": 32,
-    "link_afiliado": "https://www.mercadolivre.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/MLB76166063?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/319944467317972562775104898222.png",
-    "cupom": "MELIRO",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797257374.3789728
-  },
-  {
-    "id": "ML_MLB18363111",
-    "titulo": "Micro-ondas Electrolux 31L Cor Inox Espelhado 220V",
-    "preco_atual": 653.0,
-    "preco_original": 869.0,
-    "desconto": 24,
-    "link_afiliado": "https://www.mercadolivre.com.br/micro-ondas-electrolux-31l-com-painel-integrado-em-aco-inox-espelhado-220v-mi41s/p/MLB18363111?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/848886008417972515457985252123.png",
-    "cupom": "0HMELI",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797257374.3789659
   }
 ]
