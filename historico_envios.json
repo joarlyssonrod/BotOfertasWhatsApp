@@ -61964,5 +61964,19 @@
         "vendas": 0,
         "timestamp": 1798049153.7109663,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0GWCCBDRR",
+        "link_bruto": "https://www.amazon.com.br/PlayStation-Marvels-Wolverine-5/dp/B0GWCCBDRR",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0GWCCBDRR?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/81HieNgPHTL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Marvel's Wolverine - PlayStation 5",
+        "preco": 176.35,
+        "preco_original": 399.9,
+        "desconto": 55.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798056290.729845,
+        "expirado": false
     }
 ]

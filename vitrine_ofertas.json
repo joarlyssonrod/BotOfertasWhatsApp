@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0GWCCBDRR",
+    "titulo": "Marvel's Wolverine - PlayStation 5",
+    "preco_atual": 176.35,
+    "preco_original": 399.9,
+    "desconto": 55,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GWCCBDRR?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/81HieNgPHTL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798056291.1271248
+  },
+  {
     "id": "SHOPEE_23491366075",
     "titulo": "2 em 1 Mini Aspirador Portátil Automotivo Potente Recarregável de sopro e sucção...",
     "preco_atual": 185.95,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797264651.9775734
-  },
-  {
-    "id": "SHOPEE_58264215203",
-    "titulo": "Bicicleta Elétrica VEI100 Bike 7 Autopropelida 1000W Elemovi",
-    "preco_atual": 4277.9,
-    "preco_original": 6168.69,
-    "desconto": 30,
-    "link_afiliado": "https://s.shopee.com.br/20xnMhKImR",
-    "link_imagem": "https://i.promobit.com.br/500/939752540717972127149990650103.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797264651.9775665
   }
 ]
