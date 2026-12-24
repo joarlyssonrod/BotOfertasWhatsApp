@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0HFT2DNZL",
+    "titulo": "Ar Condicionado Split Hi-efficiency Hisense 24000 Btus Frio As-24tw2rbwhb01 Inverter Wi-fi 220v",
+    "preco_atual": 3527.88,
+    "preco_original": 4554.44,
+    "desconto": 22,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HFT2DNZL?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/71yEg0FS7ZL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798149896.899154
+  },
+  {
     "id": "MAGALU_KC5J547018",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 239.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797279075.2389276
-  },
-  {
-    "id": "SHOPEE_58204977875",
-    "titulo": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
-    "preco_atual": 1319.74,
-    "preco_original": 2960.76,
-    "desconto": 55,
-    "link_afiliado": "https://s.shopee.com.br/1Cj7EBUiQ",
-    "link_imagem": "https://i.promobit.com.br/500/451379003517972450059429225882.jpg",
-    "cupom": "RESGATE NA ABA CUPONS SHOPEE",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797271833.4031768
   }
 ]

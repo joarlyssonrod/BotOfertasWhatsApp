@@ -62062,5 +62062,19 @@
         "vendas": 220,
         "timestamp": 1798135486.4019322,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0HFT2DNZL",
+        "link_bruto": "https://www.amazon.com.br/Condicionado-Hi-efficiency-Hisense-As-24tw2rbwhb01-Inverter/dp/B0HFT2DNZL",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0HFT2DNZL?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/71yEg0FS7ZL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar Condicionado Split Hi-efficiency Hisense 24000 Btus Frio As-24tw2rbwhb01 Inverter Wi-fi 220v",
+        "preco": 3527.88,
+        "preco_original": 4554.44,
+        "desconto": 22.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798149896.5019224,
+        "expirado": false
     }
 ]
