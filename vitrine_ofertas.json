@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_KC5J547018",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 239.99,
+    "preco_original": 349.99,
+    "desconto": 31,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/kc5j547018/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-266-43/7f48bbd943759c956c653397f8f2c2f6.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798135486.739652
+  },
+  {
+    "id": "SHOPEE_21597674194",
+    "titulo": "Air Fryer Fritadeira Elétrica Extream 5,5L",
+    "preco_atual": 362.4,
+    "preco_original": 496.43835616438355,
+    "desconto": 27,
+    "link_afiliado": "https://s.shopee.com.br/4qIEog51WG",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7v8rxdhiiwyb3",
+    "cupom": "",
+    "vendas": 220,
+    "loja": "Shopee",
+    "timestamp": 1798135486.7396386
+  },
+  {
     "id": "AMAZON_B0HCWX9FZX",
     "titulo": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
     "preco_atual": 1384.28,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Shopee",
     "timestamp": 1797271833.4031768
-  },
-  {
-    "id": "AMAZON_B07FGYQCKM",
-    "titulo": "Secante para Lava-Louças Finish, 250ml",
-    "preco_atual": 26.72,
-    "preco_original": 59.42,
-    "desconto": 55,
-    "link_afiliado": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/980597845717972698994837712340.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797271833.403171
-  },
-  {
-    "id": "AMAZON_B0DYBSBN3Z",
-    "titulo": "Chinelo Under Armour Ansa Light",
-    "preco_atual": 75.04,
-    "preco_original": 139.99,
-    "desconto": 46,
-    "link_afiliado": "https://www.amazon.com.br/dp/B0DYBSBN3Z?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/221791642717972700747927579014.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797271833.4031656
   }
 ]

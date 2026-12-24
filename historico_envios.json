@@ -62034,5 +62034,33 @@
         "vendas": 0,
         "timestamp": 1798113894.1173186,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_KC5J547018",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/kc5j547018/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/kc5j547018/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-266-43/7f48bbd943759c956c653397f8f2c2f6.jpeg",
+        "titulo": "Tênis Fila Progress Lite 2 Masculino",
+        "preco": 239.99,
+        "preco_original": 349.99,
+        "desconto": 31,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798135462.5090895,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_21597674194",
+        "link_bruto": "https://s.shopee.com.br/4qIEog51WG",
+        "link_afiliado": "https://s.shopee.com.br/4qIEog51WG",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7v8rxdhiiwyb3",
+        "titulo": "Air Fryer Fritadeira Elétrica Extream 5,5L",
+        "preco": 362.4,
+        "preco_original": 496.43835616438355,
+        "desconto": 27,
+        "cupom": null,
+        "vendas": 220,
+        "timestamp": 1798135486.4019322,
+        "expirado": false
     }
 ]
