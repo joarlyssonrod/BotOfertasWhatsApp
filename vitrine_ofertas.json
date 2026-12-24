@@ -1,5 +1,31 @@
 [
   {
+    "id": "MAGALU_BF3KHD5F7F",
+    "titulo": "Tênis Adidas Lite Racer 4 0 Masculino",
+    "preco_atual": 189.99,
+    "preco_original": 299.99,
+    "desconto": 36,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/bf3khd5f7f/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/netshoes/fb9-8530-054-41/6dead4adf2b06d50000bf4597162f314.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798070710.2154527
+  },
+  {
+    "id": "AMAZON_B0F8JB3YC2",
+    "titulo": "Ar Condicionado Split Philco Hi Wall Eco Inverter 30.000 BTU/h Frio Monofásico Branco PAC30FC 220V",
+    "preco_atual": 4046.97,
+    "preco_original": 6149.0,
+    "desconto": 34,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0F8JB3YC2?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/41pNQGvdmDL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798070710.2154403
+  },
+  {
     "id": "MAGALU_KG2JDH2G7B",
     "titulo": "Tenis Fila Prize Masculino",
     "preco_atual": 208.99,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797271833.4031591
-  },
-  {
-    "id": "MAGALU_GF1C5EAC6A",
-    "titulo": "Tênis Adidas Lite Racer Masculino",
-    "preco_atual": 199.99,
-    "preco_original": 299.99,
-    "desconto": 33,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/gf1c5eac6a/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-44/ac6329689a4631d5fc78891b51e86109.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797271833.403149
-  },
-  {
-    "id": "SHOPEE_22294507960",
-    "titulo": "Smartphone Motorola Moto G86 5G 256GB 8GB RAM Câmera Traseira 50 MP + 08 MP Selfie 32 MP Tela 6.7\" Vermelho",
-    "preco_atual": 1599.88,
-    "preco_original": 3997.83,
-    "desconto": 60,
-    "link_afiliado": "https://s.shopee.com.br/4Vf8LIAmhg",
-    "link_imagem": "https://i.promobit.com.br/500/226231112217972457864217904899.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Shopee",
-    "timestamp": 1797264651.9775794
   }
 ]
