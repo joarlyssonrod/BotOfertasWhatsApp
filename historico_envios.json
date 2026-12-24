@@ -62020,5 +62020,19 @@
         "vendas": 0,
         "timestamp": 1798070709.845561,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0HCWX9FZX",
+        "link_bruto": "https://www.amazon.com.br/Condicionado-Haier-Inverter-Active-Hsqb-09rc1map/dp/B0HCWX9FZX",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0HCWX9FZX?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61WEmg4XpBL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
+        "preco": 1384.28,
+        "preco_original": 2166.0,
+        "desconto": 36.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798113894.1173186,
+        "expirado": false
     }
 ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0HCWX9FZX",
+    "titulo": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
+    "preco_atual": 1384.28,
+    "preco_original": 2166.0,
+    "desconto": 36,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HCWX9FZX?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61WEmg4XpBL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798113894.5559921
+  },
+  {
     "id": "MAGALU_BF3KHD5F7F",
     "titulo": "Tênis Adidas Lite Racer 4 0 Masculino",
     "preco_atual": 189.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797271833.4031656
-  },
-  {
-    "id": "MAGALU_JE4AD40H7A",
-    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
-    "preco_atual": 199.99,
-    "preco_original": 299.99,
-    "desconto": 33,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/je4ad40h7a/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/netshoes/fb9-8532-006-38/fa486d589a252385d66bae7adb4f5c59.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797271833.4031591
   }
 ]
