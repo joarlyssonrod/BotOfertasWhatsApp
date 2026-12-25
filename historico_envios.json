@@ -62188,5 +62188,33 @@
         "vendas": 0,
         "timestamp": 1798207582.1163769,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_20699566337",
+        "link_bruto": "https://s.shopee.com.br/W9H7OGS05",
+        "link_afiliado": "https://s.shopee.com.br/W9H7OGS05",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5a9amm1912q77",
+        "titulo": "Lixador Para Pés Elétrico E Removedor De Calos Portátil Usb 110v/220v",
+        "preco": 23.99,
+        "preco_original": 58.51219512195121,
+        "desconto": 59,
+        "cupom": null,
+        "vendas": 39,
+        "timestamp": 1798214683.3002696,
+        "expirado": false
+    },
+    {
+        "id": "SHOPEE_23894190767",
+        "link_bruto": "https://s.shopee.com.br/8AYiFTnGRr",
+        "link_afiliado": "https://s.shopee.com.br/8AYiFTnGRr",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-822zl-modp8nqlhu6k43",
+        "titulo": "Aparelho Elétrico para Limpeza de Pés com Visor Digital Integrado",
+        "preco": 61.99,
+        "preco_original": 119.21153846153847,
+        "desconto": 48,
+        "cupom": null,
+        "vendas": 136,
+        "timestamp": 1798214709.8441653,
+        "expirado": false
     }
 ]

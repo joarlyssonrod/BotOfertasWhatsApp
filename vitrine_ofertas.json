@@ -1,5 +1,31 @@
 [
   {
+    "id": "SHOPEE_20699566337",
+    "titulo": "Lixador Para Pés Elétrico E Removedor De Calos Portátil Usb 110v/220v",
+    "preco_atual": 23.99,
+    "preco_original": 58.51219512195121,
+    "desconto": 59,
+    "link_afiliado": "https://s.shopee.com.br/W9H7OGS05",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5a9amm1912q77",
+    "cupom": "",
+    "vendas": 39,
+    "loja": "Shopee",
+    "timestamp": 1798214710.2121542
+  },
+  {
+    "id": "SHOPEE_23894190767",
+    "titulo": "Aparelho Elétrico para Limpeza de Pés com Visor Digital Integrado",
+    "preco_atual": 61.99,
+    "preco_original": 119.21153846153847,
+    "desconto": 48,
+    "link_afiliado": "https://s.shopee.com.br/8AYiFTnGRr",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-822zl-modp8nqlhu6k43",
+    "cupom": "",
+    "vendas": 136,
+    "loja": "Shopee",
+    "timestamp": 1798214710.2121458
+  },
+  {
     "id": "AMAZON_B0BT4YZZKK",
     "titulo": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
     "preco_atual": 189.9,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Mercado Livre",
     "timestamp": 1797293431.0532477
-  },
-  {
-    "id": "AMAZON_B01N5IB20Q",
-    "titulo": "SSD A400 Kingston SA400S37240G Preto",
-    "preco_atual": 313.48,
-    "preco_original": 600.77,
-    "desconto": 47,
-    "link_afiliado": "https://www.amazon.com.br/dp/B01N5IB20Q?tag=joarlysson0d-20",
-    "link_imagem": "https://i.promobit.com.br/500/599586437117972672569034129527.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797293431.0532408
-  },
-  {
-    "id": "MAGALU_KKEC9DE690",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 279.99,
-    "preco_original": 399.99,
-    "desconto": 30,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/kkec9de690/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-036-43/068d0db9bf0a94b967e157418ed9abb9.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797293431.0532339
   }
 ]
