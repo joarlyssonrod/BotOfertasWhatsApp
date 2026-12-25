@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_21899648414",
+    "titulo": "Kit Lore Pé Profissional 3 Produtos Espatula 222 Amolecedor Calos Hidratante...",
+    "preco_atual": 98.47,
+    "preco_original": 196.94,
+    "desconto": 50,
+    "link_afiliado": "https://s.shopee.com.br/7AgBK80Xc4",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-ml6jtc7rq22sd4",
+    "cupom": "",
+    "vendas": 140,
+    "loja": "Shopee",
+    "timestamp": 1798229089.2184422
+  },
+  {
     "id": "SHOPEE_20699566337",
     "titulo": "Lixador Para Pés Elétrico E Removedor De Calos Portátil Usb 110v/220v",
     "preco_atual": 23.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797350691.3213778
-  },
-  {
-    "id": "ML_MLB41647823",
-    "titulo": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
-    "preco_atual": 312.25,
-    "preco_original": 749.9,
-    "desconto": 58,
-    "link_afiliado": "https://www.mercadolivre.com.br/cooktop-de-inducao-2-boca-preto-com-trava-de-seguranca-painel-touch-screen/p/MLB41647823?matt_word=joarlyssonrodrigues&affiliate=joarlyssonrodrigues",
-    "link_imagem": "https://i.promobit.com.br/500/546828700217972755448589619530.png",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Mercado Livre",
-    "timestamp": 1797293431.0532477
   }
 ]

@@ -62216,5 +62216,19 @@
         "vendas": 136,
         "timestamp": 1798214709.8441653,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_21899648414",
+        "link_bruto": "https://s.shopee.com.br/7AgBK80Xc4",
+        "link_afiliado": "https://s.shopee.com.br/7AgBK80Xc4",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-ml6jtc7rq22sd4",
+        "titulo": "Kit Lore Pé Profissional 3 Produtos Espatula 222 Amolecedor Calos Hidratante...",
+        "preco": 98.47,
+        "preco_original": 196.94,
+        "desconto": 50,
+        "cupom": null,
+        "vendas": 140,
+        "timestamp": 1798229088.8154445,
+        "expirado": false
     }
 ]
