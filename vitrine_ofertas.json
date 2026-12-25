@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_GJA718D71C",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 219.99,
+    "preco_original": 349.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/gja718d71c/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-446-39/adaaa3085078a9364c35ebcc70e55289.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798236299.2413445
+  },
+  {
     "id": "SHOPEE_21899648414",
     "titulo": "Kit Lore Pé Profissional 3 Produtos Espatula 222 Amolecedor Calos Hidratante...",
     "preco_atual": 98.47,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Amazon",
     "timestamp": 1797350691.3213868
-  },
-  {
-    "id": "MAGALU_GFHD6K89E5",
-    "titulo": "Smartphone Samsung Galaxy A17 5G 256GB 8GB RAM Cinza Tela 6,7 pol. Câmera Tripla 50MP",
-    "preco_atual": 1459.17,
-    "preco_original": 1979.0,
-    "desconto": 26,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-cinza-tela-67-pol-camera-tripla-50mp/p/gfhd6k89e5/te/ga17/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a17-5g-256gb-8gb-ram-cinza-tela-67-pol-camera-tripla-50mp/negociunoficial/14380/0eac6db2e91e031288875208aaf5507e.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797350691.3213778
   }
 ]
