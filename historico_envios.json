@@ -62258,5 +62258,19 @@
         "vendas": 746,
         "timestamp": 1798243488.2240689,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_KE7GKK304J",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ke7gkk304j/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ke7gkk304j/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-014-43/068b37991f041f926c061a3557c6365d.jpeg",
+        "titulo": "Tênis Adidas Racer Tr23 Masculino",
+        "preco": 329.99,
+        "preco_original": 499.99,
+        "desconto": 34,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798286706.9098945,
+        "expirado": false
     }
 ]

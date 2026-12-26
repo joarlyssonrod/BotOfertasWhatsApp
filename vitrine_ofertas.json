@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_KE7GKK304J",
+    "titulo": "Tênis Adidas Racer Tr23 Masculino",
+    "preco_atual": 329.99,
+    "preco_original": 499.99,
+    "desconto": 34,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ke7gkk304j/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-014-43/068b37991f041f926c061a3557c6365d.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798286707.5038083
+  },
+  {
     "id": "SHOPEE_58203153270",
     "titulo": "Kit Spa dos Pés Repós Espátula 222  10 Botinhas Pés lisos",
     "preco_atual": 29.8,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797365091.6467974
-  },
-  {
-    "id": "MAGALU_KH5HG97323",
-    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
-    "preco_atual": 189.99,
-    "preco_original": 299.99,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/kh5hg97323/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-172-38/0a4ad473620ada267fbf0379e28932de.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797365091.6467884
   }
 ]
