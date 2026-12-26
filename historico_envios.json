@@ -62244,5 +62244,19 @@
         "vendas": 0,
         "timestamp": 1798236298.8244326,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_58203153270",
+        "link_bruto": "https://s.shopee.com.br/8poP2hkj5v",
+        "link_afiliado": "https://s.shopee.com.br/8poP2hkj5v",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mwiyau47dla9c4",
+        "titulo": "Kit Spa dos Pés Repós Espátula 222  10 Botinhas Pés lisos",
+        "preco": 29.8,
+        "preco_original": 37.721518987341774,
+        "desconto": 21,
+        "cupom": null,
+        "vendas": 746,
+        "timestamp": 1798243488.2240689,
+        "expirado": false
     }
 ]
