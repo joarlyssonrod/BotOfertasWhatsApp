@@ -62272,5 +62272,19 @@
         "vendas": 0,
         "timestamp": 1798286706.9098945,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_58256800699",
+        "link_bruto": "https://s.shopee.com.br/4qIHk145W8",
+        "link_afiliado": "https://s.shopee.com.br/4qIHk145W8",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mscphedzj18ldb",
+        "titulo": "Espremedor Elétrico de Frutas Portátil USB para Laranja Limão Automático Elegante",
+        "preco": 39.4,
+        "preco_original": 89.54545454545455,
+        "desconto": 56,
+        "cupom": null,
+        "vendas": 1781,
+        "timestamp": 1798293891.4227815,
+        "expirado": false
     }
 ]

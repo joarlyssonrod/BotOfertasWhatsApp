@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_58256800699",
+    "titulo": "Espremedor Elétrico de Frutas Portátil USB para Laranja Limão Automático Elegante",
+    "preco_atual": 39.4,
+    "preco_original": 89.54545454545455,
+    "desconto": 56,
+    "link_afiliado": "https://s.shopee.com.br/4qIHk145W8",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mscphedzj18ldb",
+    "cupom": "",
+    "vendas": 1781,
+    "loja": "Shopee",
+    "timestamp": 1798293891.8083198
+  },
+  {
     "id": "MAGALU_KE7GKK304J",
     "titulo": "Tênis Adidas Racer Tr23 Masculino",
     "preco_atual": 329.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797379458.0475986
-  },
-  {
-    "id": "MAGALU_EA31C4GKJ3",
-    "titulo": "Tênis Adidas Racer Tr23 Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 499.99,
-    "desconto": 50,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/ea31c4gkj3/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-010-42/b01ef5f15978fedaea0d9f55b6781583.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797365091.6467974
   }
 ]
