@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_58213030907",
+    "titulo": "Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda",
+    "preco_atual": 103.99,
+    "preco_original": 189.07272727272724,
+    "desconto": 45,
+    "link_afiliado": "https://s.shopee.com.br/AUwecgI5As",
+    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mptej6ldo83x5d",
+    "cupom": "",
+    "vendas": 25,
+    "loja": "Shopee",
+    "timestamp": 1798301107.2030346
+  },
+  {
     "id": "SHOPEE_58256800699",
     "titulo": "Espremedor Elétrico de Frutas Portátil USB para Laranja Limão Automático Elegante",
     "preco_atual": 39.4,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797422666.1320784
-  },
-  {
-    "id": "MAGALU_JC1C63D20A",
-    "titulo": "Tênis Fila Progress Lite 2 Masculino",
-    "preco_atual": 209.99,
-    "preco_original": 349.99,
-    "desconto": 40,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/jc1c63d20a/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-040-43/fabf172f810a164befe812a4ec037741.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797379458.0475986
   }
 ]

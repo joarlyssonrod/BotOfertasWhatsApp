@@ -62286,5 +62286,19 @@
         "vendas": 1781,
         "timestamp": 1798293891.4227815,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_58213030907",
+        "link_bruto": "https://s.shopee.com.br/AUwecgI5As",
+        "link_afiliado": "https://s.shopee.com.br/AUwecgI5As",
+        "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mptej6ldo83x5d",
+        "titulo": "Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda",
+        "preco": 103.99,
+        "preco_original": 189.07272727272724,
+        "desconto": 45,
+        "cupom": null,
+        "vendas": 25,
+        "timestamp": 1798301106.6215806,
+        "expirado": false
     }
 ]
