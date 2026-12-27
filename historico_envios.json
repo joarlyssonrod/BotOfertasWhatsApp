@@ -62300,5 +62300,19 @@
         "vendas": 25,
         "timestamp": 1798301106.6215806,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FF676FXT",
+        "link_bruto": "https://www.amazon.com.br/MONITOR-SMART-FHD-LS43F6000FGXZD-TIZEN/dp/B0FF676FXT",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FF676FXT?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61XR0F6v9xL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
+        "preco": 1599.0,
+        "preco_original": 2079.0,
+        "desconto": 23.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798373095.6174679,
+        "expirado": false
     }
 ]

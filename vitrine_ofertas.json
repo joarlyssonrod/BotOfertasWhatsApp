@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0FF676FXT",
+    "titulo": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
+    "preco_atual": 1599.0,
+    "preco_original": 2079.0,
+    "desconto": 23,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FF676FXT?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61XR0F6v9xL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798373096.2741294
+  },
+  {
     "id": "SHOPEE_58213030907",
     "titulo": "Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda",
     "preco_atual": 103.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797429879.7424786
-  },
-  {
-    "id": "MAGALU_CEJFBA54KJ",
-    "titulo": "Tênis Adidas Response Runner 2 Masculino",
-    "preco_atual": 279.99,
-    "preco_original": 399.99,
-    "desconto": 30,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-response-runner-2-masculino/p/cejfba54kj/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-response-runner-2-masculino/zattini/fba-86lu-026-40/7673838e317b35737cd8e51920d244e3.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797422666.1320784
   }
 ]
