@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_GCF921EE14",
+    "titulo": "Tênis Fila Progress Lite 2 Masculino",
+    "preco_atual": 219.99,
+    "preco_original": 349.99,
+    "desconto": 37,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/gcf921ee14/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-446-42/adaaa3085078a9364c35ebcc70e55289.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798387498.9074004
+  },
+  {
     "id": "AMAZON_B0FF676FXT",
     "titulo": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
     "preco_atual": 1599.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797451484.5214965
-  },
-  {
-    "id": "MAGALU_FAKFCC13GB",
-    "titulo": "Smart Tv 50'' Philco Ptv50va4regb Roku Tv Led Dolby Audio",
-    "preco_atual": 1901.25,
-    "preco_original": 3046.02,
-    "desconto": 37,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/p/fakfcc13gb/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/123comprou/m-12406/7fa82f04b39ef9d968ea15417d333ac7.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797429879.7424786
   }
 ]
