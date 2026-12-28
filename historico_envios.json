@@ -62328,5 +62328,33 @@
         "vendas": 0,
         "timestamp": 1798387498.4153366,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22594469549",
+        "link_bruto": "https://s.shopee.com.br/1qejE2OKtD",
+        "link_afiliado": "https://s.shopee.com.br/1qejE2OKtD",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-ms5msrhj6a6e13",
+        "titulo": "Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca Saudável em Minutos",
+        "preco": 67.14,
+        "preco_original": 119.89285714285714,
+        "desconto": 44,
+        "cupom": null,
+        "vendas": 1031,
+        "timestamp": 1798459489.8344126,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0GL1M8WF8",
+        "link_bruto": "https://www.amazon.com.br/BOSGAME-P4-Ultra-Ryzen-7730U/dp/B0GL1M8WF8",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0GL1M8WF8?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/81AO1wauwEL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Mini PC BOSGAME P4 Ultra AMD Ryzen 7 7730U 16GB DDR4 RAM 1TB NVMe SSD | Para Empresas E Multitarefas, Expansível Até 64GB, SSD NVMe Duplo, Dual LAN 2.5G, 3 Monitores 4K, Wi-Fi 6E E Windows 11 Pro",
+        "preco": 4999.0,
+        "preco_original": 6999.0,
+        "desconto": 28.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798459508.6997783,
+        "expirado": false
     }
 ]

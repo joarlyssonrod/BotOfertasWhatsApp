@@ -1,5 +1,31 @@
 [
   {
+    "id": "SHOPEE_22594469549",
+    "titulo": "Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca Saudável em Minutos",
+    "preco_atual": 67.14,
+    "preco_original": 119.89285714285714,
+    "desconto": 44,
+    "link_afiliado": "https://s.shopee.com.br/1qejE2OKtD",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-ms5msrhj6a6e13",
+    "cupom": "",
+    "vendas": 1031,
+    "loja": "Shopee",
+    "timestamp": 1798459509.0638845
+  },
+  {
+    "id": "AMAZON_B0GL1M8WF8",
+    "titulo": "Mini PC BOSGAME P4 Ultra AMD Ryzen 7 7730U 16GB DDR4 RAM 1TB NVMe SSD | Para Empresas E Multitarefas, Expansível Até 64GB, SSD NVMe Duplo, Dual LAN 2.5G, 3 Monitores 4K, Wi-Fi 6E E Windows 11 Pro",
+    "preco_atual": 4999.0,
+    "preco_original": 6999.0,
+    "desconto": 28,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0GL1M8WF8?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/81AO1wauwEL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798459509.063876
+  },
+  {
     "id": "MAGALU_GCF921EE14",
     "titulo": "Tênis Fila Progress Lite 2 Masculino",
     "preco_atual": 219.99,
@@ -1012,31 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797465902.2380607
-  },
-  {
-    "id": "MAGALU_EG3B8BD5G5",
-    "titulo": "Tênis Mizuno Hawk 5 Masculino",
-    "preco_atual": 219.99,
-    "preco_original": 359.99,
-    "desconto": 38,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/eg3b8bd5g5/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-012-44/4ba7ae7aa5d6bbbc4e62858c9f15be18.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797458686.2163832
-  },
-  {
-    "id": "MAGALU_BJ709J94G3",
-    "titulo": "Tênis Adidas Lite Racer Masculino",
-    "preco_atual": 189.99,
-    "preco_original": 299.99,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-masculino/p/bj709j94g3/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-masculino/zattini/fba-8333-226-42/ac6329689a4631d5fc78891b51e86109.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797451484.5214965
   }
 ]
