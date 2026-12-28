@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0HJ6KZ7WM",
+    "titulo": "Ar Condicionado Split Samsung Windfree AI Pro Ar60H09D1 9000 BTUs Inverter",
+    "preco_atual": 2142.9,
+    "preco_original": 3819.0,
+    "desconto": 43,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/71XpLsM961L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798466675.119636
+  },
+  {
     "id": "SHOPEE_22594469549",
     "titulo": "Pipoqueira Elétrica Sem Óleo Rápida e Prática – Pipoca Saudável em Minutos",
     "preco_atual": 67.14,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797465902.2380702
-  },
-  {
-    "id": "MAGALU_DG2CBDG0E0",
-    "titulo": "Tenis Fila Prize Masculino",
-    "preco_atual": 189.99,
-    "preco_original": 299.99,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/dg2cbdg0e0/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-304-41/e3dddd23860fc0c0a0b3746cc4deb6e3.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797465902.2380607
   }
 ]
