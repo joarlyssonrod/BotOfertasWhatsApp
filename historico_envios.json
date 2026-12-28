@@ -62384,5 +62384,19 @@
         "vendas": 0,
         "timestamp": 1798488272.5246646,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0G1CG5KV4",
+        "link_bruto": "https://www.amazon.com.br/Condicionado-Port%C3%A1til-12000-Conectado-Midea/dp/B0G1CG5KV4",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0G1CG5KV4?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/31SAUazt2xL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar Condicionado Portátil 12000 BTUs Conectado Frio Midea",
+        "preco": 2622.03,
+        "preco_original": 3349.0,
+        "desconto": 21.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798495486.1319892,
+        "expirado": false
     }
 ]

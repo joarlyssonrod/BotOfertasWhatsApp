@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0G1CG5KV4",
+    "titulo": "Ar Condicionado Portátil 12000 BTUs Conectado Frio Midea",
+    "preco_atual": 2622.03,
+    "preco_original": 3349.0,
+    "desconto": 21,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0G1CG5KV4?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/31SAUazt2xL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798495486.530604
+  },
+  {
     "id": "AMAZON_B0H1T23ZPL",
     "titulo": "Monster High Boneca de Coleção TBC 6Y+ | Vestido com gola e acessórios como bolsa de caixão vermelho, meias de rede",
     "preco_atual": 198.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797509134.1075952
-  },
-  {
-    "id": "AMAZON_B098JNR2PD",
-    "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, Kit 5 Unidades 120g | Kit 5un 120g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
-    "preco_atual": 171.0,
-    "preco_original": 270.0,
-    "desconto": 36,
-    "link_afiliado": "https://www.amazon.com.br/dp/B098JNR2PD?tag=joarlysson0d-20",
-    "link_imagem": "https://m.media-amazon.com/images/I/61I1g04-sKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Amazon",
-    "timestamp": 1797509134.107584
   }
 ]
