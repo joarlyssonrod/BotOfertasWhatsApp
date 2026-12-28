@@ -62370,5 +62370,19 @@
         "vendas": 0,
         "timestamp": 1798466674.504471,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0H1T23ZPL",
+        "link_bruto": "https://www.amazon.com.br/Monster-High-Boneca-Cole%C3%A7%C3%A3o-TBC/dp/B0H1T23ZPL",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0H1T23ZPL?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61hKPFqSqrL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Monster High Boneca de Coleção TBC 6Y+ | Vestido com gola e acessórios como bolsa de caixão vermelho, meias de rede",
+        "preco": 198.99,
+        "preco_original": 499.99,
+        "desconto": 60.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798488272.5246646,
+        "expirado": false
     }
 ]
