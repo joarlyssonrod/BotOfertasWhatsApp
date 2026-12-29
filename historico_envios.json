@@ -62426,5 +62426,33 @@
         "vendas": 0,
         "timestamp": 1798502705.4127119,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FQJYVN8J",
+        "link_bruto": "https://www.amazon.com.br/Drone-DJI-Mini-More-Combo/dp/B0FQJYVN8J",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FQJYVN8J?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/619qinYOArL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Drone DJI Mini 5 Pro Fly More Combo (Com tela) BR - DJI067 | Drone 4K para iniciantes: detecção omnidirecional de obstáculos, ActiveTrack em 360°, giro do gimbal de 225°, 3 baterias",
+        "preco": 8149.99,
+        "preco_original": 10990.0,
+        "desconto": 25.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798553089.113549,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B081DK4Y9S",
+        "link_bruto": "https://www.amazon.com.br/Ar-Condicionado-G-Side-Inverter-Gree-12-000/dp/B081DK4Y9S",
+        "link_afiliado": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar-Condicionado Split HW G-Side Auto Inverter Wi-Fi Gree 12.000 BTUs R-32 Só Frio R-32 220V",
+        "preco": 2399.0,
+        "preco_original": 2989.28,
+        "desconto": 19.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798553102.313695,
+        "expirado": false
     }
 ]
