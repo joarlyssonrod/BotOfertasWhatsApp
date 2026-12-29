@@ -62398,5 +62398,33 @@
         "vendas": 0,
         "timestamp": 1798495486.1319892,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_JEA76K8KF0",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/jea76k8kf0/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-progress-lite-2-masculino/p/jea76k8kf0/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-progress-lite-2-masculino/netshoes/sfk-08cs-010-42/e56e7924ee73a8e1b34c4628707b98d7.jpeg",
+        "titulo": "Tênis Fila Progress Lite 2 Masculino",
+        "preco": 199.99,
+        "preco_original": 349.99,
+        "desconto": 42,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798502683.8360803,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_KK2H5CFH68",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-marte-masculino/p/kk2h5cfh68/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-marte-masculino/p/kk2h5cfh68/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-marte-masculino/netshoes/2i2-6761-879-40/ed439023bf1d8db48c8b5964161bbc22.jpeg",
+        "titulo": "Tênis Olympikus Marte Masculino",
+        "preco": 142.49,
+        "preco_original": 199.99,
+        "desconto": 28,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798502705.4127119,
+        "expirado": false
     }
 ]
