@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_242705900",
+    "titulo": "Notebook ASUS Vivobook Go 15 E1504TA Intel N150 4GB RAM 128GB UFS 2.1 15,6\" Full HD Windows 11 + Microsoft 365 Personal Office E1504TA-BQ145WS Preto",
+    "preco_atual": 2159.1,
+    "preco_original": 3500.0,
+    "desconto": 38,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/notebook-asus-vivobook-go-15-e1504ta-intel-n150-4gb-ram-128gb-ufs-2-1-156-full-hd-windows-11-microsoft-365-personal-office-e1504ta-bq145ws-preto/p/242705900/in/nass/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/notebook-asus-vivobook-go-15-e1504ta-intel-n150-4gb-ram-128gb-ufs-2-1-156-full-hd-windows-11-microsoft-365-personal-office-e1504ta-bq145ws-preto/magazineluiza/242705900/d4c0e9f37a4dcaa2977e8bc65ba9fee3.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798581883.1613872
+  },
+  {
     "id": "AMAZON_B0FQJYVN8J",
     "titulo": "Drone DJI Mini 5 Pro Fly More Combo (Com tela) BR - DJI067 | Drone 4K para iniciantes: detecção omnidirecional de obstáculos, ActiveTrack em 360°, giro do gimbal de 225°, 3 baterias",
     "preco_atual": 8149.99,
@@ -1025,18 +1038,5 @@
     "vendas": 1233,
     "loja": "Shopee",
     "timestamp": 1797595493.1405249
-  },
-  {
-    "id": "MAGALU_GH61E07KDA",
-    "titulo": "Tênis Adidas Racer Tr23 Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 499.99,
-    "desconto": 50,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/gh61e07kda/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-006-37/09bc86a5ba3d4790d83628553fb571de.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797552336.418962
   }
 ]
