@@ -62510,5 +62510,19 @@
         "vendas": 0,
         "timestamp": 1798589161.7026656,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0HJ6LNY43",
+        "link_bruto": "https://www.amazon.com.br/Condicionado-Split-Hi-Wall-Hisense-Inverter/dp/B0HJ6LNY43",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0HJ6LNY43?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/51qxQpVw0JL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar Condicionado Split Hi-Wall Hisense Eco Plus 18000 BTUs Frio Inverter 220",
+        "preco": 2698.99,
+        "preco_original": 4599.0,
+        "desconto": 41.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798632282.0089617,
+        "expirado": false
     }
 ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0HJ6LNY43",
+    "titulo": "Ar Condicionado Split Hi-Wall Hisense Eco Plus 18000 BTUs Frio Inverter 220",
+    "preco_atual": 2698.99,
+    "preco_original": 4599.0,
+    "desconto": 41,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0HJ6LNY43?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/51qxQpVw0JL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798632282.4783325
+  },
+  {
     "id": "MAGALU_BEK362EE9A",
     "titulo": "Fritadeira Elétrica Air Fryer WAP Barbecue Com 12 Funções Preto E Cinza 127v",
     "preco_atual": 989.91,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797609867.1248524
-  },
-  {
-    "id": "MAGALU_DD2FA13EFB",
-    "titulo": "Tenis Fila Inclusion Masculino",
-    "preco_atual": 169.99,
-    "preco_original": 399.99,
-    "desconto": 57,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-inclusion-masculino/p/dd2fa13efb/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-inclusion-masculino/netshoes/sfk-0177-150-44/681ebb10cfd58391feb57dd9e523fe2d.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797602718.522541
   }
 ]
