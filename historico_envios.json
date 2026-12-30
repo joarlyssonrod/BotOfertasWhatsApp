@@ -62468,5 +62468,47 @@
         "vendas": 0,
         "timestamp": 1798581882.625969,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_BEK362EE9A",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-wap-barbecue-com-12-funcoes-preto-e-cinza-127v/p/bek362ee9a/ep/efso/?seller_id=tudu",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-eletrica-air-fryer-wap-barbecue-com-12-funcoes-preto-e-cinza-127v/p/bek362ee9a/ep/efso/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-eletrica-air-fryer-wap-barbecue-com-12-funcoes-preto-e-cinza-127v/tudu/2238/dafc2ce592f57c0dd053bd9393d46580.jpeg",
+        "titulo": "Fritadeira Elétrica Air Fryer WAP Barbecue Com 12 Funções Preto E Cinza 127v",
+        "preco": 989.91,
+        "preco_original": 2090.98,
+        "desconto": 52,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798589109.9390795,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0BT4X3MJR",
+        "link_bruto": "https://www.amazon.com.br/WAP-FLOW-TURBO-Ventilador-Silencioso/dp/B0BT4X3MJR",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0BT4X3MJR?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+        "preco": 189.9,
+        "preco_original": 349.9,
+        "desconto": 45.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798589132.7222667,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_FC07847AEF",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lightshift-masculino/p/fc07847aef/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lightshift-masculino/p/fc07847aef/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lightshift-masculino/netshoes/fba-82yh-026-41/8d6f481ed7254cd468d382ee342bd243.jpeg",
+        "titulo": "Tênis Adidas Lightshift Masculino",
+        "preco": 309.99,
+        "preco_original": 499.99,
+        "desconto": 38,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798589161.7026656,
+        "expirado": false
     }
 ]
