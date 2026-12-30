@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_FC18J4EH2B",
+    "titulo": "Tênis Adidas Racer Tr23 Masculino",
+    "preco_atual": 329.99,
+    "preco_original": 499.99,
+    "desconto": 34,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/fc18j4eh2b/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-014-44/068b37991f041f926c061a3557c6365d.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798661098.7416255
+  },
+  {
     "id": "MAGALU_JE735AAGE6",
     "titulo": "Smartphone Samsung Galaxy A27 5G 128GB 6GB RAM Preto Tela de 6.7 pol. Câmera Tripla Principal 50 MP",
     "preco_atual": 1440.57,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797624314.6509488
-  },
-  {
-    "id": "MAGALU_EFE20CJF01",
-    "titulo": "Tênis Olympikus Marte Masculino",
-    "preco_atual": 142.49,
-    "preco_original": 199.99,
-    "desconto": 28,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-marte-masculino/p/efe20cjf01/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-marte-masculino/netshoes/2i2-6761-192-39/5c15fb02b2e236b232c32163860fb67f.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797617074.356646
   }
 ]
