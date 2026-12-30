@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_BB3J2FH0CC",
+    "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial 2000W 127V",
+    "preco_atual": 528.82,
+    "preco_original": 675.72,
+    "desconto": 21,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-forno-oven-12l-mondial-2000w-127v/p/bb3j2fh0cc/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-forno-oven-12l-mondial-2000w-127v/lojaskarzen/afon-12l-bi-127v/508e5917971a923ec7ae78025e2247c2.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798668282.1662712
+  },
+  {
     "id": "MAGALU_FC18J4EH2B",
     "titulo": "Tênis Adidas Racer Tr23 Masculino",
     "preco_atual": 329.99,
@@ -1025,18 +1038,5 @@
     "vendas": 77,
     "loja": "Shopee",
     "timestamp": 1797624314.650957
-  },
-  {
-    "id": "MAGALU_242045900",
-    "titulo": "Smart TV 50\" Samsung 4K UHD Mini LED M75H One UI Tizen UN50M75HAGXZD 2027",
-    "preco_atual": 2709.0,
-    "preco_original": 3799.0,
-    "desconto": 28,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/p/242045900/et/elit/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smart-tv-50-samsung-4k-uhd-mini-led-m75h-one-ui-tizen-un50m75hagxzd-2027/magazineluiza/242045900/a58f7918a54e439b3f16578f555f7956.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797624314.6509488
   }
 ]
