@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_22394335863",
+    "titulo": "Escorredor Louça 13 Pratos Dois Andares Porta Talheres Copos",
+    "preco_atual": 59.9,
+    "preco_original": 82.05479452054794,
+    "desconto": 27,
+    "link_afiliado": "https://s.shopee.com.br/70MuQfP4Mg",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mugsnuv6m41u22",
+    "cupom": "",
+    "vendas": 332,
+    "loja": "Shopee",
+    "timestamp": 1798733075.0500526
+  },
+  {
     "id": "SHOPEE_51621049340",
     "titulo": "Picador de Alimentos 2L 3L Moedor de Carne Mixer Elétrico Processador Cozinha Casa...",
     "preco_atual": 69.99,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797696319.6318283
-  },
-  {
-    "id": "MAGALU_CAFBH65E98",
-    "titulo": "Tenis Fila Prize Masculino",
-    "preco_atual": 189.99,
-    "preco_original": 299.99,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-fila-prize-masculino/p/cafbh65e98/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-fila-prize-masculino/netshoes/sfk-07wu-390-39/dbe858a08b7b736f2a53ad33086ba174.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797696319.631818
   }
 ]

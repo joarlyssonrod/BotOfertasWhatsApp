@@ -62580,5 +62580,19 @@
         "vendas": 74,
         "timestamp": 1798718699.3017752,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_22394335863",
+        "link_bruto": "https://s.shopee.com.br/70MuQfP4Mg",
+        "link_afiliado": "https://s.shopee.com.br/70MuQfP4Mg",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mugsnuv6m41u22",
+        "titulo": "Escorredor Louça 13 Pratos Dois Andares Porta Talheres Copos",
+        "preco": 59.9,
+        "preco_original": 82.05479452054794,
+        "desconto": 27,
+        "cupom": null,
+        "vendas": 332,
+        "timestamp": 1798733074.5948524,
+        "expirado": false
     }
 ]
