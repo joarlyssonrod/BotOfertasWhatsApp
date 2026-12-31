@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0H7T6Z3G2",
+    "titulo": "JBL Xtreme 5 Caixa de Som Bluetooth Portátil com IA Preta | Bluetooth, USB-C, Auracast, Powerbank Integrado, Até 28h de Bateria, App JBL Portable",
+    "preco_atual": 1349.91,
+    "preco_original": 2245.63,
+    "desconto": 39,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0H7T6Z3G2?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/71ozC6iVvJL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798754661.5113451
+  },
+  {
     "id": "SHOPEE_22394335863",
     "titulo": "Escorredor Louça 13 Pratos Dois Andares Porta Talheres Copos",
     "preco_atual": 59.9,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797710656.0963292
-  },
-  {
-    "id": "MAGALU_KH6G7HJJ0G",
-    "titulo": "Tênis Adidas Racer Tr23 Masculino",
-    "preco_atual": 249.99,
-    "preco_original": 499.99,
-    "desconto": 50,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-racer-tr23-masculino/p/kh6g7hjj0g/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-racer-tr23-masculino/netshoes/fba-82xq-010-38/b01ef5f15978fedaea0d9f55b6781583.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797696319.6318283
   }
 ]

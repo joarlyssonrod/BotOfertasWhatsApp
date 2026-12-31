@@ -62594,5 +62594,19 @@
         "vendas": 332,
         "timestamp": 1798733074.5948524,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0H7T6Z3G2",
+        "link_bruto": "https://www.amazon.com.br/Bluetooth-Port%C3%A1til-Auracast-Powerbank-Integrado/dp/B0H7T6Z3G2",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0H7T6Z3G2?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/71ozC6iVvJL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "JBL Xtreme 5 Caixa de Som Bluetooth Portátil com IA Preta | Bluetooth, USB-C, Auracast, Powerbank Integrado, Até 28h de Bateria, App JBL Portable",
+        "preco": 1349.91,
+        "preco_original": 2245.63,
+        "desconto": 39.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798754661.0118132,
+        "expirado": false
     }
 ]
