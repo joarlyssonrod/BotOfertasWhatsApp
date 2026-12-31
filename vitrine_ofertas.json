@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/gg1k868f66/es/osnr/?seller_id=netshoes",
+    "titulo": "Tênis Olympikus Ambar Masculino",
+    "preco_atual": 161.49,
+    "preco_original": 249.99,
+    "desconto": 35,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/gg1k868f66/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-ambar-masculino/netshoes/se7-08dh-030-37/66ace29e16db525a0c38ec6f7e717006.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798675525.8354163
+  },
+  {
     "id": "MAGALU_BB3J2FH0CC",
     "titulo": "Fritadeira Air Fryer Forno Oven 12L Mondial 2000W 127V",
     "preco_atual": 528.82,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797638689.708082
-  },
-  {
-    "id": "SHOPEE_22897731023",
-    "titulo": "Massageador Elétrico  Com Sensor Alta Frequência  Profissional Muscular Massagem...",
-    "preco_atual": 34.99,
-    "preco_original": 79.52272727272728,
-    "desconto": 56,
-    "link_afiliado": "https://s.shopee.com.br/2gDanckLHW",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m11srmk2gls4ff",
-    "cupom": "",
-    "vendas": 77,
-    "loja": "Shopee",
-    "timestamp": 1797624314.650957
   }
 ]
