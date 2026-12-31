@@ -1,5 +1,18 @@
 [
   {
+    "id": "SHOPEE_51621049340",
+    "titulo": "Picador de Alimentos 2L 3L Moedor de Carne Mixer Elétrico Processador Cozinha Casa...",
+    "preco_atual": 69.99,
+    "preco_original": 583.25,
+    "desconto": 88,
+    "link_afiliado": "https://s.shopee.com.br/W9QQGd7rx",
+    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwv9ryn7gu8275",
+    "cupom": "",
+    "vendas": 74,
+    "loja": "Shopee",
+    "timestamp": 1798718699.81957
+  },
+  {
     "id": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/gg1k868f66/es/osnr/?seller_id=netshoes",
     "titulo": "Tênis Olympikus Ambar Masculino",
     "preco_atual": 161.49,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797696319.631818
-  },
-  {
-    "id": "MAGALU_GHFJJ7H417",
-    "titulo": "Tênis Mizuno Hawk 5 Masculino",
-    "preco_atual": 219.99,
-    "preco_original": 359.99,
-    "desconto": 38,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/ghfjj7h417/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-006-40/311045eb0b432eb31e49a6b1c4145cc5.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797638689.708082
   }
 ]

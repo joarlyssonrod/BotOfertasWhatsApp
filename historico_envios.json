@@ -62566,5 +62566,19 @@
         "vendas": 0,
         "timestamp": 1798668281.8251126,
         "expirado": false
+    },
+    {
+        "id": "SHOPEE_51621049340",
+        "link_bruto": "https://s.shopee.com.br/W9QQGd7rx",
+        "link_afiliado": "https://s.shopee.com.br/W9QQGd7rx",
+        "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwv9ryn7gu8275",
+        "titulo": "Picador de Alimentos 2L 3L Moedor de Carne Mixer Elétrico Processador Cozinha Casa...",
+        "preco": 69.99,
+        "preco_original": 583.25,
+        "desconto": 88,
+        "cupom": null,
+        "vendas": 74,
+        "timestamp": 1798718699.3017752,
+        "expirado": false
     }
 ]
