@@ -62664,5 +62664,33 @@
         "vendas": 0,
         "timestamp": 1798805129.0349622,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0G3QKGRHH",
+        "link_bruto": "https://www.amazon.com.br/JBL-Caixa-PartyBox-Luzes-Rodas/dp/B0G3QKGRHH",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0G3QKGRHH?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/71TkSsM2ZHL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "JBL PartyBox 720 Caixa de Som para Festas 800W RMS com Rodas | Bluetooth, JBL Pro Sound, AI Sound Boost, Show de Luzes, Auracast, App JBL PartyBox",
+        "preco": 5349.99,
+        "preco_original": 7999.0,
+        "desconto": 33.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798812278.639724,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B081DK89PF",
+        "link_bruto": "https://www.amazon.com.br/Ar-Condicionado-Inverter-Gree-G-Prime-Monof%C3%A1sico/dp/B081DK89PF",
+        "link_afiliado": "https://www.amazon.com.br/dp/B081DK89PF?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/51eToFkDbSL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Ar-Condicionado Split Piso Teto Inverter R-32 Gree G-Prime Compact 36.000 BTUs Só Frio 220V Monofásico",
+        "preco": 7545.0,
+        "preco_original": 9742.88,
+        "desconto": 22.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798812302.2018504,
+        "expirado": false
     }
 ]
