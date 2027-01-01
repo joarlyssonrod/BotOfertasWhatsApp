@@ -1,5 +1,18 @@
 [
   {
+    "id": "MAGALU_241078300",
+    "titulo": "Smartphone OPPO A6x 128GB 4GB de RAM + 8GB de RAM Virtual Púrpura 6,75\" Câm. Dupla + Selfie 5MP",
+    "preco_atual": 1079.1,
+    "preco_original": 1499.0,
+    "desconto": 28,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-oppo-a6x-128gb-4gb-de-ram-8gb-de-ram-virtual-purpura-675-cam-dupla-selfie-5mp/p/241078300/te/oppo/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-oppo-a6x-128gb-4gb-de-ram-8gb-de-ram-virtual-purpura-675-cam-dupla-selfie-5mp/magazineluiza/241078300/2e7944223a8da66baacbbe58ed171486.jpg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798826706.8461251
+  },
+  {
     "id": "AMAZON_B0FXWW3ZGZ",
     "titulo": "Valerion StreamMaster Plus2 Projetor a Laser 4K - Cinema IMAX de 300\", 4ms | 240Hz, Projetor para Jogos com 3D, Dolby Vision, HDR10, Google TV, Casa Inteligente e Assistente de IA",
     "preco_atual": 11999.0,
@@ -1025,18 +1038,5 @@
     "vendas": 0,
     "loja": "Magalu",
     "timestamp": 1797789888.8233683
-  },
-  {
-    "id": "SHOPEE_22993396049",
-    "titulo": "Máquina De Sorvete Vegano Caseiro 110/220v Sorveteira Cremoso Sorvete Natural Da...",
-    "preco_atual": 199.99,
-    "preco_original": 270.2567567567568,
-    "desconto": 26,
-    "link_afiliado": "https://s.shopee.com.br/1gL6X4JUPP",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ylx2zv9gpj4b",
-    "cupom": "",
-    "vendas": 429,
-    "loja": "Shopee",
-    "timestamp": 1797782670.1950116
   }
 ]
