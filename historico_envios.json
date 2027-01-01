@@ -62692,5 +62692,19 @@
         "vendas": 0,
         "timestamp": 1798812302.2018504,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B0FXWW3ZGZ",
+        "link_bruto": "https://www.amazon.com.br/Valerion-StreamMaster-Plus2-Projetor-Laser/dp/B0FXWW3ZGZ",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0FXWW3ZGZ?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61MkfUU0WbL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Valerion StreamMaster Plus2 Projetor a Laser 4K - Cinema IMAX de 300\", 4ms | 240Hz, Projetor para Jogos com 3D, Dolby Vision, HDR10, Google TV, Casa Inteligente e Assistente de IA",
+        "preco": 11999.0,
+        "preco_original": 17099.0,
+        "desconto": 29.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798819459.321803,
+        "expirado": false
     }
 ]

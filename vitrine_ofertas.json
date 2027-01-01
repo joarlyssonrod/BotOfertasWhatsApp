@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B0FXWW3ZGZ",
+    "titulo": "Valerion StreamMaster Plus2 Projetor a Laser 4K - Cinema IMAX de 300\", 4ms | 240Hz, Projetor para Jogos com 3D, Dolby Vision, HDR10, Google TV, Casa Inteligente e Assistente de IA",
+    "preco_atual": 11999.0,
+    "preco_original": 17099.0,
+    "desconto": 29,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0FXWW3ZGZ?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61MkfUU0WbL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798819459.831217
+  },
+  {
     "id": "AMAZON_B0G3QKGRHH",
     "titulo": "JBL PartyBox 720 Caixa de Som para Festas 800W RMS com Rodas | Bluetooth, JBL Pro Sound, AI Sound Boost, Show de Luzes, Auracast, App JBL PartyBox",
     "preco_atual": 5349.99,
@@ -1025,18 +1038,5 @@
     "vendas": 429,
     "loja": "Shopee",
     "timestamp": 1797782670.1950116
-  },
-  {
-    "id": "SHOPEE_44082166202",
-    "titulo": "Cafeteira Prensa Francesa 600ml Premium Filtro Inox Reutilizável Café Chá Espumador...",
-    "preco_atual": 29.9,
-    "preco_original": 90.60606060606061,
-    "desconto": 67,
-    "link_afiliado": "https://s.shopee.com.br/115PbchFjO",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mq3au60bo6wz67",
-    "cupom": "",
-    "vendas": 582,
-    "loja": "Shopee",
-    "timestamp": 1797775552.6476576
   }
 ]
