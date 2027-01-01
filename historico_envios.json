@@ -62608,5 +62608,61 @@
         "vendas": 0,
         "timestamp": 1798754661.0118132,
         "expirado": false
+    },
+    {
+        "id": "MAGALU_DF8C329GK1",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/p/df8c329gk1/ep/efso/?seller_id=eletrosid",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/p/df8c329gk1/ep/efso/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/eletrosid/mda15/ca86ae8d23787f79d514f3e0848695db.jpeg",
+        "titulo": "Fritadeira Air Fryer 5,5l Widemax Com Interior De Alumínio 1900w Midea",
+        "preco": 322.05,
+        "preco_original": 499.0,
+        "desconto": 35,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798805073.4540946,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0CSK8WX7L",
+        "link_bruto": "https://www.amazon.com.br/TCL-TABLET-NXTPAPER-PLUS-Octacore/dp/B0CSK8WX7L",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0CSK8WX7L?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/71+xUjQdsoL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "TCL TABLET NXTPAPER 11 PLUS - Tela de 11,5\" NXTPAPER 2.4K - 256 ROM - 16Gb (8Gb + 8Gb RAM BOOST) -Octacore - 8000 mAh de Bateria - Capa e Caneta",
+        "preco": 1854.94,
+        "preco_original": 2649.59,
+        "desconto": 29.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798805093.1949143,
+        "expirado": false
+    },
+    {
+        "id": "MAGALU_DKC9E4D30D",
+        "link_bruto": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/dkc9e4d30d/es/osnr/?seller_id=netshoes",
+        "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/dkc9e4d30d/es/osnr/",
+        "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-ambar-masculino/netshoes/se7-08dh-006-35/c9c00eddb148f40df7a09fe99f4d0362.jpeg",
+        "titulo": "Tênis Olympikus Ambar Masculino",
+        "preco": 180.49,
+        "preco_original": 249.99,
+        "desconto": 27,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798805112.1096973,
+        "expirado": false
+    },
+    {
+        "id": "AMAZON_B0D47Z9ZNW",
+        "link_bruto": "https://www.amazon.com.br/Maxi-Cosi-Cadeirinha-Spinel-Authentic-Graphite/dp/B0D47Z9ZNW",
+        "link_afiliado": "https://www.amazon.com.br/dp/B0D47Z9ZNW?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/51lZa7T0BAL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Cadeirinha Maxi-Cosi, Spinel Plus, com giro 360°, 0 a 36kg, Isofix, Haste Frontal, Painel Eletrônico, Authentic Black",
+        "preco": 2754.05,
+        "preco_original": 3699.0,
+        "desconto": 25.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798805129.0349622,
+        "expirado": false
     }
 ]

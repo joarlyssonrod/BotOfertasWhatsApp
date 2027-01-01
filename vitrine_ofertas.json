@@ -1,5 +1,57 @@
 [
   {
+    "id": "MAGALU_DF8C329GK1",
+    "titulo": "Fritadeira Air Fryer 5,5l Widemax Com Interior De Alumínio 1900w Midea",
+    "preco_atual": 322.05,
+    "preco_original": 499.0,
+    "desconto": 35,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/p/df8c329gk1/ep/efso/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/eletrosid/mda15/ca86ae8d23787f79d514f3e0848695db.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798805129.422725
+  },
+  {
+    "id": "AMAZON_B0CSK8WX7L",
+    "titulo": "TCL TABLET NXTPAPER 11 PLUS - Tela de 11,5\" NXTPAPER 2.4K - 256 ROM - 16Gb (8Gb + 8Gb RAM BOOST) -Octacore - 8000 mAh de Bateria - Capa e Caneta",
+    "preco_atual": 1854.94,
+    "preco_original": 2649.59,
+    "desconto": 29,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0CSK8WX7L?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/71+xUjQdsoL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798805129.422718
+  },
+  {
+    "id": "MAGALU_DKC9E4D30D",
+    "titulo": "Tênis Olympikus Ambar Masculino",
+    "preco_atual": 180.49,
+    "preco_original": 249.99,
+    "desconto": 27,
+    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-olympikus-ambar-masculino/p/dkc9e4d30d/es/osnr/",
+    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-olympikus-ambar-masculino/netshoes/se7-08dh-006-35/c9c00eddb148f40df7a09fe99f4d0362.jpeg",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Magalu",
+    "timestamp": 1798805129.4227118
+  },
+  {
+    "id": "AMAZON_B0D47Z9ZNW",
+    "titulo": "Cadeirinha Maxi-Cosi, Spinel Plus, com giro 360°, 0 a 36kg, Isofix, Haste Frontal, Painel Eletrônico, Authentic Black",
+    "preco_atual": 2754.05,
+    "preco_original": 3699.0,
+    "desconto": 25,
+    "link_afiliado": "https://www.amazon.com.br/dp/B0D47Z9ZNW?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/51lZa7T0BAL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798805129.4227011
+  },
+  {
     "id": "AMAZON_B0H7T6Z3G2",
     "titulo": "JBL Xtreme 5 Caixa de Som Bluetooth Portátil com IA Preta | Bluetooth, USB-C, Auracast, Powerbank Integrado, Até 28h de Bateria, App JBL Portable",
     "preco_atual": 1349.91,
@@ -986,57 +1038,5 @@
     "vendas": 1945,
     "loja": "Shopee",
     "timestamp": 1797775552.64765
-  },
-  {
-    "id": "SHOPEE_58257922705",
-    "titulo": "Copo Térmico Personalizado 473ml One Piece Laser Gravação Tampa Abridor",
-    "preco_atual": 49.86,
-    "preco_original": 70.22535211267606,
-    "desconto": 29,
-    "link_afiliado": "https://s.shopee.com.br/2BHMzlcoMj",
-    "link_imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mu0mxb1ju6m849",
-    "cupom": "",
-    "vendas": 257,
-    "loja": "Shopee",
-    "timestamp": 1797775552.6476457
-  },
-  {
-    "id": "SHOPEE_23199886211",
-    "titulo": "Cozedor De Ovos Elétrico 7 ovos Portátil Cozinha A Vapor 220V/110V  Máquina De...",
-    "preco_atual": 36.99,
-    "preco_original": 49.98648648648649,
-    "desconto": 26,
-    "link_afiliado": "https://s.shopee.com.br/AKd4im7in4",
-    "link_imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-muudjb9zrshuc9",
-    "cupom": "",
-    "vendas": 3033,
-    "loja": "Shopee",
-    "timestamp": 1797775552.6476386
-  },
-  {
-    "id": "MAGALU_CHF4JD8031",
-    "titulo": "Tenis Adidas Lite Racer 4 0 Masculino",
-    "preco_atual": 189.99,
-    "preco_original": 299.99,
-    "desconto": 36,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-adidas-lite-racer-4-0-masculino/p/chf4jd8031/es/osnr/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-adidas-lite-racer-4-0-masculino/zattini/fb9-8532-793-35/e2e7c43d1874b99396ea7d0145d6f096.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797768286.7400906
-  },
-  {
-    "id": "MAGALU_242480900",
-    "titulo": "Smartphone Samsung Galaxy A08 128GB 4GB RAM Azul Escuro 6,7\" Câm. Dupla Selfie 8MP",
-    "preco_atual": 989.1,
-    "preco_original": 1499.0,
-    "desconto": 34,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/smartphone-samsung-galaxy-a08-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/p/242480900/te/galx/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/smartphone-samsung-galaxy-a08-128gb-4gb-ram-azul-escuro-67-cam-dupla-selfie-8mp/magazineluiza/242480900/c3f98b3241d4d6996ddf395420cedce0.jpg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797710656.0963292
   }
 ]
