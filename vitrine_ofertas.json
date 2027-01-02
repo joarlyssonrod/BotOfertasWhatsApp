@@ -1,5 +1,18 @@
 [
   {
+    "id": "AMAZON_B09Z78CWXY",
+    "titulo": "Bicicleta Spinning com roda de inércia de 13kg WCT Fitness",
+    "preco_atual": 1080.99,
+    "preco_original": 1399.99,
+    "desconto": 22,
+    "link_afiliado": "https://www.amazon.com.br/dp/B09Z78CWXY?tag=joarlysson0d-20",
+    "link_imagem": "https://m.media-amazon.com/images/I/61zKXOc8LxL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "cupom": "",
+    "vendas": 0,
+    "loja": "Amazon",
+    "timestamp": 1798891488.9225488
+  },
+  {
     "id": "MAGALU_241078300",
     "titulo": "Smartphone OPPO A6x 128GB 4GB de RAM + 8GB de RAM Virtual Púrpura 6,75\" Câm. Dupla + Selfie 5MP",
     "preco_atual": 1079.1,
@@ -1025,18 +1038,5 @@
     "vendas": 886,
     "loja": "Shopee",
     "timestamp": 1797789888.823376
-  },
-  {
-    "id": "MAGALU_GEJJ7J5KHF",
-    "titulo": "Tênis Mizuno Hawk 5 Masculino",
-    "preco_atual": 219.99,
-    "preco_original": 359.99,
-    "desconto": 38,
-    "link_afiliado": "https://www.magazinevoce.com.br/magazinejoarlysson/tenis-mizuno-hawk-5-masculino/p/gejj7j5khf/es/oedc/",
-    "link_imagem": "https://a-static.mlcdn.com.br/280x210/tenis-mizuno-hawk-5-masculino/netshoes/2fu-9729-072-38/816fb7f470a4a4f2b6523713a0685e3e.jpeg",
-    "cupom": "",
-    "vendas": 0,
-    "loja": "Magalu",
-    "timestamp": 1797789888.8233683
   }
 ]

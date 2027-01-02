@@ -62720,5 +62720,19 @@
         "vendas": 0,
         "timestamp": 1798826706.5267055,
         "expirado": false
+    },
+    {
+        "id": "AMAZON_B09Z78CWXY",
+        "link_bruto": "https://www.amazon.com.br/Bicicleta-Spinning-roda-WCT-Fitness/dp/B09Z78CWXY",
+        "link_afiliado": "https://www.amazon.com.br/dp/B09Z78CWXY?tag=joarlysson0d-20",
+        "link_imagem": "https://m.media-amazon.com/images/I/61zKXOc8LxL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+        "titulo": "Bicicleta Spinning com roda de inércia de 13kg WCT Fitness",
+        "preco": 1080.99,
+        "preco_original": 1399.99,
+        "desconto": 22.0,
+        "cupom": null,
+        "vendas": 0,
+        "timestamp": 1798891488.5117803,
+        "expirado": false
     }
 ]
